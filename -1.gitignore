@@ -1,0 +1,25 @@
+# ORBIT — fichiers locaux et confidentiels
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+private/
+backups/
+sauvegardes/
+*backup*.json
+*sauvegarde*.json
+ORBIT-historique*.json
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.log
+*.tmp
+
+# Dépendances éventuelles
+node_modules/
