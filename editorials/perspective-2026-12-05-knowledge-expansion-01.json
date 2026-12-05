@@ -1,0 +1,368 @@
+{
+  "schema": "orbit-perspective-1",
+  "id": "perspective-2026-12-05-knowledge-expansion-01",
+  "date": "2026-12-05",
+  "title": "Le gain de temps ne devient une capacité que si le travail change",
+  "subtitle": "Des résultats locaux contrastés, des signaux d’emploi à interpréter et une fonction RH appelée à relier les capacités à la mission.",
+  "excerpt": "Les 33 publications de la campagne élargissent le regard : l’IA peut aider sur certaines tâches sans refondre les processus, tandis que les transitions démographique, climatique et économique continuent de transformer les besoins. La priorité analytique est de rendre les gains vérifiables et les parcours professionnels soutenables.",
+  "status": "Analyse éditoriale à valider",
+  "corpus": [
+    "ORBIT-KE01-F01",
+    "ORBIT-KE01-F02",
+    "ORBIT-KE01-F03",
+    "ORBIT-KE01-F04",
+    "ORBIT-KE01-F05",
+    "ORBIT-KE01-F06",
+    "ORBIT-KE01-F07",
+    "ORBIT-KE01-F08",
+    "ORBIT-KE01-F09",
+    "ORBIT-KE01-F10",
+    "ORBIT-KE01-F11",
+    "ORBIT-KE01-F12",
+    "ORBIT-KE01-F13",
+    "ORBIT-KE01-F14",
+    "ORBIT-KE01-F15",
+    "ORBIT-KE01-F16",
+    "ORBIT-KE01-R01",
+    "ORBIT-KE01-R02",
+    "ORBIT-KE01-R03",
+    "ORBIT-KE01-R04",
+    "ORBIT-KE01-R05",
+    "ORBIT-KE01-R06",
+    "ORBIT-KE01-R07",
+    "ORBIT-KE01-R08",
+    "ORBIT-KE01-R09",
+    "ORBIT-KE01-R10",
+    "ORBIT-KE01-R11",
+    "ORBIT-KE01-L01",
+    "ORBIT-KE01-L02",
+    "ORBIT-KE01-L03",
+    "ORBIT-KE01-L04",
+    "ORBIT-KE01-L05",
+    "ORBIT-KE01-L06"
+  ],
+  "sections": [
+    {
+      "title": "Ce que les nouvelles preuves changent",
+      "text": "La Perspective précédente mettait en avant valeur, responsabilité et résilience. La campagne renforce la question de la valeur, mais en précise les conditions et les limites. L’essai bureautique de Dillon et ses coauteurs montre du temps économisé sans refonte spontanée des tâches. L’expérience d’innovation chez P&G indique que l’assistance peut rapprocher les expertises. METR a au contraire mesuré un ralentissement dans un contexte de développement expert en 2025, avant de signaler les limites de son suivi et le vieillissement du résultat initial. Ces résultats portent sur des activités différentes. Leur coexistence soutient une conclusion analytique : aucune moyenne universelle de gain ne peut servir de base fiable à une projection organisationnelle.",
+      "refs": [
+        "ORBIT-KE01-F06",
+        "ORBIT-KE01-F08",
+        "ORBIT-KE01-L02"
+      ]
+    },
+    {
+      "title": "Adoption, intensité et valeur : trois questions à suivre séparément",
+      "text": "Les données canadiennes documentent la progression des usages par les entreprises et des intentions d’adoption. Les enquêtes auprès des travailleurs captent une autre réalité, comprenant des usages individuels que les déploiements officiels ne résument pas. Leurs taux ne sont pas interchangeables. L’AI Index fournit un panorama utile des investissements et de la diffusion, mais réemploie aussi des études déjà présentes ailleurs dans le corpus. Interprétation ORBIT : un suivi crédible distingue accès, fréquence, tâches concernées, qualité et résultat de service. Dans un régulateur, le temps récupéré ne devient une capacité supplémentaire que si les équipes peuvent l’affecter à une activité utile et en vérifier l’effet.",
+      "refs": [
+        "ORBIT-KE01-F05",
+        "ORBIT-KE01-F07",
+        "ORBIT-KE01-F10",
+        "ORBIT-KE01-F11",
+        "ORBIT-KE01-F12",
+        "ORBIT-KE01-R05",
+        "ORBIT-KE01-R08"
+      ]
+    },
+    {
+      "title": "L’emploi reste une question ouverte, avec une vigilance particulière pour les débutants",
+      "text": "Les données récentes de l’OCDE ne pointent pas vers un déplacement généralisé. L’étude canadienne des embauches et cessations ne confirme pas non plus une rupture importante imputable à l’IA. En revanche, les données américaines ADP analysées à Stanford indiquent un écart relatif défavorable aux jeunes dans les professions exposées; les auteurs soulignent sa nature descriptive et ses sensibilités. Les résultats danois sur heures et revenus ajoutent une autre mesure, dans une autre configuration institutionnelle. Aucune de ces études ne tranche seule l’avenir de l’emploi. Pour les décideurs, la question pratique est de suivre aussi les entrées et les tâches formatrices, afin de préserver la production de l’expertise future.",
+      "refs": [
+        "ORBIT-KE01-R01",
+        "ORBIT-KE01-R06",
+        "ORBIT-KE01-L01",
+        "ORBIT-KE01-L06"
+      ]
+    },
+    {
+      "title": "La fonction RH : diagnostiquer et concevoir le travail avant d’automatiser les décisions",
+      "text": "Le rapport CIRANO distingue les besoins de compétences des difficultés d’attractivité et des pratiques de développement. Sa diffusion est récente, mais ses données décrivent 2021 : il éclaire un problème de gestion, pas un effet actuel de l’IA générative. Les travaux OCDE sur la demande de compétences montrent aussi des évolutions différentes selon la profession et l’établissement. Gartner pose la question de la réaffectation du temps, à partir d’enquêtes dont seul le communiqué est accessible ici. Interprétation ORBIT : la fonction RH peut relier activités, compétences, recrutement, mobilité et formation, puis tester les résultats. Automatiser un diagnostic fragile risque d’en amplifier les défauts.",
+      "refs": [
+        "ORBIT-KE01-F01",
+        "ORBIT-KE01-F02",
+        "ORBIT-KE01-R03",
+        "ORBIT-KE01-R07",
+        "ORBIT-KE01-R10"
+      ]
+    },
+    {
+      "title": "Augmenter le travail ne garantit pas d’améliorer ses conditions",
+      "text": "Les gestionnaires interrogés par l’OCDE perçoivent certains bénéfices du management algorithmique. Les salariés observés par Eurofound déclarent davantage de tensions et d’exigences dans les emplois soumis à ces pratiques. Les populations et méthodes diffèrent : ces points de vue peuvent coexister. La recherche sur la pensée critique décrit pour sa part des associations déclarées entre confiance dans l’IA et effort cognitif; elle ne démontre pas un déclin durable des capacités. Interprétation ORBIT : la gouvernance de l’augmentation doit examiner autonomie, contestation, qualité du jugement et charge de travail, en plus des volumes produits. Le gain de décision perçu par un gestionnaire ne suffit pas à conclure au bénéfice pour l’équipe.",
+      "refs": [
+        "ORBIT-KE01-F03",
+        "ORBIT-KE01-R11",
+        "ORBIT-KE01-L03"
+      ]
+    },
+    {
+      "title": "Les moteurs de transformation dépassent la technologie",
+      "text": "Le vieillissement, les déséquilibres de compétences, la transition climatique et les contraintes économiques canadiennes continuent de façonner les besoins. Les indices d’exposition à l’IA permettent d’explorer certaines tâches, mais ne prédisent ni les effectifs ni les parcours. Les travaux québécois en précisent la répartition sans supprimer cette limite. L’OIT rappelle aussi que les conditions d’accès et de gouvernance peuvent empêcher de capter les bénéfices. Interprétation ORBIT : une projection 2030–2035 devrait croiser demande de services, départs, compétences, contraintes et possibilités techniques. Réduire ces changements à une seule courbe de performance des modèles ferait manquer les interactions et les choix institutionnels.",
+      "refs": [
+        "ORBIT-KE01-F04",
+        "ORBIT-KE01-F09",
+        "ORBIT-KE01-F13",
+        "ORBIT-KE01-F14",
+        "ORBIT-KE01-F15",
+        "ORBIT-KE01-F16",
+        "ORBIT-KE01-R09",
+        "ORBIT-KE01-L05"
+      ]
+    },
+    {
+      "title": "Agentique : formuler une hypothèse d’organisation qui puisse être mise à l’épreuve",
+      "text": "Les entretiens OCDE sur les agents documentent des pratiques émergentes, leurs obstacles et des réponses de gouvernance. Ils n’établissent ni un rendement représentatif ni une architecture future inévitable. Le modèle macroéconomique d’Acemoglu rappelle, à une autre échelle, que les bénéfices dépendent de la part de tâches touchées et des hypothèses de diffusion. Pour un régulateur, la piste analytique consiste à définir une activité déléguée, des critères de qualité, des permissions, un mécanisme de reprise et un coût complet. L’organisation augmentée devient alors une proposition testable : quels résultats, pour quels efforts et avec quelles conséquences sur les personnes et les responsabilités?",
+      "refs": [
+        "ORBIT-KE01-R04",
+        "ORBIT-KE01-L04",
+        "ORBIT-KE01-F06"
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "key": "valeur",
+      "title": "Valeur et refonte du travail",
+      "state": "Renforcement avec limites empiriques",
+      "text": "Le passage du temps économisé au résultat collectif devient mieux documenté, mais les essais ne donnent pas un rendement universel. Ce renforcement porte sur le corpus, pas sur une tendance quantitative de toutes les organisations."
+    },
+    {
+      "key": "responsabilite",
+      "title": "Responsabilité et jugement",
+      "state": "Élargissement aux pratiques de travail",
+      "text": "Les nouvelles études ajoutent contrôle du jugement, responsabilité managériale et possibilités de contestation; elles ne créent aucune obligation juridique québécoise."
+    },
+    {
+      "key": "resilience",
+      "title": "Résilience des systèmes",
+      "state": "Non réévaluée directement dans cette campagne",
+      "text": "Les entretiens sur les agents éclairent la reprise et les dépendances. Ils ne suffisent pas à renforcer ou infirmer les dossiers réglementaires antérieurs, qui sont conservés sans nouvelle certification."
+    },
+    {
+      "key": "parcours",
+      "title": "Entrées de carrière et reproduction de l’expertise",
+      "state": "Nouvelle dans le corpus éditorial",
+      "text": "Les signaux sur les débutants justifient un suivi dédié, tout en maintenant visibles les résultats canadiens et les limites d’attribution."
+    },
+    {
+      "key": "capacites",
+      "title": "Architecture des capacités et moteurs multiples",
+      "state": "Nouvelle dans le corpus éditorial",
+      "text": "Compétences, conditions de travail, démographie, climat et contraintes économiques complètent la lecture technologique."
+    }
+  ],
+  "tensions": [
+    "Gain individuel mesuré et capacité collective encore à démontrer.",
+    "Stabilité de l’emploi agrégé et fragilité possible des parcours d’entrée.",
+    "Amélioration perçue des décisions et intensification associée du travail.",
+    "Automatisation des tâches formatrices et besoin de renouveler l’expertise.",
+    "Publication récente et données parfois anciennes; exposition technique et effets réels à distinguer."
+  ],
+  "priorities": [
+    "Choisir des processus précis et mesurer qualité, délais, corrections et coût complet avant/après, avec une comparaison crédible.",
+    "Associer professionnels, gestionnaires et RH à la conception de la réaffectation de capacité et aux conditions d’usage.",
+    "Suivre les embauches débutantes, les tâches d’apprentissage et la transmission des expertises.",
+    "Tester des délégations agentiques bornées et réversibles avant de projeter des capacités à grande échelle."
+  ],
+  "prospective": "Scénarios ORBIT, non prévisions des sources. En 2030, une intégration sélective pourrait améliorer des processus si les gains nets et leur réaffectation sont vérifiés; une autre trajectoire laisserait des gains dispersés avec plus de coordination et de corrections. En 2035, une planification conjointe des capacités humaines et agentiques serait envisageable si les responsabilités, les données et les parcours d’apprentissage sont robustes; sinon, des dépendances et une érosion du vivier d’expertise pourraient limiter les bénéfices. Aucun calendrier ni probabilité n’est établi.",
+  "limits": "Sélection raisonnée de 33 publications, pas revue systématique exhaustive. Certaines sources réutilisent les mêmes données ou études. Accès partiel pour les résumés F02, F14, R02 et L03, communiqué seul pour Gartner et résumé exécutif pour Eurofound. Les liens analytiques ne sont pas des validations causales. Les études primaires couvrent surtout les économies avancées et certaines activités; l’autonomie agentique et la fonction RH intégrée restent peu évaluées causalement. Le corpus antérieur n’est ni remplacé ni recertifié. Comparaison avec la Perspective précédente sur les clés stables, sans déduire qu’un thème non renforcé a perdu sa pertinence.",
+  "references": [
+    {
+      "id": "ORBIT-KE01-F01",
+      "title": "Artificial intelligence and the changing demand for skills in the labour market",
+      "org": "OCDE — Andrew Green",
+      "url": "https://www.oecd.org/en/publications/artificial-intelligence-and-the-changing-demand-for-skills-in-the-labour-market_88684e36-en.html"
+    },
+    {
+      "id": "ORBIT-KE01-F02",
+      "title": "Artificial intelligence and the changing demand for skills in Canada: The increasing importance of social skills",
+      "org": "OCDE — Andrew Green",
+      "url": "https://www.oecd.org/en/publications/artificial-intelligence-and-the-changing-demand-for-skills-in-canada_1b20cdb6-en.html"
+    },
+    {
+      "id": "ORBIT-KE01-F03",
+      "title": "Algorithmic management in the workplace: New evidence from an OECD employer survey",
+      "org": "OCDE — Milanez, Lemmens et Ruggiu",
+      "url": "https://www.oecd.org/en/publications/algorithmic-management-in-the-workplace_287c13c4-en.html"
+    },
+    {
+      "id": "ORBIT-KE01-F04",
+      "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure",
+      "org": "OIT / NASK — Gmyrek et collaborateurs",
+      "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
+    },
+    {
+      "id": "ORBIT-KE01-F05",
+      "title": "The 2026 AI Index Report — Chapter 4: Economy",
+      "org": "Stanford HAI",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy"
+    },
+    {
+      "id": "ORBIT-KE01-F06",
+      "title": "Shifting Work Patterns with Generative AI",
+      "org": "NBER / Microsoft Research / Harvard Business School",
+      "url": "https://www.nber.org/papers/w33795"
+    },
+    {
+      "id": "ORBIT-KE01-F07",
+      "title": "The Rapid Adoption of Generative AI",
+      "org": "NBER — Bick, Blandin et Deming",
+      "url": "https://www.nber.org/papers/w32966"
+    },
+    {
+      "id": "ORBIT-KE01-F08",
+      "title": "The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise",
+      "org": "NBER / Harvard Business School et coauteurs",
+      "url": "https://www.nber.org/papers/w33641"
+    },
+    {
+      "id": "ORBIT-KE01-F09",
+      "title": "Experimental Estimates of Potential Artificial Intelligence Occupational Exposure in Canada",
+      "org": "Statistique Canada — Mehdi et Morissette",
+      "url": "https://www150.statcan.gc.ca/n1/pub/11f0019m/11f0019m2024005-eng.htm"
+    },
+    {
+      "id": "ORBIT-KE01-F10",
+      "title": "Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026",
+      "org": "Statistique Canada — Do, Sood et Johnston",
+      "url": "https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm"
+    },
+    {
+      "id": "ORBIT-KE01-F11",
+      "title": "Utilisation de l’intelligence artificielle en milieu de travail : profil des caractéristiques sociodémographiques et de celles liées à l’emploi",
+      "org": "Statistique Canada — Hahmann et Lovei",
+      "url": "https://www150.statcan.gc.ca/n1/pub/75-006-x/2026001/article/00007-fra.htm"
+    },
+    {
+      "id": "ORBIT-KE01-F12",
+      "title": "Adoption et utilisation de l’intelligence artificielle par les entreprises au Québec en 2024 et en 2025. Portrait exploratoire",
+      "org": "Institut de la statistique du Québec — Pascasie Nikuze",
+      "url": "https://statistique.quebec.ca/fr/produit/publication/adoption-et-utilisation-intelligence-artificielle-entreprises-au-quebec-2024-2025"
+    },
+    {
+      "id": "ORBIT-KE01-F13",
+      "title": "L’exposition potentielle des professions à l’intelligence artificielle au Québec en 2024",
+      "org": "Institut de la statistique du Québec — Luc Cloutier-Villeneuve",
+      "url": "https://statistique.quebec.ca/fr/fichier/exposition-professions-intelligence-artificielle-2024.pdf"
+    },
+    {
+      "id": "ORBIT-KE01-F14",
+      "title": "OECD Employment Outlook 2025: Can We Get Through the Demographic Crunch?",
+      "org": "OCDE",
+      "url": "https://www.oecd.org/en/publications/oecd-employment-outlook-2025_194a947b-en/full-report/executive-summary_642932a9.html"
+    },
+    {
+      "id": "ORBIT-KE01-F15",
+      "title": "OECD Employment Outlook 2024: The Net-Zero Transition and the Labour Market",
+      "org": "OCDE",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/07/oecd-employment-outlook-2024_abc8ad82/ac8b3538-en.pdf"
+    },
+    {
+      "id": "ORBIT-KE01-F16",
+      "title": "OECD Economic Surveys: Canada 2025",
+      "org": "OCDE",
+      "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-canada-2025_28f9e02c-en/full-report.html"
+    },
+    {
+      "id": "ORBIT-KE01-R01",
+      "title": "The employment impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers",
+      "org": "OCDE",
+      "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html"
+    },
+    {
+      "id": "ORBIT-KE01-R02",
+      "title": "Artificial intelligence and work organisation",
+      "org": "OCDE / Eurofound",
+      "url": "https://www.oecd.org/en/publications/artificial-intelligence-and-work-organisation_5a208f6b-en.html"
+    },
+    {
+      "id": "ORBIT-KE01-R03",
+      "title": "Mapping Skill Shortages in OECD Countries: New Evidence from the Updated Skills for Jobs Database",
+      "org": "OCDE",
+      "url": "https://www.oecd.org/en/publications/2026/10/mapping-skill-shortages-in-oecd-countries_c5efc385.html"
+    },
+    {
+      "id": "ORBIT-KE01-R04",
+      "title": "Agentic AI in organisations: Early insights from practitioner interviews",
+      "org": "OCDE / Centre de Tokyo de la communauté GPAI",
+      "url": "https://www.oecd.org/en/publications/agentic-ai-in-organisations_1257a26f-en.html"
+    },
+    {
+      "id": "ORBIT-KE01-R05",
+      "title": "Analysis on planned use of artificial intelligence by businesses in Canada, third quarter of 2026",
+      "org": "Statistique Canada",
+      "url": "https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026013-eng.htm"
+    },
+    {
+      "id": "ORBIT-KE01-R06",
+      "title": "Les taux d’embauche et de cessation d’emploi à l’ère de l’intelligence artificielle générative : premiers résultats",
+      "org": "Statistique Canada — Mehdi et Frenette",
+      "url": "https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-fra.htm"
+    },
+    {
+      "id": "ORBIT-KE01-R07",
+      "title": "Lacunes en matière de compétences des travailleurs selon la perception des employeurs — 2026RP-20",
+      "org": "CIRANO — Benoit Dostie et Geneviève Dufour",
+      "url": "https://cirano.qc.ca/index.php/fr/sommaires/2026RP-20"
+    },
+    {
+      "id": "ORBIT-KE01-R08",
+      "title": "L’intelligence artificielle vue par les travailleurs et travailleuses : perceptions et incidences professionnelles",
+      "org": "CRIMT / IVADO — Racine, Registre Ricardeau et Gesualdi-Fecteau",
+      "url": "https://www.crimt.net/2026/10/15/intelligence-artificielle-au-travail-les-travailleurs-quebecois-davantage-preoccupes-par-ladaptation-que-par-leur-remplacement/"
+    },
+    {
+      "id": "ORBIT-KE01-R09",
+      "title": "AI and developing economies: Promoting decent work in a time of rapid technological change",
+      "org": "Organisation internationale du Travail",
+      "url": "https://www.ilo.org/publications/ai-and-developing-economies-promoting-decent-work-time-rapid-technological"
+    },
+    {
+      "id": "ORBIT-KE01-R10",
+      "title": "Gartner HR Research Finds 77% of Board Members Expect AI to Deliver Productivity and Cost Savings, Yet Just 3% of Organizations Exceed Cost Savings Goals Via Productivity",
+      "org": "Gartner",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-26-gartner-hr-research-finds-77-percent-of-board-members-expect-ai-to-deliver-productivity-and-cost-savings-yet-just-3-percent-of-organizations-exceed-cost-savings-goals-via-productivity"
+    },
+    {
+      "id": "ORBIT-KE01-R11",
+      "title": "Algorithmic management in European workplaces",
+      "org": "Eurofound",
+      "url": "https://www.eurofound.europa.eu/en/publications/all/algorithmic-management-in-european-workplaces"
+    },
+    {
+      "id": "ORBIT-KE01-L01",
+      "title": "Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI",
+      "org": "NBER — Anders Humlum et Emilie Vestergaard",
+      "url": "https://www.nber.org/papers/w33777"
+    },
+    {
+      "id": "ORBIT-KE01-L02",
+      "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity; mise à jour du 24 février 2026",
+      "org": "METR",
+      "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+    },
+    {
+      "id": "ORBIT-KE01-L03",
+      "title": "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers",
+      "org": "Microsoft Research — Lee et collaborateurs",
+      "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/"
+    },
+    {
+      "id": "ORBIT-KE01-L04",
+      "title": "The Simple Macroeconomics of AI",
+      "org": "MIT / NBER — Daron Acemoglu",
+      "url": "https://www.nber.org/papers/w32487"
+    },
+    {
+      "id": "ORBIT-KE01-L05",
+      "title": "Workers’ exposure to AI: What indicators tell us – and what they don’t",
+      "org": "OIT — Merola, Ernst, Samaan et collaborateurs",
+      "url": "https://www.ilo.org/publications/workers%E2%80%99-exposure-ai-what-indicators-tell-us-%E2%80%93-and-what-they-don%E2%80%99t"
+    },
+    {
+      "id": "ORBIT-KE01-L06",
+      "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+      "org": "Stanford Digital Economy Lab — Brynjolfsson, Chandar et Chen",
+      "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/"
+    }
+  ]
+}

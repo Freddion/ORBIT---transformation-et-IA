@@ -8,6 +8,18 @@
     {
       "id": "orbit-demande-2026-12-05-1846380d-e6d9-4746-ade1-e6843e4333dd",
       "path": "orbit-demande-2026-12-05-1846380d-e6d9-4746-ade1-e6843e4333dd.json"
+    },
+    {
+      "id": "knowledge-expansion-01-fondations-2026-12-05",
+      "path": "knowledge-expansion-01-fondations-2026-12-05.json"
+    },
+    {
+      "id": "knowledge-expansion-01-actualisation-2026-12-05",
+      "path": "knowledge-expansion-01-actualisation-2026-12-05.json"
+    },
+    {
+      "id": "knowledge-expansion-01-limites-2026-12-05",
+      "path": "knowledge-expansion-01-limites-2026-12-05.json"
     }
   ],
   "enrichments": [
