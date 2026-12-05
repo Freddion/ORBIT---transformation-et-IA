@@ -1,0 +1,137 @@
+{
+  "schema": "orbit-perspective-1",
+  "id": "perspective-2026-12-05",
+  "date": "2026-12-05",
+  "title": "L’IA ne transforme pas seule les institutions",
+  "subtitle": "La prochaine frontière est celle du travail, de la responsabilité et de la résilience.",
+  "excerpt": "Les neuf dossiers du corpus convergent vers une question : comment convertir l’adoption technologique en résultats mesurables sans affaiblir le jugement ni la continuité ?",
+  "status": "Analyse éditoriale à valider",
+  "corpus": [
+    "ORBIT-20261205-01",
+    "ORBIT-20261205-02",
+    "ORBIT-20261205-03",
+    "ORBIT-20261205-04",
+    "ORBIT-20261205-05",
+    "ORBIT-oecd-2026-outlook-ai",
+    "ORBIT-nyfed-2026-ai-culture",
+    "ORBIT-sec-2026-ai-financial-reporting",
+    "ORBIT-esrb-2026-dec-systemic-cyber"
+  ],
+  "sections": [
+    {
+      "title": "Du déploiement à la valeur",
+      "text": "Les dossiers Deloitte et OCDE invitent à déplacer l’attention des investissements vers les résultats. Les systèmes hérités, les données fragmentées et les compétences limitent les bénéfices. La nouveauté du chapitre OCDE dans le corpus est de renforcer cette lecture par une perspective économique : les gains agrégés restent difficiles à établir. Pour un régulateur, la piste consiste à choisir des processus prioritaires et à mesurer leur qualité, leurs délais et leurs coûts complets, plutôt que de compter uniquement les utilisateurs.",
+      "refs": [
+        "ORBIT-20261205-03",
+        "ORBIT-oecd-2026-outlook-ai"
+      ]
+    },
+    {
+      "title": "La responsabilité ne se délègue pas",
+      "text": "Les pratiques du FSB et les orientations singapouriennes dessinent un socle de gouvernance proportionnée au risque et au cycle de vie. La déclaration du chef comptable de la SEC et le compte rendu de la New York Fed ajoutent deux dimensions : la responsabilité humaine et la capacité de contester les résultats. Ces documents ne possèdent pas la même portée juridique. Leur rapprochement suggère néanmoins que la transformation des métiers doit inclure le jugement, les responsabilités et la culture de contrôle.",
+      "refs": [
+        "ORBIT-20261205-04",
+        "ORBIT-20261205-05",
+        "ORBIT-nyfed-2026-ai-culture",
+        "ORBIT-sec-2026-ai-financial-reporting"
+      ]
+    },
+    {
+      "title": "L’autonomie à l’épreuve de la résilience",
+      "text": "Le consortium britannique invite à tester les systèmes complets et leurs dépendances. La consultation PRA/FCA porte sur la clarification des attentes existantes de cyberrésilience, tandis que le dossier ESRB attire l’attention sur les interruptions et les dépendances communes. La tension est concrète : corriger rapidement une vulnérabilité peut perturber la continuité. Une autonomie accrue devrait donc être conditionnée à des essais, à une capacité de reprise et à des responsabilités explicites.",
+      "refs": [
+        "ORBIT-20261205-01",
+        "ORBIT-20261205-02",
+        "ORBIT-esrb-2026-dec-systemic-cyber"
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "key": "valeur",
+      "title": "Valeur et refonte du travail",
+      "state": "Convergence initiale",
+      "text": "OCDE et Deloitte rapprochent les bénéfices des investissements complémentaires et des processus."
+    },
+    {
+      "key": "responsabilite",
+      "title": "Responsabilité et jugement",
+      "state": "Convergence initiale",
+      "text": "FSB, MAS, SEC et New York Fed éclairent des dimensions complémentaires de la gouvernance."
+    },
+    {
+      "key": "resilience",
+      "title": "Résilience des systèmes",
+      "state": "Convergence initiale",
+      "text": "Consortium, PRA/FCA et ESRB rapprochent essais, dépendances et continuité."
+    }
+  ],
+  "tensions": [
+    "Vitesse de déploiement contre maîtrise des risques.",
+    "Automatisation du travail contre maintien du jugement.",
+    "Correction rapide contre continuité opérationnelle."
+  ],
+  "priorities": [
+    "Choisir des processus pilotes et établir des mesures de référence.",
+    "Définir les conditions de délégation, de contestation et de reprise humaine.",
+    "Suivre la consultation britannique jusqu’au 26 février 2027 et les travaux agentiques annoncés à Singapour."
+  ],
+  "prospective": "2030 : scénario d’intégration progressive des capacités IA aux processus prioritaires. 2035 : scénario de planification conjointe des capacités humaines et agentiques, conditionné à des preuves de performance et de résilience. Hypothèses ORBIT, non prévisions des sources.",
+  "limits": "Première édition : aucun historique éditorial antérieur. Synthèse des neuf fiches publiques et de leurs enrichissements, tous à valider dans le corpus initial; pas de nouvelle vérification des publications originales. Couverture géographique limitée et absence de démonstration causale commune.",
+  "references": [
+    {
+      "id": "ORBIT-20261205-01",
+      "title": "Gouverner les systèmes IA au-delà du modèle",
+      "org": "Consortium IA — Banque d’Angleterre et FCA",
+      "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026"
+    },
+    {
+      "id": "ORBIT-20261205-02",
+      "title": "Cyberrésilience : consultation britannique et pratiques liées à l’IA",
+      "org": "Banque d’Angleterre / PRA / FCA",
+      "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/cyber-risk-and-resilience-management-consultation-paper"
+    },
+    {
+      "id": "ORBIT-20261205-03",
+      "title": "Banques : passer des investissements IA à la valeur mesurable",
+      "org": "Deloitte",
+      "url": "https://www.deloitte.com/us/en/insights/industry/financial-services/financial-services-industry-outlooks/banking-industry-outlook.html"
+    },
+    {
+      "id": "ORBIT-20261205-04",
+      "title": "Référentiel international de gouvernance IA : douze pratiques finales",
+      "org": "Conseil de stabilité financière (FSB)",
+      "url": "https://www.fsb.org/2026/10/fsb-finalises-sound-practices-for-the-responsible-adoption-of-artificial-intelligence-ai/"
+    },
+    {
+      "id": "ORBIT-20261205-05",
+      "title": "Singapour : attentes finales de supervision des risques IA",
+      "org": "Monetary Authority of Singapore (MAS)",
+      "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-sets-out-supervisory-expectations-on-responsible-ai-adoption-by-financial-institutions"
+    },
+    {
+      "id": "ORBIT-oecd-2026-outlook-ai",
+      "title": "IA : de l’adoption aux gains organisationnels",
+      "org": "OCDE",
+      "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html"
+    },
+    {
+      "id": "ORBIT-nyfed-2026-ai-culture",
+      "title": "Culture organisationnelle : préserver le jugement humain",
+      "org": "Federal Reserve Bank of New York",
+      "url": "https://tellerwindow.newyorkfed.org/2026/12/03/ai-and-organizational-culture-lessons-from-the-2026-governance-and-culture-reform-conference/"
+    },
+    {
+      "id": "ORBIT-sec-2026-ai-financial-reporting",
+      "title": "Information financière : responsabilité humaine et contrôles IA",
+      "org": "SEC — Office of the Chief Accountant",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326"
+    },
+    {
+      "id": "ORBIT-esrb-2026-dec-systemic-cyber",
+      "title": "Cyberrisque systémique : sécurité et continuité opérationnelle",
+      "org": "European Systemic Risk Board (ESRB)",
+      "url": "https://www.esrb.europa.eu/news/outcomes/html/esrb.gbm261203.et.html"
+    }
+  ]
+}
