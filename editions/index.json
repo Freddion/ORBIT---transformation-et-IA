@@ -9,5 +9,11 @@
       "id": "orbit-demande-2026-12-05-1846380d-e6d9-4746-ade1-e6843e4333dd",
       "path": "orbit-demande-2026-12-05-1846380d-e6d9-4746-ade1-e6843e4333dd.json"
     }
+  ],
+  "enrichments": [
+    {
+      "id": "recapitalisation-2026-12-05",
+      "path": "recapitalisation-2026-12-05.json"
+    }
   ]
 }
