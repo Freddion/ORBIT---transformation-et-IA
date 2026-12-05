@@ -1,4 +1,9 @@
 {
   "schema": "orbit-catalogue-1",
-  "editions": []
+  "editions": [
+    {
+      "id": "orbit-2026-12-05",
+      "path": "orbit-2026-12-05.json"
+    }
+  ]
 }
