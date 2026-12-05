@@ -142,7 +142,15 @@ Le premier contrôle parse tous les JSON, valide les contrats, les 33 identifian
 
 Le second exécute les fonctions **réelles et inchangées** de Foundation dans Node : synchronisation initiale (42 fiches / 5 éditions), répétition sans duplication, préservation des modifications et d’une fiche locale de test, annulation transactionnelle après un fichier invalide, chargement de deux Perspectives et sélection de la nouvelle édition. Il vérifie aussi la syntaxe de tout le JavaScript. Le DOM et le rendu graphique ne sont pas couverts par ce test. L’installation locale de Chromium a été bloquée par HTTP 403; aucune capture ou validation visuelle locale n’est revendiquée.
 
-La publication et le chargement sur GitHub Pages sont contrôlés après l’écriture sur `main`. Le résultat de cette vérification est consigné séparément et communiqué en fin de campagne.
+### Publication et synchronisation vérifiées
+
+Contenu publié sur `main` dans le commit [`ae0cf4d8dd29027ce4db3bc1598bc2f3514bd342`](https://github.com/Freddion/ORBIT---transformation-et-IA/commit/ae0cf4d8dd29027ce4db3bc1598bc2f3514bd342). Le [déploiement GitHub Pages 47561575727](https://github.com/Freddion/ORBIT---transformation-et-IA/actions/runs/47561575727) est terminé avec succès.
+
+Contrôle du 5 décembre 2026 à 19:48:50 UTC (14:48:50 à Québec) : 11 fichiers servis avec HTTP 200 et identiques octet pour octet au dépôt, comprenant les deux catalogues, les cinq éditions, l’enrichissement, les deux Perspectives et l’interface.
+
+Dans le navigateur de contrôle, le bouton de synchronisation charge **42 fiches, 5 éditions et 9 compléments historiques**. Une seconde synchronisation affiche **0 nouvelle fiche, 0 nouvelle édition et 0 complément**. Horizon affiche **42 publications**. Perspective ouvre le nouvel éditorial et ses **33 publications**, avec l’ancienne Perspective disponible dans les archives. Ces observations portent sur le contenu rendu et les contrôles réels, sans prétendre tester tous les états graphiques.
+
+Le détail des empreintes, du déploiement et des observations est consigné dans [verification.json](verification.json). Ce journal est ajouté après le contrôle du commit de contenu; aucune modification supplémentaire des données ou de l’interface n’est nécessaire.
 
 ## Synchronisation sur un appareil utilisateur
 

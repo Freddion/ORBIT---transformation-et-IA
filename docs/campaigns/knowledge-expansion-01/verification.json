@@ -1,0 +1,105 @@
+{
+  "campaign": "ORBIT KNOWLEDGE EXPANSION 01",
+  "verifiedAt": "2026-12-05T19:48:50Z",
+  "contentCommit": "ae0cf4d8dd29027ce4db3bc1598bc2f3514bd342",
+  "deployment": {
+    "runId": 47561575727,
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/Freddion/ORBIT---transformation-et-IA/actions/runs/47561575727"
+  },
+  "httpChecks": [
+    {
+      "path": "index.html",
+      "url": "https://freddion.github.io/ORBIT---transformation-et-IA/index.html",
+      "httpStatus": 200,
+      "matchesRepositoryBytes": true,
+      "sha256": "e2f4bb70711ca5818a1ae798049c298bb7db3365eec212850108f7e2c90c5b21"
+    },
+    {
+      "path": "editions/index.json",
+      "url": "https://freddion.github.io/ORBIT---transformation-et-IA/editions/index.json",
+      "httpStatus": 200,
+      "matchesRepositoryBytes": true,
+      "sha256": "1231d29cdc6249eccf2c7e463c86158f84ff3d4fc17d368dce2679189091be25"
+    },
+    {
+      "path": "editorials/index.json",
+      "url": "https://freddion.github.io/ORBIT---transformation-et-IA/editorials/index.json",
+      "httpStatus": 200,
+      "matchesRepositoryBytes": true,
+      "sha256": "db00911b94ce9c8747c638634cf91008510d15ce2893a0ccb4bc726db45874a5"
+    },
+    {
+      "path": "editions/orbit-2026-12-05.json",
+      "url": "https://freddion.github.io/ORBIT---transformation-et-IA/editions/orbit-2026-12-05.json",
+      "httpStatus": 200,
+      "matchesRepositoryBytes": true,
+      "sha256": "e5ea7d5a0eb6c79ef9b372cb3fa5d8a8fcb2e079f73184053054026b0442d8d5"
+    },
+    {
+      "path": "editions/orbit-demande-2026-12-05-1846380d-e6d9-4746-ade1-e6843e4333dd.json",
+      "url": "https://freddion.github.io/ORBIT---transformation-et-IA/editions/orbit-demande-2026-12-05-1846380d-e6d9-4746-ade1-e6843e4333dd.json",
+      "httpStatus": 200,
+      "matchesRepositoryBytes": true,
+      "sha256": "004d1fdb8119d528e44b820d09c79d62a203e16986b2f17e9f34773066052fea"
+    },
+    {
+      "path": "editions/knowledge-expansion-01-fondations-2026-12-05.json",
+      "url": "https://freddion.github.io/ORBIT---transformation-et-IA/editions/knowledge-expansion-01-fondations-2026-12-05.json",
+      "httpStatus": 200,
+      "matchesRepositoryBytes": true,
+      "sha256": "a85dfec60f4af0a88d9f31197af5ee32c136a366144ac698ba50fc376f5fc382"
+    },
+    {
+      "path": "editions/knowledge-expansion-01-actualisation-2026-12-05.json",
+      "url": "https://freddion.github.io/ORBIT---transformation-et-IA/editions/knowledge-expansion-01-actualisation-2026-12-05.json",
+      "httpStatus": 200,
+      "matchesRepositoryBytes": true,
+      "sha256": "c17fb8fca4691ddd3ff68fc911441610cdb50eab4d3ba18f59b6be36fea5314a"
+    },
+    {
+      "path": "editions/knowledge-expansion-01-limites-2026-12-05.json",
+      "url": "https://freddion.github.io/ORBIT---transformation-et-IA/editions/knowledge-expansion-01-limites-2026-12-05.json",
+      "httpStatus": 200,
+      "matchesRepositoryBytes": true,
+      "sha256": "e50a5b55070096af39352072f896fa563880a7ef660ca26a2b464b5e8de5394d"
+    },
+    {
+      "path": "editions/recapitalisation-2026-12-05.json",
+      "url": "https://freddion.github.io/ORBIT---transformation-et-IA/editions/recapitalisation-2026-12-05.json",
+      "httpStatus": 200,
+      "matchesRepositoryBytes": true,
+      "sha256": "9bab899c5b4cde4bf1e820bf54e5edc4778925150777a95626608286b868ab05"
+    },
+    {
+      "path": "editorials/perspective-2026-12-05.json",
+      "url": "https://freddion.github.io/ORBIT---transformation-et-IA/editorials/perspective-2026-12-05.json",
+      "httpStatus": 200,
+      "matchesRepositoryBytes": true,
+      "sha256": "e3e71a49888e04b5a2dc3df927cac7f7c9f2534a4cef890107289d7cad227bc2"
+    },
+    {
+      "path": "editorials/perspective-2026-12-05-knowledge-expansion-01.json",
+      "url": "https://freddion.github.io/ORBIT---transformation-et-IA/editorials/perspective-2026-12-05-knowledge-expansion-01.json",
+      "httpStatus": 200,
+      "matchesRepositoryBytes": true,
+      "sha256": "bee4998f81357808fae3e84eb482527e4e0a44cb23ba2e1ef476e89f04f18812"
+    }
+  ],
+  "browserObservations": {
+    "url": "https://freddion.github.io/ORBIT---transformation-et-IA/",
+    "version": "Foundation 1.14",
+    "initialSync": "5 nouvelle(s) édition(s), 42 nouvelle(s) fiche(s), 9 fiche(s) complétée(s).",
+    "repeatSync": "0 nouvelle(s) édition(s), 0 nouvelle(s) fiche(s), 0 fiche(s) complétée(s).",
+    "horizonPublications": 42,
+    "perspectiveTitle": "Le gain de temps ne devient une capacité que si le travail change",
+    "perspectivePublications": 33,
+    "priorPerspectiveInArchives": true,
+    "method": "Interaction des contrôles visibles et lecture du contenu rendu dans le navigateur distant. Pas de test automatisé de tous les états graphiques."
+  },
+  "limits": [
+    "La synchronisation a été vérifiée dans le navigateur de contrôle; aucun autre appareil utilisateur n’a été inspecté.",
+    "La vérification documentaire et la validation humaine des fiches restent distinctes."
+  ]
+}
