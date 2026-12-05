@@ -1,0 +1,10 @@
+{
+  "schema": "orbit-1.5",
+  "type": "edition",
+  "edition": {
+    "id": "exemple-a-remplacer",
+    "title": "Modèle vide — ne pas publier comme veille",
+    "date": "2026-12-07"
+  },
+  "records": []
+}
