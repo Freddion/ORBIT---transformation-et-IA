@@ -1,0 +1,209 @@
+{
+  "edition": "orbit-2026-12-07",
+  "verifiedOn": "2026-12-07",
+  "baselineCommit": "10c152e6af3aa5b0a16694a496f1c356919a63b5",
+  "scope": "Contenus uniquement; publications du 30 novembre au 4 décembre absentes des 42 fiches initiales. Rattrapage explicite, pas cinq publications postérieures au 5 décembre.",
+  "sources": [
+    {
+      "id": "ORBIT-20261207-01",
+      "title": "Labour Force Survey, November 2026; résultats pour le Québec",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+      "additionalUrls": [
+        "https://statistique.quebec.ca/fr/document/resultats-de-lenquete-sur-la-population-active-pour-le-quebec/publication/resultats-enquete-population-active-quebec"
+      ],
+      "published": "2026-12-04",
+      "period": "Semaine du 8 au 14 novembre 2026; diffusion du 4 décembre.",
+      "access": "Communiqué Statistique Canada et analyse ISQ originaux lus en HTML, y compris les notes méthodologiques.",
+      "methodology": "EPA mensuelle : environ 65 000 ménages et plus de 100 000 répondants; estimations nationales hors territoires. Variations désaisonnalisées et précision d’échantillonnage. La ventilation ISQ utilise la même enquête : une seule fiche et aucune confirmation indépendante prétendue.",
+      "quality": "Statistique officielle par enquête; conjoncture descriptive, sans identification d’un effet de l’IA.",
+      "funding": "Production statistique publique; aucun financement de fournisseur identifié dans ces publications.",
+      "limits": "Variabilité mensuelle et révisions possibles. Le seuil de confiance de 68 % utilisé dans l’analyse n’est pas le seuil usuel de 95 %. Aucune variable d’adoption de l’IA dans ce communiqué. La page ISQ mentionne « octobre » dans une phrase sur la référence de novembre; le communiqué fédéral fixe la semaine.",
+      "locator": "Statistique Canada : Highlights, Unemployment rate falls, Note to readers. ISQ : indicateurs et mise en garde."
+    },
+    {
+      "id": "ORBIT-20261207-02",
+      "title": "How AI and data mining can support labour inspectorates",
+      "url": "https://www.ilo.org/resource/news/how-ai-and-data-mining-can-support-labour-inspectorates",
+      "additionalUrls": [],
+      "published": "2026-12-04",
+      "period": "Atelier du 30 novembre 2026; publication le 4 décembre.",
+      "access": "Compte rendu officiel original lu intégralement; supports détaillés et résultats des administrations non disponibles dans cet article.",
+      "methodology": "Compte rendu institutionnel d’un atelier réunissant les inspections du travail du Benelux et des experts internationaux. Présentation de pratiques; aucun échantillon d’établissements contrôlés, groupe témoin ou résultat d’efficacité mesuré.",
+      "quality": "Compte rendu primaire de pratiques; pas d’évaluation causale ou de rendement opérationnel.",
+      "funding": "Projets ESAP 2 et ESAP 3 financés par l’Union européenne selon le compte rendu; effet du financement sur les constats non évalué.",
+      "limits": "Décrit des exemples et principes, sans taux d’erreur, gains de détection ou impact social évalués. Inspection du travail européenne, sans équivalence automatique avec les pouvoirs d’un régulateur financier québécois.",
+      "locator": "Sections sur la coopération Benelux, les pratiques présentées et la supervision humaine."
+    },
+    {
+      "id": "ORBIT-20261207-03",
+      "title": "Governing agentic AI: early findings from the HAIP 2.0 reporting framework",
+      "url": "https://oecd.ai/en/wonk/governing-agentic-ai-early-findings-from-the-haip-2-0-reporting-framework",
+      "additionalUrls": [],
+      "published": "2026-12-01",
+      "period": "Déclarations HAIP 2.0 examinées dans le billet du 1er décembre 2026; période de dépôt juin–septembre 2026 mentionnée dans le billet de série.",
+      "access": "Billet primaire OCDE.AI lu intégralement; rapports individuels sous-jacents non audités organisation par organisation.",
+      "methodology": "Analyse des déclarations volontaires de 31 organisations au dispositif HAIP 2.0. Parmi elles, 26 développent ou déploient des agents. Comparaison des pratiques rapportées; les dénominateurs agents et gouvernance générale sont distincts.",
+      "quality": "Analyse descriptive d’autodéclarations volontaires; échantillon sélectionné, sans audit indépendant d’efficacité.",
+      "funding": "Publication OCDE.AI; financement spécifique de cette analyse non détaillé. Les opinions sont celles des auteurs selon l’avertissement du billet.",
+      "limits": "Participation volontaire et biais de sélection. Une absence de pratique rapportée ne prouve pas son inexistence. Pas de représentativité du marché, de mesure de maturité générale ou de vérification indépendante de la robustesse des contrôles.",
+      "locator": "Sections sur risques multi-agents, responsabilités développeurs/déployeurs et leçons; figures 1 à 3."
+    },
+    {
+      "id": "ORBIT-20261207-04",
+      "title": "Gartner HR Research Reveals Organizations Must Build Directional Career Paths, Not Step-by-Step Career Paths",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-30-gartner-hr-research-reveals-organizations-must-build-directional-career-paths-not-step-by-step-career-paths",
+      "additionalUrls": [],
+      "published": "2026-11-30",
+      "period": "Enquêtes T1 et juillet 2026; communiqué du 30 novembre, rattrapage non présent dans le corpus précédent.",
+      "access": "Communiqué public original lu via recherche web; rapport client sous licence non consulté, téléchargement direct du communiqué bloqué par HTTP 403.",
+      "methodology": "Communiqué citant deux enquêtes : 297 DRH interrogés en juillet 2026 et 11 838 employés au T1 2026. Protocole, pays, pondérations et questionnaire complet non vérifiés. Recommandations analytiques et prévision commerciale distinguées des observations.",
+      "quality": "Intelligence de marché; enquêtes déclaratives partiellement documentées, recommandations sans efficacité causale établie.",
+      "funding": "Recherche et communication de Gartner, entreprise commerciale; financement spécifique indépendant non établi.",
+      "limits": "Absence de protocole complet accessible et populations distinctes. Aucun effet causal démontré d’un type de parcours sur la rétention. La hausse d’attrition annoncée pour 2030 est une prévision Gartner, pas un résultat observé ni une probabilité reprise par ORBIT.",
+      "locator": "Where to Go; How to Get There; How the Organization Will Help."
+    },
+    {
+      "id": "ORBIT-20261207-05",
+      "title": "The Future of Jobs Report 2027",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027",
+      "additionalUrls": [
+        "https://www3.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+        "https://www.weforum.org/publications/the-future-of-jobs-report-2027/annex-report-methodology"
+      ],
+      "published": "2026-12-03",
+      "period": "Enquête mai–septembre 2026; anticipations 2027–2032. PDF décembre 2026; page de publication datée du 3 décembre, certaines pages de série indiquant le 2.",
+      "access": "PDF original obtenu; conclusions, chapitres compétences et transitions et annexe méthodologique examinés; page et annexe originales aussi consultées via recherche web.",
+      "methodology": "Enquête 2026 auprès de 1 568 employeurs, 55 économies et 28 industries; collecte mai–septembre. Cible de 500 salariés ou plus. Les projections d’emploi sont extrapolées via correspondances professionnelles et données OIT; PME et secteur informel hors périmètre.",
+      "quality": "Enquête prospective d’employeurs et extrapolations conditionnelles; intentions et anticipations, pas réalisations futures établies.",
+      "funding": "Rapport World Economic Forum avec partenaires de collecte et de données, dont Dynata et des fournisseurs de données privés; financement spécifique détaillé non reconstitué.",
+      "limits": "Échantillon de grands employeurs, réponses subjectives et extrapolations dépendantes des classifications. Les valeurs annoncées ne sont ni probabilités de réalisation ni estimations propres au Canada. Les transitions par proximité de compétences ne garantissent pas des postes accessibles.",
+      "locator": "Key findings; chapitres 3 et 4; annexe Report Methodology, représentativité et métriques."
+    }
+  ],
+  "retrievals": [
+    {
+      "key": "epa",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+      "resolved": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+      "bytes": 71188,
+      "sha256": "c784262aea081dff98a62cb44688aa4c54f7b57d68e5c830be4bff20d8c06c8b",
+      "contentType": "text/html; charset=UTF-8",
+      "characters": 23082,
+      "ok": true
+    },
+    {
+      "key": "epa-qc",
+      "url": "https://statistique.quebec.ca/fr/document/resultats-de-lenquete-sur-la-population-active-pour-le-quebec/publication/resultats-enquete-population-active-quebec",
+      "resolved": "https://statistique.quebec.ca/fr/document/resultats-de-lenquete-sur-la-population-active-pour-le-quebec/publication/resultats-enquete-population-active-quebec",
+      "bytes": 124224,
+      "sha256": "17bf00f9669bd4213b9933ba9d844edfcc992d6ef1c7c64b239cdf738079f8a8",
+      "contentType": "text/html; charset=utf-8",
+      "characters": 3997,
+      "ok": true
+    },
+    {
+      "key": "ilo",
+      "url": "https://www.ilo.org/resource/news/how-ai-and-data-mining-can-support-labour-inspectorates",
+      "resolved": "https://www.ilo.org/resource/news/how-ai-and-data-mining-can-support-labour-inspectorates",
+      "bytes": 51848,
+      "sha256": "a30efeffc4e9f73b1bdd6e36a33919107bc6d509d0305d7d8fb0403889b49580",
+      "contentType": "text/html; charset=utf-8",
+      "characters": 6645,
+      "ok": true
+    },
+    {
+      "key": "haip",
+      "url": "https://oecd.ai/en/wonk/governing-agentic-ai-early-findings-from-the-haip-2-0-reporting-framework",
+      "resolved": "https://oecd.ai/en/wonk/governing-agentic-ai-early-findings-from-the-haip-2-0-reporting-framework",
+      "bytes": 397194,
+      "sha256": "5b9b6a1770b2ce7ddfa3edc36596cc15c8d00670fe80d79f3caccdd6fe63665d",
+      "contentType": "text/html;charset=UTF-8",
+      "characters": 17470,
+      "ok": true
+    },
+    {
+      "key": "gartner",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-30-gartner-hr-research-reveals-organizations-must-build-directional-career-paths-not-step-by-step-career-paths",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "wef",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027/",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "wef-method",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027/annex-report-methodology/",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "wef-pdf",
+      "url": "https://www3.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+      "resolved": "https://www3.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+      "bytes": 11066468,
+      "sha256": "cc11124e453ed6ef215d3e1376d0ee8539d908fa96c9243361a1ec2c2ff117d4",
+      "contentType": "application/pdf",
+      "characters": 1171264,
+      "ok": true
+    }
+  ],
+  "webVerification": [
+    {
+      "key": "gartner",
+      "method": "Communiqué officiel original consulté via recherche web; sections Where to Go, How to Get There et How the Organization Will Help; rapport client non consulté."
+    },
+    {
+      "key": "wef",
+      "method": "Page officielle et annexe consultées via recherche web, complétées par le PDF primaire téléchargé et son annexe méthodologique."
+    }
+  ],
+  "excludedOrMerged": [
+    {
+      "source": "OCDE — The employment impact of AI, 1 décembre",
+      "reason": "Déjà présent : ORBIT-KE01-R01."
+    },
+    {
+      "source": "OCDE — Adopting Artificial Intelligence, 4 décembre",
+      "reason": "Déjà présent : ORBIT-oecd-2026-outlook-ai; pas de nouvelle fiche pour un autre chemin URL."
+    },
+    {
+      "source": "ISQ — EPA novembre 2026",
+      "reason": "Fusionné dans la fiche canadienne : même enquête, pas une confirmation indépendante."
+    },
+    {
+      "source": "OCDE — Leveraging Administrative Data for Skill Policies",
+      "reason": "Publication annoncée pour le 10 décembre; non traitée comme rapport déjà publié au 7 décembre."
+    },
+    {
+      "source": "Gartner — webinaires des 9 et 16 décembre",
+      "reason": "Événements futurs, contenus non visionnés; aucune conclusion substantielle inventée."
+    },
+    {
+      "source": "OCDE — A Skills-First Labour Market",
+      "reason": "Rapport de juin 2026 remis en avant début décembre; pas présenté comme une nouvelle étude de décembre."
+    }
+  ],
+  "validation": {
+    "records": 47,
+    "newRecords": 5,
+    "editions": 6,
+    "perspectives": 3,
+    "schemas": "pass",
+    "references": "pass",
+    "canonicalAndSemanticDuplicateReview": "pass",
+    "existingFilesUnchangedExceptAppendOnlyCatalogues": true,
+    "interfaceUnchanged": true,
+    "syncIdempotent": true,
+    "localEditsPreserved": true,
+    "transactionRollback": true,
+    "script": "node scripts/test-public-content-sync.cjs"
+  },
+  "notes": [
+    "Les archives sources sont des métadonnées de contrôle et empreintes; les textes et PDF tiers ne sont pas republiés.",
+    "La qualification de source ne transforme pas un compte rendu, une autodéclaration ou une anticipation en résultat causal.",
+    "Les six éditions peuvent être chargées sur un appareil par Studio → Synchroniser maintenant. Le navigateur de contrôle ne certifie pas un autre appareil."
+  ]
+}

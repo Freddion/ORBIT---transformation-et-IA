@@ -1,0 +1,179 @@
+{
+  "schema": "orbit-perspective-1",
+  "id": "perspective-2026-12-07",
+  "date": "2026-12-07",
+  "title": "Des capacités annoncées aux transitions réalisables",
+  "subtitle": "Emploi observé, perspectives à 2032 et gouvernance des agents : trois temporalités à relier sans les confondre.",
+  "excerpt": "Cette mise à jour ajoute cinq dossiers à la veille. Leur rapprochement déplace la question : les nouvelles possibilités techniques et les besoins anticipés trouvent-ils des conditions concrètes d’usage, de contrôle et de développement professionnel? Les sources éclairent ces décalages, sans mesurer une vitesse commune de transformation.",
+  "status": "Analyse éditoriale à valider",
+  "corpus": [
+    "ORBIT-20261207-01",
+    "ORBIT-20261207-02",
+    "ORBIT-20261207-03",
+    "ORBIT-20261207-04",
+    "ORBIT-20261207-05",
+    "ORBIT-KE01-F06",
+    "ORBIT-KE01-R04",
+    "ORBIT-KE01-R06",
+    "ORBIT-KE01-L06",
+    "ORBIT-KE01-R10"
+  ],
+  "sections": [
+    {
+      "title": "Une mise à jour de la veille, avec un rattrapage explicite",
+      "text": "La sélection rassemble cinq publications du 30 novembre au 4 décembre, absentes du corpus précédent. Elle ne prétend donc pas présenter cinq découvertes parues depuis le 5 décembre. Les nouveaux dossiers couvrent la conjoncture canadienne et québécoise, les pratiques d’inspection, la gouvernance agentique, les parcours professionnels et les anticipations mondiales. Chacun répond à une question différente : ce qui se passe, ce qui est déclaré, ce qui est proposé et ce qui est attendu. Le volume de fiches ne mesure aucune accélération.",
+      "refs": [
+        "ORBIT-20261207-01",
+        "ORBIT-20261207-02",
+        "ORBIT-20261207-03",
+        "ORBIT-20261207-04",
+        "ORBIT-20261207-05"
+      ]
+    },
+    {
+      "title": "Monde, Canada et Québec : mettre les périodes et les populations en regard",
+      "text": "Le rapport mondial sur les métiers porte des anticipations à 2032, tandis que l’EPA apporte une observation du marché du travail en novembre. Les rapprocher peut aider à définir des questions de suivi; les comparer comme des prévisions et résultats d’une même population serait trompeur. Les analyses canadiennes déjà conservées sur les flux d’emploi et les signaux américains sur les débutants restent des contrepoints utiles. Interprétation ORBIT : suivre ensemble composition sectorielle, participation, recrutement et expérience professionnelle avant de conclure à un effet de l’IA ou à une vitesse nationale particulière.",
+      "refs": [
+        "ORBIT-20261207-01",
+        "ORBIT-20261207-05",
+        "ORBIT-KE01-R06",
+        "ORBIT-KE01-L06"
+      ]
+    },
+    {
+      "title": "Organisation et travail : la frontière utile est celle des activités déléguées",
+      "text": "Le compte rendu OIT sur les inspections et les déclarations HAIP présentent des dispositifs différents, mais soulèvent une même question pratique : qui comprend, autorise et peut interrompre l’activité assistée? Les exemples de ciblage ne démontrent pas des gains d’inspection, et les contrôles rapportés par les participants HAIP ne prouvent pas leur efficacité. Pour un régulateur, la piste consiste à tester la sélection des dossiers, les erreurs, les dérogations et la reprise. La responsabilité ne se résume pas à conserver un humain au dernier écran.",
+      "refs": [
+        "ORBIT-20261207-02",
+        "ORBIT-20261207-03",
+        "ORBIT-KE01-R04"
+      ]
+    },
+    {
+      "title": "Travailleur et RH : rendre les mobilités possibles, pas seulement les dessiner",
+      "text": "Gartner propose de relier les parcours aux chaînes de valeur et aux compétences. Le nouveau rapport mondial examine les transitions entre métiers et les besoins d’apprentissage attendus. Ce sont des matériaux pour construire des hypothèses, pas une garantie de postes accessibles ou de formation financée. L’essai bureautique déjà capitalisé montrait que le temps dégagé ne transforme pas spontanément la composition du travail. Interprétation ORBIT : un parcours devient crédible lorsqu’il réunit un besoin de contribution, un apprentissage soutenu, des critères d’accès et une possibilité réelle de mobilité.",
+      "refs": [
+        "ORBIT-20261207-04",
+        "ORBIT-20261207-05",
+        "ORBIT-KE01-F06",
+        "ORBIT-KE01-R10"
+      ]
+    },
+    {
+      "title": "Ce que les horizons permettent de voir, et ce qui reste à démontrer",
+      "text": "Les nouvelles sources renforcent la pertinence de suivre séparément possibilités techniques, organisation, tâches, capacités humaines et emploi. Elles ne donnent pas des séries comparables permettant de classer leurs vitesses. Le décalage entre contrôles d’un agent et interactions entre agents est documenté par des déclarations; le passage d’un parcours proposé à une mobilité réalisée reste à vérifier. Une lecture par horizons est utile lorsqu’elle conserve ces différences de preuve et fait émerger des questions testables, plutôt qu’un récit automatique de retard ou d’avance.",
+      "refs": [
+        "ORBIT-20261207-03",
+        "ORBIT-20261207-04",
+        "ORBIT-20261207-05"
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "key": "valeur",
+      "title": "Valeur et refonte du travail",
+      "state": "Précision opérationnelle",
+      "text": "L’inspection assistée apporte des exemples d’activités à évaluer. Aucun nouveau gain causal de productivité n’est établi dans cette sélection."
+    },
+    {
+      "key": "responsabilite",
+      "title": "Responsabilité et jugement",
+      "state": "Renforcement descriptif",
+      "text": "Les déclarations agentiques et le compte rendu OIT précisent permissions, compréhension et reprise. La présence de contrôles ne démontre pas leur efficacité."
+    },
+    {
+      "key": "resilience",
+      "title": "Résilience des systèmes",
+      "state": "Signal à approfondir",
+      "text": "Les interactions entre agents ouvrent une question de propagation et d’interruption. Aucun test de résilience systémique n’est ajouté."
+    },
+    {
+      "key": "parcours",
+      "title": "Entrées de carrière et reproduction de l’expertise",
+      "state": "Élargissement aux mobilités",
+      "text": "Les propositions de parcours et les anticipations de transitions complètent le suivi des débutants; leur accessibilité réelle demeure à observer."
+    },
+    {
+      "key": "capacites",
+      "title": "Architecture des capacités et moteurs multiples",
+      "state": "Renforcement prospectif, réalisation non démontrée",
+      "text": "Les anticipations mondiales relient plusieurs moteurs, mais ne décrivent ni une cible locale d’effectifs ni la vitesse constatée de chaque horizon."
+    }
+  ],
+  "tensions": [
+    "Anticipations mondiales à 2032 et observations mensuelles locales ne mesurent pas la même trajectoire.",
+    "Autonomie technique et capacité humaine de contrôle doivent être éprouvées ensemble.",
+    "Parcours proposés, temps de développement disponible et possibilités réelles de mobilité peuvent diverger.",
+    "Déclarations de pratiques et preuve d’efficacité demandent des vérifications différentes."
+  ],
+  "priorities": [
+    "Définir des séries de veille comparables par horizon : période, population, métrique et limites avant toute comparaison de rythme.",
+    "Tester un usage de ciblage ou de délégation avec référence de qualité, analyse des erreurs et mécanisme de reprise.",
+    "Relier les priorités de capacités aux parcours, au temps de formation et aux possibilités vérifiables de mobilité."
+  ],
+  "prospective": "Scénarios ORBIT, non prévisions des sources. À 2030, une intégration sélective pourrait combiner délégation bornée et développement de capacités si les résultats et contrôles sont éprouvés. Une autre trajectoire laisserait des outils disponibles mais une faible capacité de réaffectation. À 2035, des parcours de mobilité soutenus pourraient favoriser le renouvellement de l’expertise; leur absence pourrait fragiliser ce renouvellement même avec des gains sur certaines tâches. Aucune probabilité ni comparaison de vitesse n’est établie.",
+  "limits": "Sélection raisonnée de cinq dossiers, avec rattrapage de la semaine précédente; aucune preuve retenue comme publication postérieure au 5 décembre. EPA descriptive, compte rendu de pratiques OIT, déclarations HAIP volontaires, communiqué Gartner sans rapport sous licence et enquête WEF d’anticipations. Le cadre WEF exclut petites entreprises et secteur informel; il ne fournit pas une prévision locale. Statistique Canada et ISQ reposent sur la même EPA et restent une fiche. Gartner réutilise notamment une enquête déjà citée dans le corpus : pas de réplication indépendante. Les conclusions éditoriales sont des interprétations; aucun reclassement causal, aucune recertification des 42 fiches antérieures.",
+  "references": [
+    {
+      "id": "ORBIT-20261207-01",
+      "title": "Labour Force Survey, November 2026; résultats pour le Québec",
+      "org": "Statistique Canada / Institut de la statistique du Québec",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
+    },
+    {
+      "id": "ORBIT-20261207-02",
+      "title": "How AI and data mining can support labour inspectorates",
+      "org": "Organisation internationale du Travail / Benelux",
+      "url": "https://www.ilo.org/resource/news/how-ai-and-data-mining-can-support-labour-inspectorates"
+    },
+    {
+      "id": "ORBIT-20261207-03",
+      "title": "Governing agentic AI: early findings from the HAIP 2.0 reporting framework",
+      "org": "OCDE.AI — Lucia Russo et Eunseo Dana Choi",
+      "url": "https://oecd.ai/en/wonk/governing-agentic-ai-early-findings-from-the-haip-2-0-reporting-framework"
+    },
+    {
+      "id": "ORBIT-20261207-04",
+      "title": "Gartner HR Research Reveals Organizations Must Build Directional Career Paths, Not Step-by-Step Career Paths",
+      "org": "Gartner",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-30-gartner-hr-research-reveals-organizations-must-build-directional-career-paths-not-step-by-step-career-paths"
+    },
+    {
+      "id": "ORBIT-20261207-05",
+      "title": "The Future of Jobs Report 2027",
+      "org": "World Economic Forum",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027"
+    },
+    {
+      "id": "ORBIT-KE01-F06",
+      "title": "Shifting Work Patterns with Generative AI",
+      "org": "NBER / Microsoft Research / Harvard Business School",
+      "url": "https://www.nber.org/papers/w33795"
+    },
+    {
+      "id": "ORBIT-KE01-R04",
+      "title": "Agentic AI in organisations: Early insights from practitioner interviews",
+      "org": "OCDE / Centre de Tokyo de la communauté GPAI",
+      "url": "https://www.oecd.org/en/publications/agentic-ai-in-organisations_1257a26f-en.html"
+    },
+    {
+      "id": "ORBIT-KE01-R06",
+      "title": "Les taux d’embauche et de cessation d’emploi à l’ère de l’intelligence artificielle générative : premiers résultats",
+      "org": "Statistique Canada — Mehdi et Frenette",
+      "url": "https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-fra.htm"
+    },
+    {
+      "id": "ORBIT-KE01-L06",
+      "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+      "org": "Stanford Digital Economy Lab — Brynjolfsson, Chandar et Chen",
+      "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/"
+    },
+    {
+      "id": "ORBIT-KE01-R10",
+      "title": "Gartner HR Research Finds 77% of Board Members Expect AI to Deliver Productivity and Cost Savings, Yet Just 3% of Organizations Exceed Cost Savings Goals Via Productivity",
+      "org": "Gartner",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-26-gartner-hr-research-finds-77-percent-of-board-members-expect-ai-to-deliver-productivity-and-cost-savings-yet-just-3-percent-of-organizations-exceed-cost-savings-goals-via-productivity"
+    }
+  ]
+}
