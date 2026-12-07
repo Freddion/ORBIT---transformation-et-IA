@@ -4,7 +4,7 @@ Signal ajoute une lecture médiatique à l'observatoire. Il complète Horizons e
 
 ## Lecture et compatibilité
 
-Accès par la navigation latérale, le menu et la barre mobile (six destinations), ainsi que l'accueil. Filtres cumulatifs : territoire du sujet (Monde, Canada, Québec), média, objet de transformation et recherche. Le territoire d'un article décrit son sujet, pas le siège du média. Les articles québécois peuvent aussi porter le contexte Canada. L'éditorial garde le périmètre complet de l'édition quand les articles sont filtrés.
+Accès par la navigation latérale, le menu et la barre mobile (quatre destinations depuis la consultation simplifiée 1.15.2), ainsi que l'accueil. Filtres cumulatifs : territoire du sujet (Monde, Canada, Québec), média, objet de transformation et recherche. Le territoire d'un article décrit son sujet, pas le siège du média. Les articles québécois peuvent aussi porter le contexte Canada. L'éditorial garde le périmètre complet de l'édition quand les articles sont filtrés.
 
 Catalogue public indépendant `signals/index.json`, éditions `orbit-signal-1`, schéma `docs/schemas/signal.schema.json`. Chargement à l'ouverture du site et bouton Actualiser Signal, avec `fetchJSON` sans cache. Les éditions sont archivées, la plus récente est sélectionnée ; si une actualisation échoue, le dernier ensemble chargé dans cette session est conservé et l'échec affiché. Un démarrage hors ligne sans données chargées affiche une indisponibilité ; il n'existe pas de copie Signal persistante hors ligne. Les archives ne sont pas fusionnées avec le registre scientifique.
 

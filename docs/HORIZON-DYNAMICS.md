@@ -7,3 +7,5 @@ Accueil : Perspective, horizons, questions de désynchronisation, dernières pub
 La vélocité ne se déduit ni du nombre de fiches ni de leur date. Évaluer dynamique, vélocité, maturité, frictions et propagation à partir de séries comparables, de périodes explicites, de sources originales et de preuves contradictoires. En l'absence de telles preuves : non évalué. Les synthèses longitudinales et les comparaisons de vitesse argumentées restent à produire. Les résumés actuels sont ceux des fiches, non des synthèses indépendantes.
 
 Cadence cible : veille hebdomadaire, analyse mensuelle des décalages, réévaluation trimestrielle, bilan annuel. Conserver les données, préférences et schémas historiques. Aucun changement aux éditions dans cette livraison.
+
+Depuis la révision de consultation 1.15.2, Canada et Québec sont deux horizons distincts (huit au total). Perspective est intégrée à L’essentiel et les analyses sont accessibles en approfondissement. Voir [CONSULTATION.md](CONSULTATION.md).
