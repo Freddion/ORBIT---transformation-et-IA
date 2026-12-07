@@ -1,0 +1,333 @@
+{
+  "schema": "orbit-perspective-1",
+  "id": "perspective-2026-12-07-bilan",
+  "date": "2026-12-07",
+  "title": "L’IA se diffuse ; la transformation se joue dans le travail",
+  "subtitle": "Bilan transversal du corpus : usages, productivité, emploi, gouvernance et enjeux RH au Canada et au Québec.",
+  "excerpt": "Les fiches décrivent une diffusion des usages et des effets locaux contrastés, avec des preuves encore limitées sur la transformation durable des organisations. Les données canadiennes ne démontrent pas de rupture générale de l’emploi liée à l’IA, tandis qu’un signal américain appelle à suivre la relève. Pour les RH, le bilan déplace l’attention vers les activités réellement modifiées, les conditions d’apprentissage, l’accès aux parcours et la qualité du travail. Les écarts entre ces dimensions sont des questions à documenter, pas une mesure établie de leur vitesse.",
+  "status": "Analyse éditoriale à valider",
+  "corpus": [
+    "ORBIT-KE01-F14",
+    "ORBIT-KE01-F15",
+    "ORBIT-KE01-F16",
+    "ORBIT-KE01-F10",
+    "ORBIT-KE01-R05",
+    "ORBIT-KE01-F12",
+    "ORBIT-KE01-F06",
+    "ORBIT-KE01-F08",
+    "ORBIT-KE01-L02",
+    "ORBIT-KE01-R06",
+    "ORBIT-KE01-L01",
+    "ORBIT-KE01-L06",
+    "ORBIT-20261207-01",
+    "ORBIT-KE01-F09",
+    "ORBIT-KE01-F13",
+    "ORBIT-KE01-R08",
+    "ORBIT-20261207-02",
+    "ORBIT-20261207-03",
+    "ORBIT-KE01-R04",
+    "ORBIT-KE01-R07",
+    "ORBIT-20261207-04",
+    "ORBIT-KE01-F03",
+    "ORBIT-KE01-R11"
+  ],
+  "sections": [
+    {
+      "title": "Le mouvement de fond : plusieurs transformations se superposent",
+      "text": "Le corpus invite à élargir le regard au-delà de l’IA. Les travaux de l’OCDE sur le vieillissement placent la participation au travail, la productivité et la transmission des capacités parmi les enjeux de long terme. Ceux sur la transition climatique décrivent des déplacements entre secteurs, régions et compétences, qu’un solde global d’emplois peut masquer. L’examen économique du Canada ajoute les contraintes de diffusion technologique, de concurrence, de commerce et d’adaptation climatique. Ces travaux ont des périodes et des méthodes différentes ; ils ne constituent pas une photographie commune de décembre 2026.\n\nLecture ORBIT : les organisations devront souvent adapter leurs capacités sous plusieurs contraintes simultanées. Le risque serait de traiter toute difficulté de recrutement, tout changement de métier ou tout besoin de formation comme une conséquence de l’IA. Le bilan fait plutôt émerger une question de planification : quelles contributions deviennent nécessaires, quelles capacités se raréfient et quelles transitions faut-il rendre possibles?",
+      "refs": [
+        "ORBIT-KE01-F14",
+        "ORBIT-KE01-F15",
+        "ORBIT-KE01-F16"
+      ]
+    },
+    {
+      "title": "La diffusion progresse ; la profondeur de transformation reste à établir",
+      "text": "Statistique Canada rapporte que 19,2 % des entreprises utilisent l’IA à des fins de production au deuxième trimestre de 2026, contre 6,1 % deux ans auparavant. Cette diffusion reste sectoriellement inégale : la finance et les assurances atteignent 40,4 % dans cette enquête. Une publication distincte examine les intentions pour les douze mois suivants ; elle ne mesure pas les projets effectivement réalisés.\n\nAu Québec, l’ISQ décrit des adaptations des flux de travail et de la formation parmi les entreprises utilisatrices, à partir de données de 2024–2025. On ne peut pas comparer directement ce portrait à un taux canadien de 2026 pour conclure à un retard québécois. Le résultat utile est plus précis : l’acquisition d’outils s’accompagne de besoins de mise en œuvre, mais les taux d’adoption ne disent ni combien de processus ont changé ni avec quels résultats. Pour une organisation, la veille doit donc passer du nombre d’utilisateurs aux activités réellement modifiées, à leur qualité et à leurs effets collectifs.",
+      "refs": [
+        "ORBIT-KE01-F10",
+        "ORBIT-KE01-R05",
+        "ORBIT-KE01-F12"
+      ]
+    },
+    {
+      "title": "Du temps gagné à la capacité collective : le passage n’est pas automatique",
+      "text": "L’expérience bureautique auprès de 7 137 travailleurs dans 66 entreprises apporte un résultat important : les utilisateurs du groupe traité économisent du temps de courriel, sans modification détectée de la quantité ou de la composition des tâches après l’accès individuel à l’outil. Elle ne démontre ni une hausse équivalente de la production ni un rendement financier. À l’inverse, l’expérience menée chez Procter & Gamble montre que l’assistance peut améliorer la combinaison d’expertises dans un défi d’innovation. Son périmètre ne permet pas de redimensionner une équipe permanente.\n\nLe contrepoint METR rappelle l’importance du contexte : un ralentissement a été mesuré chez des développeurs experts avec les outils du début de 2025 ; le suivi de 2026 comporte des biais qui empêchent d’en tirer une estimation actuelle fiable. Ces résultats ne s’annulent pas. Ils montrent qu’un outil peut aider une activité et en compliquer une autre. Lecture ORBIT : le travail d’organisation devient central — choisir les usages, revoir les enchaînements, décider de la réaffectation du temps et mesurer la qualité finale.",
+      "refs": [
+        "ORBIT-KE01-F06",
+        "ORBIT-KE01-F08",
+        "ORBIT-KE01-L02"
+      ]
+    },
+    {
+      "title": "Emploi : un signal préoccupant pour la relève, sans verdict général",
+      "text": "Les données canadiennes sur les embauches et les cessations jusqu’en août 2026 ne permettent pas d’établir une rupture généralisée attribuable à l’essor de l’IA. L’étude danoise du NBER observe des changements de tâches sans effet important détecté sur les revenus et les heures enregistrées dans son cadre d’analyse. Aux États-Unis, Stanford relève en revanche un signal défavorable ciblé pour les jeunes travailleurs des professions exposées, principalement lié aux embauches. Les auteurs ne présentent pas ce résultat descriptif comme une causalité démontrée.\n\nCette confrontation évite deux raccourcis : annoncer une disparition générale des emplois ou conclure que rien ne change. Les pays, les groupes étudiés et les variables mesurées diffèrent. Une organisation peut réduire certaines occasions d’entrée dans un métier alors même que son effectif total paraît stable. Pour les RH, la question de veille devient donc plus fine : comment évoluent les recrutements débutants, les tâches d’apprentissage, les départs, les mobilités et les possibilités d’acquérir de l’expérience?",
+      "refs": [
+        "ORBIT-KE01-R06",
+        "ORBIT-KE01-L01",
+        "ORBIT-KE01-L06"
+      ]
+    },
+    {
+      "title": "Canada et Québec : croiser la conjoncture, l’exposition et les usages",
+      "text": "Le point de novembre fait état d’une hausse d’environ 24 000 emplois au Canada et d’un chômage à 6,4 %. Le recul du chômage accompagne aussi une baisse du nombre de personnes en recherche ; il ne résume donc pas à lui seul un raffermissement de la demande. Les données québécoises issues de la même enquête sont réunies dans la fiche conjoncturelle et ne comptent pas comme une confirmation indépendante. Cette variation mensuelle n’identifie aucun effet de l’IA.\n\nLes estimations de Statistique Canada et de l’ISQ sur l’exposition professionnelle éclairent une autre dimension : les emplois qualifiés et certaines professions à forte présence féminine peuvent être particulièrement concernés par une modification des tâches. Exposition, complémentarité possible et suppression de poste restent trois notions différentes. Le sondage CRIMT/IVADO ajoute le vécu de travailleurs québécois, où l’adaptation, la confidentialité et les inégalités occupent une place importante. La lecture locale doit réunir ces regards sans fusionner leurs populations ni leurs taux.",
+      "refs": [
+        "ORBIT-20261207-01",
+        "ORBIT-KE01-F09",
+        "ORBIT-KE01-F13",
+        "ORBIT-KE01-R08"
+      ]
+    },
+    {
+      "title": "Organisation et gouvernance : donner les moyens de comprendre et de reprendre",
+      "text": "Les usages de ciblage présentés par l’OIT pour l’inspection du travail associent registres, classification de textes et sélection des contrôles par risque. Le compte rendu souligne que les professionnels doivent comprendre la sélection et pouvoir s’écarter du modèle. Il ne fournit pas d’évaluation causale des gains, des erreurs ou de l’impact social. Dans un autre dispositif, les déclarations HAIP analysées sur OCDE.AI montrent une attention encore inégale aux interactions entre agents. Une pratique déclarée n’est pas un contrôle de sécurité indépendamment éprouvé.\n\nLe rapprochement porte sur la responsabilité, pas sur une efficacité démontrée commune. À mesure que des activités sont déléguées, il faut savoir qui autorise l’action, quelles traces permettent de la comprendre et qui peut l’interrompre. Pour un régulateur, la transposition doit tenir compte des pouvoirs et des obligations propres à ses activités. Conséquence organisationnelle proposée par ORBIT : tester ensemble la performance du dispositif, la capacité humaine de contestation et les conditions de reprise, plutôt que limiter l’évaluation à la réponse produite.",
+      "refs": [
+        "ORBIT-20261207-02",
+        "ORBIT-20261207-03",
+        "ORBIT-KE01-R04"
+      ]
+    },
+    {
+      "title": "Pour les RH : développer les capacités sans laisser disparaître les occasions d’apprendre",
+      "text": "Trois enjeux RH ressortent du bilan. Le premier est le diagnostic. CIRANO distingue les lacunes de compétences perçues, les difficultés de recrutement et le manque de candidats intéressés ; ces situations n’appellent pas nécessairement la même réponse. Ses données de référence, antérieures à l’IA générative grand public et excluant l’administration publique, servent ici à poser une distinction, pas à mesurer la situation actuelle d’un régulateur.\n\nLe deuxième enjeu est le parcours réel. Gartner propose de relier les carrières aux chaînes de valeur et aux compétences ; le communiqué accessible ne démontre pas l’efficacité de cette approche sur la rétention. Un parcours affiché ne garantit ni un poste accessible ni du temps d’apprentissage. Le troisième est la qualité du travail. Les gestionnaires interrogés par l’OCDE rapportent des avantages du management algorithmique, tandis que des salariés étudiés par Eurofound déclarent davantage de tensions et d’exigences. Les dispositifs diffèrent et les associations ne prouvent pas une causalité. Leur confrontation invite cependant à examiner ensemble efficacité, autonomie, charge et possibilités de développement.",
+      "refs": [
+        "ORBIT-KE01-R07",
+        "ORBIT-20261207-04",
+        "ORBIT-KE01-F03",
+        "ORBIT-KE01-R11"
+      ]
+    },
+    {
+      "title": "Ce que l’on peut retenir — et ce qui reste ouvert",
+      "text": "Le bilan ne permet pas de classer la vitesse de transformation des pays ou des horizons. Il permet de distinguer quatre étapes à observer séparément : l’usage d’un outil, l’évolution d’une tâche, la reconfiguration d’un processus et le résultat pour l’organisation ou les personnes. Un progrès à une étape ne prouve pas que les suivantes sont acquises.\n\nInterprétation ORBIT : pour les organisations intensives en connaissances, l’enjeu commun du corpus est la conversion des possibilités en capacités soutenables. Cela passe par des choix de travail, d’apprentissage et de responsabilité dont les effets doivent être vérifiés. La veille suivante devrait rechercher ce qui manque encore ici : résultats durables de processus remaniés, qualité et charge mesurées, accès réel aux mobilités et trajectoires des débutants. Une absence de résultat détecté doit rester visible autant qu’une réussite. C’est à cette condition que l’éditorial aide à comprendre les transformations sans transformer des signaux hétérogènes en certitudes.",
+      "refs": [
+        "ORBIT-KE01-F06",
+        "ORBIT-KE01-L02",
+        "ORBIT-KE01-R06",
+        "ORBIT-20261207-04"
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "key": "valeur",
+      "title": "De l’usage à la capacité collective",
+      "state": "Approfondie dans le bilan",
+      "text": "L’essai bureautique, l’expérience d’innovation et le contrepoint METR décrivent des résultats différents selon les tâches. Ils renforcent la nécessité de mesurer les effets au niveau du processus avant de déduire un gain organisationnel."
+    },
+    {
+      "key": "responsabilite",
+      "title": "La délégation suppose une capacité de reprise",
+      "state": "Précisée dans le bilan",
+      "text": "Les inspections assistées et les déclarations de gouvernance agentique posent la question de la compréhension et du contrôle. Le corpus documente des pratiques et principes, pas leur efficacité universelle."
+    },
+    {
+      "key": "parcours",
+      "title": "Préserver les conditions d’apprentissage et de mobilité",
+      "state": "Approfondie dans le bilan",
+      "text": "Le signal américain sur les débutants, les flux d’emploi canadiens et les propositions de parcours appellent un suivi séparé des entrées dans les métiers, des tâches formatrices et des mobilités accessibles."
+    },
+    {
+      "key": "capacites",
+      "title": "Relier technologie et autres moteurs de transformation",
+      "state": "Élargie dans le bilan",
+      "text": "Vieillissement, transition climatique et contexte économique remettent les choix de capacités dans un cadre plus large que l’adoption de l’IA. Les temporalités et statuts des sources restent distincts."
+    },
+    {
+      "key": "resilience",
+      "title": "Vérifier la robustesse plutôt que l’inférer",
+      "state": "Maintenue comme question ouverte",
+      "text": "La possibilité de contester, d’interrompre ou de reprendre une activité déléguée doit être éprouvée. Ce bilan ne fournit pas de nouvel indicateur de cyberrésilience ni de démonstration d’efficacité des contrôles."
+    }
+  ],
+  "tensions": [
+    "Un résultat favorable sur une tâche peut coexister avec une absence de réorganisation ou de gain collectif démontré.",
+    "Une situation agrégée relativement stable peut masquer des difficultés d’entrée dans certains métiers.",
+    "Les avantages perçus par les gestionnaires et les tensions rapportées par les salariés ne sont pas une mesure commune de la qualité du travail.",
+    "Un parcours proposé, une intention d’adoption ou une pratique de contrôle déclarée ne constituent pas une réalisation évaluée."
+  ],
+  "priorities": [
+    "Observer un processus complet : qualité, délais, charge de vérification et réaffectation effective du temps, avec une situation de référence.",
+    "Suivre les recrutements et parcours par niveau d’expérience, en distinguant conjoncture, choix organisationnels et hypothèses sur l’IA.",
+    "Vérifier les conditions d’apprentissage et de mobilité : activités formatrices, temps disponible, soutien, critères d’accès et postes accessibles.",
+    "Documenter les résultats négatifs, les écarts entre groupes et les limites de contrôle avant d’élargir un usage."
+  ],
+  "prospective": "Hypothèse ORBIT, et non prévision issue des études : si les tâches courantes sont déléguées plus vite que les occasions d’apprentissage ne sont reconstruites, une organisation pourrait gagner du temps à court terme et fragiliser sa relève à moyen terme. Une autre trajectoire consisterait à réinvestir explicitement ce temps dans l’apprentissage, la qualité et la coopération. Pour départager ces scénarios, suivre les entrées dans les métiers, l’autonomie acquise, la qualité des décisions et les mobilités réalisées ; le volume d’outils ou de formations ne suffira pas.",
+  "limits": "Bilan interprétatif de fiches déjà capitalisées, sans nouvelle campagne de recherche ni nouvelle vérification intégrale des publications originales dans cette révision. Sélection thématique du corpus, non revue systématique ; elle associe essais de terrain, observations statistiques, enquêtes déclaratives, comptes rendus, recommandations et scénarios de périodes différentes. Plusieurs fiches partagent une enquête ou une famille d’indicateurs : leur nombre ne mesure pas l’indépendance des preuves. Les accès partiels restent ceux documentés dans les fiches, notamment pour Gartner et Eurofound. Les recommandations et questions RH sont des propositions ORBIT à examiner, sans validation d’efficacité propre à un régulateur. Les changements de libellé des tendances décrivent l’approfondissement de la lecture, pas une accélération mesurée du monde réel.",
+  "references": [
+    {
+      "id": "ORBIT-KE01-F14",
+      "title": "Vieillissement : préserver les capacités et organiser la transmission",
+      "org": "OCDE",
+      "url": "https://www.oecd.org/en/publications/oecd-employment-outlook-2025_194a947b-en/full-report/executive-summary_642932a9.html"
+    },
+    {
+      "id": "ORBIT-KE01-F15",
+      "title": "Transition climatique : les réallocations comptent davantage qu’un solde global d’emplois",
+      "org": "OCDE",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/07/oecd-employment-outlook-2024_abc8ad82/ac8b3538-en.pdf"
+    },
+    {
+      "id": "ORBIT-KE01-F16",
+      "title": "Canada : productivité, commerce et climat transforment simultanément les besoins",
+      "org": "OCDE",
+      "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-canada-2025_28f9e02c-en/full-report.html"
+    },
+    {
+      "id": "ORBIT-KE01-F10",
+      "title": "Canada, T2 2026 : adoption sectorielle et ajustements de formation",
+      "org": "Statistique Canada — Do, Sood et Johnston",
+      "url": "https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm"
+    },
+    {
+      "id": "ORBIT-KE01-R05",
+      "title": "Canada, T3 2026 : intentions d’adoption en hausse, réalisations à suivre",
+      "org": "Statistique Canada",
+      "url": "https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026013-eng.htm"
+    },
+    {
+      "id": "ORBIT-KE01-F12",
+      "title": "Québec : les flux de travail et la formation accompagnent l’adoption",
+      "org": "Institut de la statistique du Québec — Pascasie Nikuze",
+      "url": "https://statistique.quebec.ca/fr/produit/publication/adoption-et-utilisation-intelligence-artificielle-entreprises-au-quebec-2024-2025"
+    },
+    {
+      "id": "ORBIT-KE01-F06",
+      "title": "Copilot au travail : du temps économisé sans refonte spontanée des tâches",
+      "org": "NBER / Microsoft Research / Harvard Business School",
+      "url": "https://www.nber.org/papers/w33795"
+    },
+    {
+      "id": "ORBIT-KE01-F08",
+      "title": "Équipes : l’IA peut rapprocher les expertises dans un défi d’innovation",
+      "org": "NBER / Harvard Business School et coauteurs",
+      "url": "https://www.nber.org/papers/w33641"
+    },
+    {
+      "id": "ORBIT-KE01-L02",
+      "title": "Productivité : un ralentissement mesuré en 2025, puis une mise à jour difficile à interpréter",
+      "org": "METR",
+      "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+    },
+    {
+      "id": "ORBIT-KE01-R06",
+      "title": "Canada : les flux d’emploi ne confirment pas une rupture généralisée due à l’IA",
+      "org": "Statistique Canada — Mehdi et Frenette",
+      "url": "https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-fra.htm"
+    },
+    {
+      "id": "ORBIT-KE01-L01",
+      "title": "Danemark : transformation des tâches sans effet détectable important sur heures et revenus",
+      "org": "NBER — Anders Humlum et Emilie Vestergaard",
+      "url": "https://www.nber.org/papers/w33777"
+    },
+    {
+      "id": "ORBIT-KE01-L06",
+      "title": "Débutants aux États-Unis : un signal d’emploi ciblé, sans causalité établie",
+      "org": "Stanford Digital Economy Lab — Brynjolfsson, Chandar et Chen",
+      "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/"
+    },
+    {
+      "id": "ORBIT-20261207-01",
+      "title": "Canada et Québec : lire le chômage avec l’activité et les écarts sectoriels",
+      "org": "Statistique Canada / Institut de la statistique du Québec",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
+    },
+    {
+      "id": "ORBIT-KE01-F09",
+      "title": "Canada : l’exposition professionnelle ne mesure pas les pertes d’emplois",
+      "org": "Statistique Canada — Mehdi et Morissette",
+      "url": "https://www150.statcan.gc.ca/n1/pub/11f0019m/11f0019m2024005-eng.htm"
+    },
+    {
+      "id": "ORBIT-KE01-F13",
+      "title": "Québec : les femmes et les emplois qualifiés sont particulièrement exposés",
+      "org": "Institut de la statistique du Québec — Luc Cloutier-Villeneuve",
+      "url": "https://statistique.quebec.ca/fr/fichier/exposition-professions-intelligence-artificielle-2024.pdf"
+    },
+    {
+      "id": "ORBIT-KE01-R08",
+      "title": "Québec : l’expérience des travailleurs appelle une transformation discutée",
+      "org": "CRIMT / IVADO — Racine, Registre Ricardeau et Gesualdi-Fecteau",
+      "url": "https://www.crimt.net/2026/10/15/intelligence-artificielle-au-travail-les-travailleurs-quebecois-davantage-preoccupes-par-ladaptation-que-par-leur-remplacement/"
+    },
+    {
+      "id": "ORBIT-20261207-02",
+      "title": "Inspection assistée par l’IA : cibler les contrôles tout en préservant la discrétion professionnelle",
+      "org": "Organisation internationale du Travail / Benelux",
+      "url": "https://www.ilo.org/resource/news/how-ai-and-data-mining-can-support-labour-inspectorates"
+    },
+    {
+      "id": "ORBIT-20261207-03",
+      "title": "Gouvernance agentique : les déclarations HAIP révèlent des angles morts entre agents",
+      "org": "OCDE.AI — Lucia Russo et Eunseo Dana Choi",
+      "url": "https://oecd.ai/en/wonk/governing-agentic-ai-early-findings-from-the-haip-2-0-reporting-framework"
+    },
+    {
+      "id": "ORBIT-KE01-R04",
+      "title": "Agentique : des pratiques émergentes, sans rendement universel démontré",
+      "org": "OCDE / Centre de Tokyo de la communauté GPAI",
+      "url": "https://www.oecd.org/en/publications/agentic-ai-in-organisations_1257a26f-en.html"
+    },
+    {
+      "id": "ORBIT-KE01-R07",
+      "title": "Québec : diagnostiquer les compétences et l’attractivité avant de parler de pénurie",
+      "org": "CIRANO — Benoit Dostie et Geneviève Dufour",
+      "url": "https://cirano.qc.ca/index.php/fr/sommaires/2026RP-20"
+    },
+    {
+      "id": "ORBIT-20261207-04",
+      "title": "Gartner : relier les parcours de carrière aux chaînes de valeur et aux compétences",
+      "org": "Gartner",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-30-gartner-hr-research-reveals-organizations-must-build-directional-career-paths-not-step-by-step-career-paths"
+    },
+    {
+      "id": "ORBIT-KE01-F03",
+      "title": "Management algorithmique : gains perçus et responsabilité incertaine coexistent",
+      "org": "OCDE — Milanez, Lemmens et Ruggiu",
+      "url": "https://www.oecd.org/en/publications/algorithmic-management-in-the-workplace_287c13c4-en.html"
+    },
+    {
+      "id": "ORBIT-KE01-R11",
+      "title": "Management algorithmique : l’expérience des salariés révèle une intensification associée",
+      "org": "Eurofound",
+      "url": "https://www.eurofound.europa.eu/en/publications/all/algorithmic-management-in-european-workplaces"
+    }
+  ],
+  "hrQuestions": [
+    {
+      "question": "Où réinvestir le temps effectivement dégagé?",
+      "why": "Vérifier qu’une économie sur une tâche devient un résultat utile, plutôt que présumer une capacité disponible ou une réduction d’effectif.",
+      "refs": [
+        "ORBIT-KE01-F06",
+        "ORBIT-KE01-F08",
+        "ORBIT-KE01-L02"
+      ]
+    },
+    {
+      "question": "Comment préserver l’entrée dans les métiers et les tâches qui forment?",
+      "why": "Examiner recrutements débutants, encadrement et occasions d’exercer son jugement, sans attribuer d’emblée leur évolution à l’IA.",
+      "refs": [
+        "ORBIT-KE01-L06",
+        "ORBIT-KE01-R06"
+      ]
+    },
+    {
+      "question": "Qu’est-ce qui rend une mobilité réellement accessible?",
+      "why": "Distinguer un parcours annoncé de ses conditions concrètes : temps, apprentissage, critères d’accès, accompagnement et poste disponible.",
+      "refs": [
+        "ORBIT-20261207-04",
+        "ORBIT-KE01-R07"
+      ]
+    },
+    {
+      "question": "Qui mesure la qualité du travail et qui peut contester une décision assistée?",
+      "why": "Évaluer ensemble charge, autonomie, qualité et reprise humaine, en confrontant le regard de l’employeur à celui des travailleurs.",
+      "refs": [
+        "ORBIT-KE01-F03",
+        "ORBIT-KE01-R11",
+        "ORBIT-20261207-02"
+      ]
+    }
+  ]
+}

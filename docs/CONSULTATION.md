@@ -26,3 +26,5 @@ Les catalogues, les éditions, les schémas, les archives, les préférences loc
 Contrôles : tests de synchronisation réels, tests Signal, filtres et navigation de consultation, schéma Signal, puis vérification des fichiers publiés et du parcours dans le navigateur. Ne pas assimiler les tests DOM à un essai sur le téléphone personnel de l'utilisateur.
 
 Test DOM reproductible : installer `linkedom` dans un répertoire temporaire, puis lancer `NODE_PATH=/tmp/orbit-dom/node_modules node scripts/test-consultation.cjs`. Cette dépendance de test n’est pas chargée par le site.
+
+Depuis 1.15.3 : le bilan éditorial complet est visible directement ; les questions RH peuvent être spécifiques et sourcées via le champ facultatif `hrQuestions`. Les anciennes archives restent compatibles. Protocole : [EDITORIAL.md](EDITORIAL.md).

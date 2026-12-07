@@ -2,18 +2,157 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "ORBIT Perspective contract (Foundation 1.14)",
   "type": "object",
-  "required": ["schema", "id", "date", "title", "subtitle", "excerpt", "status", "corpus", "sections", "trends", "tensions", "priorities", "prospective", "limits", "references"],
+  "required": [
+    "schema",
+    "id",
+    "date",
+    "title",
+    "subtitle",
+    "excerpt",
+    "status",
+    "corpus",
+    "sections",
+    "trends",
+    "tensions",
+    "priorities",
+    "prospective",
+    "limits",
+    "references"
+  ],
   "properties": {
-    "schema": {"const": "orbit-perspective-1"},
-    "id": {"type": "string", "minLength": 1},
-    "date": {"type": "string", "format": "date"},
-    "title": {"type": "string"}, "subtitle": {"type": "string"}, "excerpt": {"type": "string"},
-    "status": {"type": "string"}, "prospective": {"type": "string"}, "limits": {"type": "string"},
-    "corpus": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
-    "sections": {"type": "array", "items": {"type": "object", "required": ["title", "text", "refs"], "properties": {"title": {"type": "string"}, "text": {"type": "string"}, "refs": {"type": "array", "items": {"type": "string"}}}}},
-    "trends": {"type": "array", "items": {"type": "object", "required": ["key", "title", "state", "text"], "additionalProperties": {"type": "string"}}},
-    "tensions": {"type": "array", "items": {"type": "string"}},
-    "priorities": {"type": "array", "items": {"type": "string"}},
-    "references": {"type": "array", "items": {"type": "object", "required": ["id", "title", "org", "url"], "additionalProperties": {"type": "string"}}}
+    "schema": {
+      "const": "orbit-perspective-1"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "excerpt": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "prospective": {
+      "type": "string"
+    },
+    "limits": {
+      "type": "string"
+    },
+    "corpus": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "title",
+          "text",
+          "refs"
+        ],
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "trends": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "key",
+          "title",
+          "state",
+          "text"
+        ],
+        "additionalProperties": {
+          "type": "string"
+        }
+      }
+    },
+    "tensions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "priorities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "org",
+          "url"
+        ],
+        "additionalProperties": {
+          "type": "string"
+        }
+      }
+    },
+    "hrQuestions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "question",
+          "why",
+          "refs"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "why": {
+            "type": "string",
+            "minLength": 1
+          },
+          "refs": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    }
   }
 }
