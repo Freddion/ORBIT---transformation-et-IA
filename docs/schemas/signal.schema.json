@@ -1,0 +1,262 @@
+{
+  "type": "object",
+  "required": [
+    "schema",
+    "id",
+    "date",
+    "editorial",
+    "articles"
+  ],
+  "properties": {
+    "schema": {
+      "const": "orbit-signal-1"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "editorial": {
+      "type": "object",
+      "required": [
+        "title",
+        "excerpt",
+        "sections",
+        "limits"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "excerpt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "title",
+              "text",
+              "refs"
+            ],
+            "properties": {
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "refs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              }
+            },
+            "additionalProperties": false
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "limits": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "articles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "media",
+          "author",
+          "genre",
+          "published",
+          "url",
+          "regions",
+          "summary",
+          "analysis",
+          "limits",
+          "access",
+          "verification",
+          "storyKey",
+          "checked",
+          "drivers",
+          "objects",
+          "contexts",
+          "relatedIds",
+          "verificationSources"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "media": {
+            "type": "string",
+            "minLength": 1
+          },
+          "author": {
+            "type": "string",
+            "minLength": 1
+          },
+          "genre": {
+            "enum": [
+              "Reportage",
+              "Analyse",
+              "Opinion",
+              "Dépêche"
+            ]
+          },
+          "published": {
+            "type": "string",
+            "format": "date"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://[^/@]+(?:/|$)"
+          },
+          "regions": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "Monde",
+                "Canada",
+                "Québec"
+              ]
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "analysis": {
+            "type": "string",
+            "minLength": 1
+          },
+          "limits": {
+            "type": "string",
+            "minLength": 1
+          },
+          "access": {
+            "type": "string",
+            "minLength": 1
+          },
+          "verification": {
+            "type": "string",
+            "minLength": 1
+          },
+          "storyKey": {
+            "type": "string",
+            "minLength": 1
+          },
+          "checked": {
+            "type": "string",
+            "format": "date"
+          },
+          "drivers": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "technologie",
+                "économie",
+                "démographie",
+                "société",
+                "réglementation",
+                "géopolitique",
+                "environnement",
+                "politiques publiques"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "objects": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "organisation augmentée",
+                "travail augmenté",
+                "travailleur augmenté",
+                "RH augmentées",
+                "emploi et métiers"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "contexts": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "monde",
+                "Canada",
+                "Québec",
+                "organisations intensives en connaissances",
+                "services financiers",
+                "régulateurs"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "relatedIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "verificationSources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "title",
+                "url"
+              ],
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://[^/@]+(?:/|$)"
+                }
+              },
+              "additionalProperties": false
+            },
+            "uniqueItems": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    }
+  },
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

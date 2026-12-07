@@ -1,0 +1,10 @@
+{
+  "schema": "orbit-signal-catalogue-1",
+  "editions": [
+    {
+      "id": "signal-2026-12-07",
+      "date": "2026-12-07",
+      "path": "signal-2026-12-07.json"
+    }
+  ]
+}

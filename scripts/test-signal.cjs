@@ -1,0 +1,16 @@
+/* Run node scripts/test-signal.cjs. Real public files + production loader and filters. */
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),code=fs.readFileSync(path.join(root,'assets/signal.js'),'utf8');new vm.Script(code);
+const sample=JSON.parse(fs.readFileSync(path.join(root,'signals/signal-2026-12-07.json'),'utf8'));
+let failure='',calls=[];
+const base='https://freddion.github.io/ORBIT---transformation-et-IA/';
+const c=vm.createContext({URL,Date,console,location:{href:base},render(){},tab:'Accueil',norm:s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),
+fetchJSON:async u=>{calls.push(u);assert(u.startsWith(base+'signals/'));const p=JSON.parse(fs.readFileSync(path.join(root,new URL(u).pathname.replace('/ORBIT---transformation-et-IA/','')),'utf8'));if(failure==='path'&&u.endsWith('index.json'))p.editions[0].path='../editions/index.json';if(failure==='id'&&!u.endsWith('index.json'))p.id='wrong';if(failure==='refs'&&!u.endsWith('index.json'))p.editorial.sections[0].refs=['unknown'];return p;}});
+vm.runInContext(code.slice(0,code.indexOf('Object.assign(foundationPaths,')),c);
+c.sample=sample;
+assert.equal(vm.runInContext('validateSignal(sample).articles.length',c),6);
+for(let change of [p=>p.articles[0].url='javascript:alert(1)',p=>p.articles[0].url='https://user:password@example.org/',p=>p.articles.push(p.articles[0]),p=>p.articles[0].objects=['fake'],p=>p.articles[0].published='2026-02-30',p=>p.articles[0].published='2099-01-01',p=>p.editorial.sections[0].refs=['unknown']]){c.bad=structuredClone(sample);change(c.bad);assert.throws(()=>vm.runInContext('validateSignal(bad)',c));}
+vm.runInContext("signalRegion='Québec'",c);assert.equal(vm.runInContext('sample.articles.filter(signalMatches).length',c),2);
+vm.runInContext("signalRegion='Canada';signalMedia='CBC News'",c);assert.equal(vm.runInContext('sample.articles.filter(signalMatches).length',c),1);
+vm.runInContext("signalRegion='';signalMedia='';signalHorizon='RH augmentées';signalQuery='relève'",c);assert.equal(vm.runInContext('sample.articles.filter(signalMatches).length',c),1);
+(async()=>{await vm.runInContext('loadSignal()',c);assert.equal(vm.runInContext('signalEditions.length',c),1);const first=vm.runInContext('JSON.stringify(signalEditions)',c);await vm.runInContext('loadSignal()',c);assert.equal(vm.runInContext('JSON.stringify(signalEditions)',c),first);for(failure of ['path','id','refs']){await vm.runInContext('loadSignal()',c);assert.equal(vm.runInContext('JSON.stringify(signalEditions)',c),first);assert(vm.runInContext('signalError.length>0',c));assert.equal(vm.runInContext('signalLoading',c),false)}failure='';await vm.runInContext('loadSignal()',c);assert.equal(vm.runInContext('signalError',c),'');assert.equal(vm.runInContext('signalEdition',c),sample.id);assert(!code.includes('innerHTML'));assert(!code.includes('localStorage'));console.log(JSON.stringify({ok:true,articles:sample.articles.length,filters:true,unsafeUrlsRejected:true,invalidDatesAndRefsRejected:true,transactionRollback:true,recovery:true,independentOfLocalRegister:true}));})().catch(e=>{console.error(e);process.exitCode=1});

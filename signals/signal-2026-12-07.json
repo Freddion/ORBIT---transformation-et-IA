@@ -1,0 +1,261 @@
+{
+  "schema": "orbit-signal-1",
+  "id": "signal-2026-12-07",
+  "date": "2026-12-07",
+  "editorial": {
+    "title": "Transformer, c’est aussi préserver la relève et choisir ses règles",
+    "excerpt": "La sélection rapproche emploi, relève, gouvernance et transition énergétique. Elle ouvre des questions à vérifier plutôt qu’un récit unique sur les effets de l’IA.",
+    "sections": [
+      {
+        "title": "Monde · Des décisions aux conséquences",
+        "text": "Les annonces concernant les effectifs et les appels à protéger la relève interrogent la cohérence des choix organisationnels. Au Royaume-Uni, accès aux modèles et contrôle se discutent ensemble.",
+        "refs": [
+          "SIGNAL-20261207-01",
+          "SIGNAL-20261207-04",
+          "SIGNAL-20261207-02"
+        ]
+      },
+      {
+        "title": "Canada · Lire le marché du travail avec prudence",
+        "text": "Le signal canadien reste conjoncturel : les chiffres de novembre invitent à examiner aussi la participation. Une variation de l’emploi ne mesure pas, à elle seule, l’effet d’une technologie.",
+        "refs": [
+          "SIGNAL-20261207-03"
+        ]
+      },
+      {
+        "title": "Québec · Élargir la transformation",
+        "text": "Une opinion sur la place du français et un article sur l’énergie élargissent les questions de veille : qui façonne les outils, quelles ressources faut-il et quelles compétences développer ?",
+        "refs": [
+          "SIGNAL-20261207-05",
+          "SIGNAL-20261207-06"
+        ]
+      }
+    ],
+    "limits": "Première sélection exploratoire de six articles, concentrée sur l’Amérique du Nord et le Royaume-Uni. Accès partiel ou indirect aux originaux ; signatures manquantes signalées. Aucune représentativité mondiale, causalité ou comparaison de vitesse établie. Prochaines recherches : Asie, Afrique, Amérique latine, relations de travail et contre-exemples documentés."
+  },
+  "articles": [
+    {
+      "id": "SIGNAL-20261207-01",
+      "checked": "2026-12-07",
+      "drivers": [
+        "technologie"
+      ],
+      "objects": [
+        "organisation augmentée",
+        "emploi et métiers",
+        "RH augmentées"
+      ],
+      "contexts": [
+        "monde"
+      ],
+      "relatedIds": [],
+      "verificationSources": [],
+      "title": "Amazon cuts white-collar jobs across units as company hosts flashy AWS show",
+      "media": "Reuters",
+      "author": "Reuters — signature non confirmée dans l’extrait public",
+      "genre": "Dépêche",
+      "published": "2026-12-01",
+      "url": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/",
+      "regions": [
+        "Monde"
+      ],
+      "storyKey": "amazon-effectifs-decembre-2026",
+      "summary": "Reuters rapporte des suppressions de postes dans plusieurs unités d’Amazon, confirmées par l’entreprise pendant re:Invent.",
+      "analysis": "Ce cas invite à examiner conjointement investissements technologiques et choix d’effectifs.",
+      "limits": "Aucune causalité IA démontrée.",
+      "access": "Texte indexé consulté ; ouverture directe refusée.",
+      "verification": "Déclaration de l’entreprise rapportée ; ampleur issue d’une source anonyme."
+    },
+    {
+      "id": "SIGNAL-20261207-02",
+      "checked": "2026-12-07",
+      "drivers": [
+        "technologie",
+        "réglementation",
+        "géopolitique"
+      ],
+      "objects": [
+        "organisation augmentée"
+      ],
+      "contexts": [
+        "monde",
+        "régulateurs"
+      ],
+      "relatedIds": [],
+      "verificationSources": [],
+      "title": "UK business secretary rejects calls to regulate frontier AI models",
+      "media": "Financial Times",
+      "author": "Financial Times — signature non confirmée dans l’extrait public",
+      "genre": "Reportage",
+      "published": "2026-12-06",
+      "url": "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116",
+      "regions": [
+        "Monde"
+      ],
+      "storyKey": "royaume-uni-encadrement-ia-decembre-2026",
+      "summary": "Le Financial Times rapporte les réserves du ministre britannique Jonathan Reynolds envers de nouvelles obligations concernant les modèles d’IA avancés.",
+      "analysis": "L’accès technologique entre en tension avec la supervision indépendante.",
+      "limits": "Position politique rapportée ; effet juridique non établi.",
+      "access": "Extrait public indexé consulté ; ouverture directe indisponible.",
+      "verification": "Propos attribués à une intervention à la BBC ; texte légal non vérifié."
+    },
+    {
+      "id": "SIGNAL-20261207-03",
+      "checked": "2026-12-07",
+      "drivers": [
+        "économie",
+        "démographie"
+      ],
+      "objects": [
+        "emploi et métiers",
+        "RH augmentées"
+      ],
+      "contexts": [
+        "Canada"
+      ],
+      "relatedIds": [
+        "ORBIT-20261207-01"
+      ],
+      "verificationSources": [
+        {
+          "title": "Statistique Canada — Enquête sur la population active, novembre 2026",
+          "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
+        },
+        {
+          "title": "Extrait public CBC — KioskNews",
+          "url": "https://kiosknews.app/article/639da59fef86a5c0"
+        }
+      ],
+      "title": "Unemployment rate falls to 6.4% as Canadian economy adds 24,000 jobs in November",
+      "media": "CBC News",
+      "author": "CBC News",
+      "genre": "Reportage",
+      "published": "2026-12-04",
+      "url": "https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796",
+      "regions": [
+        "Canada"
+      ],
+      "storyKey": "epa-canada-novembre-2026",
+      "summary": "CBC rapporte une hausse de 24 000 emplois et un taux de chômage de 6,4 % en novembre. Le recul du chômage accompagne aussi une diminution du nombre de personnes cherchant du travail.",
+      "analysis": "Pour suivre l’emploi, regarder ensemble participation, composition sectorielle et taux d’emploi. Le mouvement mensuel ne suffit pas à qualifier une reprise durable.",
+      "limits": "L’enquête ne permet pas d’attribuer ces variations à l’IA. L’article et la fiche institutionnelle reprennent la même enquête, sans confirmation statistique indépendante.",
+      "access": "Extrait CBC relayé publiquement par KioskNews ; original CBC non accessible à la vérification. Publication statistique originale consultée.",
+      "verification": "Les deux chiffres du titre et l’explication par la recherche d’emploi concordent avec Le Quotidien du 4 décembre. La séquence de trois mois de pertes mentionnée dans le relais CBC n’est pas retenue ici."
+    },
+    {
+      "id": "SIGNAL-20261207-04",
+      "checked": "2026-12-07",
+      "drivers": [
+        "technologie"
+      ],
+      "objects": [
+        "travailleur augmenté",
+        "RH augmentées",
+        "emploi et métiers"
+      ],
+      "contexts": [
+        "monde"
+      ],
+      "relatedIds": [],
+      "verificationSources": [
+        {
+          "title": "Extrait public et lien d’origine — LoQueEstaPasando",
+          "url": "https://loqueestapasando.com/fr/sujet/238541-remplacer-les-recrues-par-l-ia-est-une-erreur-avertit-le-chef-de-l/"
+        }
+      ],
+      "title": "Remplacer les recrues par l’IA est une erreur, avertit le chef de l’infonuagique d’Amazon",
+      "media": "Le Devoir",
+      "author": "Signature et agence non confirmées dans l’extrait public",
+      "genre": "Reportage",
+      "published": "2026-12-01",
+      "url": "https://www.ledevoir.com/economie/techno/1029218/remplacer-recrues-ia-est-erreur-avertit-chef-infonuagique-amazon",
+      "regions": [
+        "Monde"
+      ],
+      "storyKey": "aws-releve-recrutement-decembre-2026",
+      "summary": "Le Devoir relaie l’avertissement de Matt Garman : remplacer les débutants par l’IA peut compromettre le renouvellement des idées et la relève.",
+      "analysis": "Question de veille pour les RH : comment préserver les tâches qui forment les novices quand des outils prennent en charge une partie du travail ?",
+      "limits": "Il s’agit de propos d’un dirigeant intéressé au marché de l’IA, pas d’une mesure de l’effet sur les carrières. Les reprises internationales du même propos ne sont pas des preuves indépendantes.",
+      "access": "Titre, date et court extrait publics consultés via un agrégateur de flux ; original non accessible.",
+      "verification": "Métadonnées et propos limités à l’extrait de flux. Ne pas déduire les pratiques internes d’Amazon de cet avertissement."
+    },
+    {
+      "id": "SIGNAL-20261207-05",
+      "checked": "2026-12-07",
+      "drivers": [
+        "technologie",
+        "société",
+        "politiques publiques"
+      ],
+      "objects": [
+        "organisation augmentée",
+        "travailleur augmenté"
+      ],
+      "contexts": [
+        "Québec",
+        "Canada"
+      ],
+      "relatedIds": [],
+      "verificationSources": [
+        {
+          "title": "Relais public du texte et lien original — 1001RSS",
+          "url": "https://1001rss.com/article/4380375-une-ia-pour-tous-mais-qui-en-definit-les-regles-et-a-quelles-fins"
+        }
+      ],
+      "title": "Une IA pour tous, mais qui en définit les règles et à quelles fins?",
+      "media": "Le Devoir",
+      "author": "Destiny Tchéhouali et Lahcen Fatah",
+      "genre": "Opinion",
+      "published": "2026-12-04",
+      "url": "https://www.ledevoir.com/opinion/idees/1030019/ia-tous-mais-definit-regles-quelles-fins",
+      "regions": [
+        "Québec",
+        "Canada"
+      ],
+      "storyKey": "ia-culture-francophonie-decembre-2026",
+      "summary": "Les auteurs défendent une gouvernance de l’IA attentive à la culture, au français et à la visibilité des œuvres. Former les utilisateurs ne suffirait pas à garantir leur représentation dans les systèmes.",
+      "analysis": "La capacité d’utiliser un outil et la capacité d’influencer ses règles sont deux enjeux distincts. La veille québécoise doit suivre les deux.",
+      "limits": "Texte d’opinion : ses propositions ne constituent ni une évaluation empirique ni un consensus institutionnel. L’ampleur des biais évoqués n’est pas mesurée ici.",
+      "access": "Texte relayé publiquement consulté sur 1001RSS ; original Le Devoir bloqué à la consultation.",
+      "verification": "Titre, signature, date et rubrique Opinion vérifiés dans le relais. Aucune validation indépendante des effets culturels allégués."
+    },
+    {
+      "id": "SIGNAL-20261207-06",
+      "checked": "2026-12-07",
+      "drivers": [
+        "environnement",
+        "technologie",
+        "économie"
+      ],
+      "objects": [
+        "organisation augmentée",
+        "travail augmenté"
+      ],
+      "contexts": [
+        "Québec"
+      ],
+      "relatedIds": [],
+      "verificationSources": [
+        {
+          "title": "Polytechnique Montréal — revue de presse 2026, entrée du 2 décembre",
+          "url": "https://www.polymtl.ca/salle-de-presse/revue-de-presse/2026"
+        }
+      ],
+      "title": "Comment la « Baie-James de l’économie d’énergie » va transformer votre quotidien",
+      "media": "La Presse",
+      "author": "Signature non accessible dans la revue de presse institutionnelle",
+      "genre": "Reportage",
+      "published": "2026-12-02",
+      "url": "https://www.lapresse.ca/affaires/techno/2026-12-02/vie-numerique/comment-la-baie-james-de-l-economie-d-energie-va-transformer-votre-quotidien.php",
+      "regions": [
+        "Québec"
+      ],
+      "storyKey": "quebec-efficacite-energetique-geothermie-2026",
+      "summary": "La revue de presse de Polytechnique associe cet article aux essais de puits géothermiques à colonnes profondes menés avec Hydro-Québec pour améliorer le chauffage résidentiel.",
+      "analysis": "La transformation comprend aussi les infrastructures et l’efficacité énergétique. Les besoins de compétences et les changements de processus restent à documenter.",
+      "limits": "Le texte intégral n’a pas été consulté. Aucun rendement, déploiement à grande échelle ni résultat financier ne peut être déduit du bref résumé.",
+      "access": "Titre, date, URL et résumé institutionnel de Polytechnique consultés ; original La Presse inaccessible.",
+      "verification": "La revue de presse de Polytechnique du 2 décembre confirme le lien de l’article et décrit les essais. Elle n’est pas une évaluation indépendante de leur efficacité."
+    }
+  ]
+}
