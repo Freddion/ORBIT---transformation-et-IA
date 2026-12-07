@@ -1,5 +1,5 @@
 /* Five reading destinations; historical tools and data contracts stay available. */
-const readingNavigation=[['L’essentiel','Accueil','layout-dashboard'],['Horizons','Horizons','globe'],['Modèles IA','Models','brain-circuit'],['Signal','Signal','radio'],['Bibliothèque','Horizon','book-open']];
+const readingNavigation=[['L’essentiel','Accueil','layout-dashboard'],['Horizons','Horizons','globe'],['Signal','Signal','radio'],['Modèles IA','Models','brain-circuit'],['Bibliothèque','Horizon','book-open']];
 const readingTools=[['Mon espace',[['Lectures suivies et priorités','Attention']]],['Alimenter et gérer',[['Préparer une veille','Studio ORBIT'],['Synchroniser les contenus','Synchronisation'],['Registre documentaire','Registre'],['Éditions importées','Éditions'],['Sauvegardes et import','Sauvegardes']]],['Analyses avancées',[['Outils d’analyse','Intelligence'],['Prospective','Prospective'],['Comparateur','Comparateur'],['Statistiques du corpus','Tendances'],['Radar prospectif','Radar prospectif'],['Implications pour un régulateur','Implications pour un régulateur'],['Matrice stratégique','Matrice stratégique pour un régulateur']]]];
 let readingToolsOpen=false,readingLibraryScope='',readingLibraryOrg='',readingLibraryAxis='';
 // These are explicit geographic tags, not inferred locations.
