@@ -5,7 +5,7 @@ let readingToolsOpen=false,readingLibraryScope='',readingLibraryOrg='',readingLi
 // These are explicit geographic tags, not inferred locations.
 dynamicsHorizons[1]=['canada','Canada','map-pin','Trajectoires canadiennes documentées','contexts','Canada'];
 dynamicsHorizons.splice(2,0,['quebec','Québec','map-pin','Transformations documentées au Québec','contexts','Québec']);
-dynamicsHorizons.push(['regulateurs','Régulateurs financiers','radar','IA · Marchés financiers, assurances et courtage hypothécaire','financialDomains','marchés financiers|assurances|courtage hypothécaire|transversal']);
+dynamicsHorizons.unshift(['regulateurs','Régulateurs financiers','radar','IA · Marchés financiers, assurances et courtage hypothécaire','financialDomains','marchés financiers|assurances|courtage hypothécaire|transversal']);
 const financialDomains=['marchés financiers','assurances','courtage hypothécaire','transversal'];
 // Explicit editorial qualification of historical dossiers, without modifying stored records.
 const financialLegacyDomains={'ORBIT-20261205-01':'transversal','ORBIT-20261205-02':'transversal','ORBIT-20261205-03':'transversal','ORBIT-20261205-04':'transversal','ORBIT-20261205-05':'transversal','ORBIT-sec-2026-ai-financial-reporting':'marchés financiers'};
