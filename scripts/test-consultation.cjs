@@ -37,5 +37,5 @@ const before=JSON.stringify(c.data);assert(run("readingLibraryRows(data,'','',''
 run("readingLibraryScope='radar';go('Horizon')");assert.equal(document.querySelector('.reading-context').hidden,false);assert($('view').textContent.includes('Consulter les échéances'));
 $('reading-tools-button').onclick();assert.equal($('reading-tools').hidden,false);assert($('reading-tools').textContent.includes('Sauvegardes et import'));assert.equal($('reading-tools-button').getAttribute('aria-expanded'),'true');
 run("go('Accueil')");const archiveTitle=perspectives.at(-1).title;run(`perspectiveSelected=${JSON.stringify(perspectives.at(-1).id)};go('Accueil')`);assert($('view').textContent.includes(archiveTitle));
-run("go('Studio ORBIT')");assert($('view').textContent.includes('Préparer un éditorial Perspective'));assert($('view').textContent.includes('Nouvelle fiche'));assert.equal(JSON.stringify(c.data),before);
+run("go('Studio ORBIT')");assert($('view').textContent.includes('Préparer un éditorial Perspective'));assert($('view').textContent.includes('Registre documentaire'));assert.equal(JSON.stringify(c.data),before);
 console.log(JSON.stringify({ok:true,mainDestinations:4,horizons:8,historicalRoutes:22,recordsPreserved:records.length,editorialArchives:true,radarSelection:true,secondaryTools:true,domRendering:true}));
