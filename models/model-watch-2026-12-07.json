@@ -1,0 +1,322 @@
+{
+  "schema": "orbit-model-watch-1",
+  "id": "model-watch-2026-12-07",
+  "date": "2026-12-07",
+  "synthesis": {
+    "title": "De nouveaux modèles, mais aussi des outils et des accès qui changent",
+    "sections": [
+      {
+        "title": "Ce qui se renouvelle",
+        "text": "Les annonces récentes concernent autant les modèles que leur environnement de travail. Le suivi distingue les repères GPT, Claude et Gemini des fonctions de recherche, de fichiers ou de collaboration qui les entourent. Lecture ORBIT : une évolution de l’application peut modifier l’usage quotidien même sans nouveau modèle.",
+        "refs": [
+          "MW-OAI-62",
+          "MW-CLAUDE-52",
+          "MW-GEMINI-NEON",
+          "MW-DEEPSEEK-APIS"
+        ]
+      },
+      {
+        "title": "Ce qui mérite une vérification locale",
+        "text": "Un lancement, une bêta et un déploiement progressif ne sont pas interchangeables. Avant de modifier une formation ou un processus, vérifier la surface utilisée, l’abonnement, les paramètres de l’organisation et les données accessibles. Les gains annoncés restent à éprouver sur les activités concernées.",
+        "refs": [
+          "MW-OAI-DOTS",
+          "MW-CLAUDE-FILES",
+          "MW-COPILOT-M365",
+          "MW-GEMINI-LIVE"
+        ]
+      },
+      {
+        "title": "Ce qu’il faut anticiper",
+        "text": "La veille porte aussi sur les retraits : ils peuvent changer le modèle de référence d’un outil ou d’une conversation. ORBIT conserve les dates annoncées et leurs exceptions, sans considérer un changement futur comme déjà réalisé.",
+        "refs": [
+          "MW-OAI-RETIRE",
+          "MW-CLAUDE-RETIRE",
+          "MW-COPILOT-GH"
+        ]
+      }
+    ],
+    "limits": "Première sélection éditoriale de 12 nouveautés et repères, vérifiée le 7 décembre 2026. Sources officielles des fournisseurs ; aucune comparaison expérimentale réalisée. Les dernières entrées retrouvées ne garantissent pas l’absence d’autres annonces. Accès canadien, configuration de votre organisation et performances réelles à confirmer lorsque la source ne les établit pas."
+  },
+  "providers": [
+    {
+      "id": "openai",
+      "label": "OpenAI / ChatGPT",
+      "models": "GPT-6.2 Astra et Sol",
+      "summary": "Modèles, fonctions ChatGPT et retraits évoluent séparément.",
+      "availability": "Work, Codex, API et Chat ont leurs propres périmètres.",
+      "limits": "Sélection de repères ; ne décrit pas tous les modèles ni toutes les offres.",
+      "refs": [
+        "MW-OAI-62",
+        "MW-OAI-DOTS",
+        "MW-OAI-RETIRE"
+      ]
+    },
+    {
+      "id": "anthropic",
+      "label": "Anthropic / Claude",
+      "models": "Fable 5.2, Mythos 5.2 · Sonnet 5.5 comme remplacement indiqué",
+      "summary": "Suivre ensemble les modèles et les contrôles de l’application.",
+      "availability": "Mythos reste soumis à des conditions d’accès spécifiques.",
+      "limits": "Les annonces de modèles et le sélecteur Claude ne décrivent pas exactement la même disponibilité.",
+      "refs": [
+        "MW-CLAUDE-52",
+        "MW-CLAUDE-FILES",
+        "MW-CLAUDE-RETIRE"
+      ]
+    },
+    {
+      "id": "google",
+      "label": "Google / Gemini",
+      "models": "Gemini 4 : Neon, Carbon et Hydrogen · famille Live",
+      "summary": "Repères distincts pour le travail général et l’audio en temps réel.",
+      "availability": "Accès par application, API et offres professionnelles selon fonction.",
+      "limits": "Présentation sélective ; aucune hiérarchie universelle de qualité établie ici.",
+      "refs": [
+        "MW-GEMINI-NEON",
+        "MW-GEMINI-LIVE"
+      ]
+    },
+    {
+      "id": "deepseek",
+      "label": "DeepSeek",
+      "models": "V4.1-Flash-1017 · deepseek-flash",
+      "summary": "Le repère de modèle et les API applicatives sont deux évolutions différentes.",
+      "availability": "Documentation développeur ; conditions contractuelles à examiner.",
+      "limits": "Derniers repères retrouvés dans le journal consulté ; pas une garantie d’exhaustivité en temps réel.",
+      "refs": [
+        "MW-DEEPSEEK-APIS",
+        "MW-DEEPSEEK-FLASH"
+      ]
+    },
+    {
+      "id": "copilot",
+      "label": "Copilot · Microsoft 365 et GitHub",
+      "models": "Suites et intégrations, pas un modèle unique",
+      "summary": "Séparer les nouveautés bureautiques des modèles proposés pour le développement.",
+      "availability": "Licences, politiques administrateur et calendriers propres à chaque produit.",
+      "limits": "Le Copilot grand public n’est pas couvert intégralement dans cette édition.",
+      "refs": [
+        "MW-COPILOT-M365",
+        "MW-COPILOT-GH"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "MW-OAI-62",
+      "provider": "openai",
+      "product": "Modèles GPT / API et applications professionnelles",
+      "kind": "Modèle",
+      "title": "GPT-6.2 Astra et Sol : nouveaux repères professionnels",
+      "date": "2026-11-17",
+      "effectiveDate": "",
+      "stage": "Disponible",
+      "summary": "OpenAI présente Astra et Sol pour le raisonnement, le code et le travail professionnel.",
+      "why": "Distinguer le modèle sélectionné, l’application et les capacités effectivement accessibles.",
+      "availability": "Accès annoncé dans Work, Codex et l’API ; conditions selon offre et administration.",
+      "limits": "Performances déclarées par le fournisseur ; aucun classement universel ni gain de productivité déduit.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+      "sourceTitle": "OpenAI — Introducing GPT-6.2 Astra and Sol",
+      "checked": "2026-12-07",
+      "access": "Source officielle consultée ; aucune évaluation pratique indépendante réalisée par ORBIT."
+    },
+    {
+      "id": "MW-OAI-DOTS",
+      "provider": "openai",
+      "product": "ChatGPT · dots",
+      "kind": "Application",
+      "title": "Dots : élargissement de l’accès",
+      "date": "2026-12-02",
+      "effectiveDate": "",
+      "stage": "Déploiement progressif",
+      "summary": "Les notes annoncent l’accès des utilisateurs Plus adultes dans les régions prises en charge et une extension de l’accès Pro.",
+      "why": "Suivre les permissions et la supervision lorsqu’un assistant poursuit des tâches entre les conversations.",
+      "availability": "Régions, âge, offre et paramètres de l’espace conditionnent l’accès.",
+      "limits": "La note ne confirme pas l’activation sur un compte canadien donné.",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "sourceTitle": "OpenAI — ChatGPT release notes, 2 décembre",
+      "checked": "2026-12-07",
+      "access": "Source officielle consultée ; aucune évaluation pratique indépendante réalisée par ORBIT."
+    },
+    {
+      "id": "MW-OAI-RETIRE",
+      "provider": "openai",
+      "product": "ChatGPT / Work / Codex",
+      "kind": "Retrait",
+      "title": "GPT-5.6 Sol et Terra : retrait ciblé pour décembre",
+      "date": "2026-11-23",
+      "effectiveDate": "2026-12-23",
+      "stage": "Retrait annoncé",
+      "summary": "OpenAI vise le 23 décembre pour certains retraits de Sol et Terra ; des exceptions sont précisées.",
+      "why": "Prévoir une vérification des habitudes de travail lors d’un changement de modèle.",
+      "availability": "Périmètre variable entre Chat, Work, Codex et configurations particulières.",
+      "limits": "Date cible annoncée ; ne pas présenter le retrait comme déjà effectué ni l’étendre à toutes les surfaces.",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "sourceTitle": "OpenAI — Model release notes, 23 novembre",
+      "checked": "2026-12-07",
+      "access": "Source officielle consultée ; aucune évaluation pratique indépendante réalisée par ORBIT."
+    },
+    {
+      "id": "MW-CLAUDE-52",
+      "provider": "anthropic",
+      "product": "Claude · modèles Fable et Mythos",
+      "kind": "Modèle",
+      "title": "Fable 5.2 et Mythos 5.2 : capacités et accès distincts",
+      "date": "2026-11-09",
+      "effectiveDate": "",
+      "stage": "Disponible",
+      "summary": "Anthropic annonce Fable 5.2 et Mythos 5.2 pour les travaux techniques exigeants.",
+      "why": "Une famille de modèles peut comporter des accès et des protections différents.",
+      "availability": "Fable proposé sur les plateformes annoncées ; Mythos soumis aux programmes de vérification concernés.",
+      "limits": "L’étiquette Disponible ne signifie pas accès général à Mythos ; benchmarks non réévalués par ORBIT.",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "sourceTitle": "Anthropic — Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+      "checked": "2026-12-07",
+      "access": "Source officielle consultée ; aucune évaluation pratique indépendante réalisée par ORBIT."
+    },
+    {
+      "id": "MW-CLAUDE-FILES",
+      "provider": "anthropic",
+      "product": "Claude · Inference hooks",
+      "kind": "Application",
+      "title": "Contrôles de fichiers téléversés en bêta",
+      "date": "2026-12-04",
+      "effectiveDate": "",
+      "stage": "Préversion / bêta",
+      "summary": "Des contrôles permettent à un point de terminaison de l’organisation de refuser certains fichiers avant stockage dans Claude.",
+      "why": "Question à examiner : comment les contrôles de données s’intègrent-ils aux usages réels?",
+      "availability": "Bêta annoncée ; configuration et périmètre des téléversements à vérifier.",
+      "limits": "Aucune conformité générale ou efficacité absolue de prévention des fuites n’est démontrée ici.",
+      "url": "https://claude.com/changelog",
+      "sourceTitle": "Claude — Changelog, 4 décembre",
+      "checked": "2026-12-07",
+      "access": "Source officielle consultée ; aucune évaluation pratique indépendante réalisée par ORBIT."
+    },
+    {
+      "id": "MW-CLAUDE-RETIRE",
+      "provider": "anthropic",
+      "product": "Claude · sélecteur de modèles",
+      "kind": "Retrait",
+      "title": "Sonnet 4.6 : sortie annoncée du sélecteur",
+      "date": "2026-11-24",
+      "effectiveDate": "2026-12-08",
+      "stage": "Retrait annoncé",
+      "summary": "Le journal annonce la sortie de Sonnet 4.6 du sélecteur le 8 décembre.",
+      "why": "Anticiper le changement de référence pour les conversations et les formations.",
+      "availability": "Offres Free, Pro, Max et Ultra citées ; Sonnet 5.5 proposé comme remplacement.",
+      "limits": "Ne pas confondre ce sélecteur avec un retrait de toutes les interfaces ou API.",
+      "url": "https://claude.com/changelog",
+      "sourceTitle": "Claude — Changelog, 24 novembre",
+      "checked": "2026-12-07",
+      "access": "Source officielle consultée ; aucune évaluation pratique indépendante réalisée par ORBIT."
+    },
+    {
+      "id": "MW-GEMINI-NEON",
+      "provider": "google",
+      "product": "Gemini · modèle et accès API/application",
+      "kind": "Modèle",
+      "title": "Gemini 4 Neon : un nouveau choix dans la famille",
+      "date": "2026-11-18",
+      "effectiveDate": "",
+      "stage": "Déploiement progressif",
+      "summary": "Google introduit Neon, présenté entre les usages courants et les projets longs de la famille Gemini 4.",
+      "why": "Choisir selon l’activité et l’interface, plutôt que présumer une capacité identique partout.",
+      "availability": "Déploiement annoncé via API, outils de développement, offres professionnelles et certains abonnements Gemini.",
+      "limits": "Conditions d’accès à vérifier ; comparaisons de performance et tarifs non repris comme résultats indépendants.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "sourceTitle": "Google — Introducing Gemini 4 Neon",
+      "checked": "2026-12-07",
+      "access": "Source officielle consultée ; aucune évaluation pratique indépendante réalisée par ORBIT."
+    },
+    {
+      "id": "MW-GEMINI-LIVE",
+      "provider": "google",
+      "product": "Gemini / Translate / AI Studio · audio",
+      "kind": "Modèle",
+      "title": "Gemini 4 Live et Live Translate : temps réel et traduction",
+      "date": "2026-12-02",
+      "effectiveDate": "",
+      "stage": "Déploiement progressif",
+      "summary": "Google annonce de nouvelles capacités de conversation vocale et de traduction en direct.",
+      "why": "Examiner les possibilités de communication et les exigences de confidentialité de l’audio.",
+      "availability": "Surfaces et déploiements distincts ; les équipements futurs ne sont pas réputés déjà disponibles.",
+      "limits": "Annonce fournisseur ; qualité, langues utiles et accès local non testés par ORBIT.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "sourceTitle": "Google — Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "checked": "2026-12-07",
+      "access": "Source officielle consultée ; aucune évaluation pratique indépendante réalisée par ORBIT."
+    },
+    {
+      "id": "MW-DEEPSEEK-APIS",
+      "provider": "deepseek",
+      "product": "DeepSeek · API applicatives",
+      "kind": "API",
+      "title": "Recherche, fichiers et lecture d’URL ouverts aux développeurs",
+      "date": "2026-11-13",
+      "effectiveDate": "",
+      "stage": "Disponible",
+      "summary": "Le journal ouvre les capacités applicatives de recherche, fichiers et lecture d’URL autour de deepseek-flash.",
+      "why": "La présence d’outils modifie ce qu’un service peut accomplir au-delà de la génération de texte.",
+      "availability": "Interfaces et paramètres à activer selon la documentation.",
+      "limits": "Disponibilité technique annoncée ; conformité des données, performances et conditions au Canada non évaluées.",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "sourceTitle": "DeepSeek — Change Log, 13 novembre",
+      "checked": "2026-12-07",
+      "access": "Source officielle consultée ; aucune évaluation pratique indépendante réalisée par ORBIT."
+    },
+    {
+      "id": "MW-DEEPSEEK-FLASH",
+      "provider": "deepseek",
+      "product": "DeepSeek · modèle Flash",
+      "kind": "Modèle",
+      "title": "V4.1-Flash-1017 : repère de version à conserver",
+      "date": "2026-10-17",
+      "effectiveDate": "",
+      "stage": "Disponible",
+      "summary": "Le journal décrit la mise à jour de V4.1 Flash, également appliquée au web et à l’application.",
+      "why": "Un nom d’accès peut continuer à désigner un modèle mis à jour ; conserver une date de référence.",
+      "availability": "deepseek-flash reste le nom d’accès indiqué.",
+      "limits": "Repère d’octobre, pas nouveauté de la semaine ; résultats de benchmarks non comparés indépendamment.",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "sourceTitle": "DeepSeek — Change Log, 17 octobre",
+      "checked": "2026-12-07",
+      "access": "Source officielle consultée ; aucune évaluation pratique indépendante réalisée par ORBIT."
+    },
+    {
+      "id": "MW-COPILOT-M365",
+      "provider": "copilot",
+      "product": "Microsoft 365 Copilot · application et Workspaces",
+      "kind": "Déploiement",
+      "title": "Édition Office intégrée et évolution des Workspaces",
+      "date": "2026-11-30",
+      "effectiveDate": "",
+      "stage": "Déploiement progressif",
+      "summary": "Microsoft décrit l’édition de fichiers Office dans Copilot et des évolutions de Workspaces et du contexte de travail.",
+      "why": "Suivre les changements du flux de travail, des accès et de l’accompagnement des utilisateurs.",
+      "availability": "Certaines fonctions livrées en novembre ; d’autres d’abord Frontier, puis déploiement mondial annoncé en décembre.",
+      "limits": "Vérifier licence, tenant et activation ; ne pas confondre avec Copilot grand public ou GitHub Copilot.",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395",
+      "sourceTitle": "Microsoft — What’s New in Microsoft Copilot, November 2026",
+      "checked": "2026-12-07",
+      "access": "Source officielle consultée ; aucune évaluation pratique indépendante réalisée par ORBIT."
+    },
+    {
+      "id": "MW-COPILOT-GH",
+      "provider": "copilot",
+      "product": "GitHub Copilot · modèles proposés",
+      "kind": "Retrait",
+      "title": "Plusieurs retraits de modèles annoncés pour le 14 décembre",
+      "date": "2026-11-13",
+      "effectiveDate": "2026-12-14",
+      "stage": "Retrait annoncé",
+      "summary": "GitHub publie une liste de modèles à retirer et de solutions de remplacement.",
+      "why": "La veille doit suivre aussi les changements de modèles à l’intérieur d’un outil existant.",
+      "availability": "Expériences GitHub Copilot ; exceptions et politiques administrateur précisées dans la source.",
+      "limits": "Ce changement ne décrit pas Microsoft 365 Copilot ; retrait futur, pas indisponibilité déjà constatée.",
+      "url": "https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/",
+      "sourceTitle": "GitHub — Upcoming deprecation of selected GitHub Copilot models in December",
+      "checked": "2026-12-07",
+      "access": "Source officielle consultée ; aucune évaluation pratique indépendante réalisée par ORBIT."
+    }
+  ]
+}

@@ -30,3 +30,5 @@ Test DOM reproductible : installer `linkedom` dans un répertoire temporaire, pu
 Depuis 1.15.3 : le bilan éditorial complet est visible directement ; les questions RH peuvent être spécifiques et sourcées via le champ facultatif `hrQuestions`. Les anciennes archives restent compatibles. Protocole : [EDITORIAL.md](EDITORIAL.md).
 
 Depuis 1.15.4 : un neuvième horizon, Régulateurs financiers, avec trois domaines spécifiques et une sélection Transversal. La navigation principale reste à quatre destinations. Voir [REGULATEURS-IA.md](REGULATEURS-IA.md) et [SCOPE.md](SCOPE.md).
+
+Depuis 1.15.5, à la demande de l’utilisateur : cinquième destination principale Modèles IA et fusion Travail/Travailleur sous Travail & compétences. Les huit horizons gardent Régulateurs financiers en premier ; Emploi & métiers et RH restent distincts. Voir [MODELS.md](MODELS.md).

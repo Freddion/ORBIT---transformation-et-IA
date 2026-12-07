@@ -9,3 +9,5 @@ La vélocité ne se déduit ni du nombre de fiches ni de leur date. Évaluer dyn
 Cadence cible : veille hebdomadaire, analyse mensuelle des décalages, réévaluation trimestrielle, bilan annuel. Conserver les données, préférences et schémas historiques. Aucun changement aux éditions dans cette livraison.
 
 Depuis la révision de consultation 1.15.2, Canada et Québec sont deux horizons distincts (huit au total). Perspective est intégrée à L’essentiel et les analyses sont accessibles en approfondissement. Voir [CONSULTATION.md](CONSULTATION.md).
+
+Révision 1.15.5 : Travail et Travailleur sont fusionnés dans la lecture sous Travail & compétences, avec union sans doublons des classifications existantes. Les huit horizons incluent désormais Régulateurs financiers en premier. Voir [MODELS.md](MODELS.md).

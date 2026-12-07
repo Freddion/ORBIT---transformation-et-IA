@@ -23,3 +23,7 @@ Distinguer les trois domaines, les enseignements transversaux, les juridictions 
 Sources spécialisées à explorer selon le domaine : AMF Québec, ACVM, OCRI, BSIF, ARSF/FSRA, OICV/IOSCO, AICA/IAIS, FSB, FCA, SEC, ESMA et EIOPA, ainsi que leurs homologues et recherches indépendantes. La présence dans cette liste n'implique pas une publication vérifiée ou un résultat établi.
 
 Les exigences de qualité, la neutralité institutionnelle et les bilans éditoriaux restent applicables. Les anciennes fiches et archives sont conservées ; ce recentrage ne réécrit pas l'historique et ne vaut pas validation de tous les contenus passés.
+
+## Modèles et outils IA
+
+La veille inclut aussi un point de situation sur les nouveautés des grands modèles et de leurs applications : OpenAI/ChatGPT, Anthropic/Claude, Google/Gemini, DeepSeek et les produits Copilot notamment. Distinguer modèles, fonctionnalités, interfaces et conditions d’accès ; documenter lancements, déploiements, limitations et retraits sans transformer une annonce fournisseur en preuve indépendante. Protocole : [MODELS.md](MODELS.md).

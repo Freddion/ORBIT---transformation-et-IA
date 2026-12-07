@@ -1,4 +1,4 @@
-# ORBIT 1.15.4
+# ORBIT 1.15.5
 Publier index.html et editions/index.json via GitHub Pages. Ajouter chaque édition dans editions/ puis ajouter {"id":"identifiant stable","path":"nom-fichier.json"} au tableau editions du catalogue. Les fiches utilisent le format ORBIT existant. Ne publier que des données publiques. Ne jamais déposer de clé API ou de sauvegarde personnelle.
 
 ## ORBIT 1.15.1 — Signal
@@ -18,3 +18,7 @@ Une nouvelle Perspective extrait les enseignements de 23 fiches et explicite qua
 ## ORBIT 1.15.4 — IA et régulateurs financiers
 
 Veille centrée sur l’IA. Horizons → Régulateurs financiers : marchés financiers, assurances, courtage hypothécaire et repères transversaux. Trois dossiers primaires ajoutés, 50 fiches disponibles. Signal recentré avec conservation de l’archive initiale. Voir [docs/SCOPE.md](docs/SCOPE.md) et [docs/REGULATEURS-IA.md](docs/REGULATEURS-IA.md).
+
+## ORBIT 1.15.5 — Modèles IA et Travail & compétences
+
+Nouveau bouton Modèles IA : bilan et nouveautés sourcées de cinq écosystèmes, dans un catalogue indépendant `models/index.json`. Fusion de Travail et Travailleur, sans modifier les fiches. Régulateurs financiers reste premier. Protocole : [docs/MODELS.md](docs/MODELS.md).

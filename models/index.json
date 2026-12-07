@@ -1,0 +1,10 @@
+{
+  "schema": "orbit-model-catalogue-1",
+  "editions": [
+    {
+      "id": "model-watch-2026-12-07",
+      "date": "2026-12-07",
+      "path": "model-watch-2026-12-07.json"
+    }
+  ]
+}
