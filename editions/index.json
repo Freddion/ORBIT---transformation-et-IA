@@ -24,6 +24,10 @@
     {
       "id": "orbit-2026-12-07",
       "path": "orbit-2026-12-07.json"
+    },
+    {
+      "id": "orbit-2026-12-07-regulateurs-ia",
+      "path": "orbit-2026-12-07-regulateurs-ia.json"
     }
   ],
   "enrichments": [

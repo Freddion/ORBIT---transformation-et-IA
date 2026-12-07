@@ -1,4 +1,4 @@
-# ORBIT 1.15.3
+# ORBIT 1.15.4
 Publier index.html et editions/index.json via GitHub Pages. Ajouter chaque édition dans editions/ puis ajouter {"id":"identifiant stable","path":"nom-fichier.json"} au tableau editions du catalogue. Les fiches utilisent le format ORBIT existant. Ne publier que des données publiques. Ne jamais déposer de clé API ou de sauvegarde personnelle.
 
 ## ORBIT 1.15.1 — Signal
@@ -14,3 +14,7 @@ Quatre sections de lecture : L’essentiel, Horizons, Signal, Bibliothèque. Les
 ## ORBIT 1.15.3 — Éditorial de bilan
 
 Une nouvelle Perspective extrait les enseignements de 23 fiches et explicite quatre questions RH. Le bilan est directement lisible dans L’essentiel. Les archives sont conservées ; protocole de production : [docs/EDITORIAL.md](docs/EDITORIAL.md). Validation : `python scripts/validate-editorials.py`.
+
+## ORBIT 1.15.4 — IA et régulateurs financiers
+
+Veille centrée sur l’IA. Horizons → Régulateurs financiers : marchés financiers, assurances, courtage hypothécaire et repères transversaux. Trois dossiers primaires ajoutés, 50 fiches disponibles. Signal recentré avec conservation de l’archive initiale. Voir [docs/SCOPE.md](docs/SCOPE.md) et [docs/REGULATEURS-IA.md](docs/REGULATEURS-IA.md).

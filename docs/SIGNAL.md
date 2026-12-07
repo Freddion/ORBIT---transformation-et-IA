@@ -36,3 +36,5 @@ Recherche non exhaustive : absence de média d'Asie, d'Afrique ou d'Amérique la
 `node scripts/test-signal.cjs`
 
 `python scripts/validate-signal.py`
+
+Priorité utilisateur précisée le 7 décembre 2026 : l’IA est le sujet central. Le protocole [SCOPE.md](SCOPE.md) gouverne les prochaines sélections. Les autres moteurs requièrent un lien IA explicite et un apport substantiel ; ils ne forment pas une veille généraliste autonome. La révision `signal-2026-12-07-ia` retire l’article énergétique du fil courant en conservant son archive.

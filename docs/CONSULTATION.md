@@ -28,3 +28,5 @@ Contrôles : tests de synchronisation réels, tests Signal, filtres et navigatio
 Test DOM reproductible : installer `linkedom` dans un répertoire temporaire, puis lancer `NODE_PATH=/tmp/orbit-dom/node_modules node scripts/test-consultation.cjs`. Cette dépendance de test n’est pas chargée par le site.
 
 Depuis 1.15.3 : le bilan éditorial complet est visible directement ; les questions RH peuvent être spécifiques et sourcées via le champ facultatif `hrQuestions`. Les anciennes archives restent compatibles. Protocole : [EDITORIAL.md](EDITORIAL.md).
+
+Depuis 1.15.4 : un neuvième horizon, Régulateurs financiers, avec trois domaines spécifiques et une sélection Transversal. La navigation principale reste à quatre destinations. Voir [REGULATEURS-IA.md](REGULATEURS-IA.md) et [SCOPE.md](SCOPE.md).
