@@ -1,0 +1,207 @@
+{
+  "schema": "orbit-signal-1",
+  "id": "signal-2026-12-09",
+  "date": "2026-12-09",
+  "articles": [
+    {
+      "id": "SIGNAL-20261209-01",
+      "checked": "2026-12-09",
+      "genre": "Dépêche",
+      "drivers": [
+        "technologie"
+      ],
+      "objects": [
+        "organisation augmentée"
+      ],
+      "contexts": [
+        "monde"
+      ],
+      "regions": [
+        "Monde"
+      ],
+      "title": "Anthropic restreint la recherche de nouvelles méthodes de déchiffrement",
+      "media": "Reuters",
+      "author": "Signature non vérifiée dans l’index consulté",
+      "published": "2026-12-08",
+      "url": "https://www.reuters.com/technology/us-national-security-agency-says-it-is-collaborating-with-ai-companies-defend-2026-12-08/",
+      "storyKey": "anthropic-cryptanalysis-safeguards-20261208",
+      "summary": "Reuters rapporte un durcissement des garde-fous de Claude sur la recherche de nouvelles méthodes visant les systèmes cryptographiques courants.",
+      "analysis": "Analyse ORBIT : la limite d’usage devient une composante de la veille fournisseur. Pour une équipe de sécurité, il faut distinguer recherche cryptanalytique et correction de code autorisée; ni la robustesse générale du chiffrement ni l’efficacité du filtrage ne sont démontrées par une annonce.",
+      "limits": "Article Reuters inaccessible directement; contenu indexé consulté et point central corroboré par l’annonce Anthropic. Les éléments attribués à des sources anonymes et les intentions publiques non corroborées ne sont pas repris.",
+      "access": "Accès direct non obtenu; lecture indexée partielle, pas d’accès intégral revendiqué.",
+      "verification": "Annonce officielle Anthropic du 8 décembre lue : restrictions ciblées, maintenance cryptographique distincte, faux positifs possibles.",
+      "relatedIds": [
+        "ORBIT-20261209-03",
+        "ORBIT-20261209-04"
+      ],
+      "verificationSources": [
+        {
+          "title": "Anthropic — Usage Policy and cyber safeguards for cryptanalysis",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+        }
+      ]
+    },
+    {
+      "id": "SIGNAL-20261209-02",
+      "checked": "2026-12-09",
+      "genre": "Dépêche",
+      "drivers": [
+        "technologie",
+        "société",
+        "politiques publiques"
+      ],
+      "objects": [
+        "organisation augmentée",
+        "travailleur augmenté",
+        "RH augmentées"
+      ],
+      "contexts": [
+        "Canada",
+        "Québec"
+      ],
+      "regions": [
+        "Canada",
+        "Québec"
+      ],
+      "title": "Québec : un comité examinera les hypertrucages malveillants",
+      "media": "Le Devoir / La Presse canadienne",
+      "author": "La Presse canadienne à Québec",
+      "published": "2026-12-08",
+      "url": "https://www.ledevoir.com/politique/quebec/1030958/comite-experts-quebecois-penchera-question-hypertrucages-malveillants",
+      "storyKey": "cest-hypertrucages-comite-20261208",
+      "summary": "La dépêche rapporte la création par la CEST d’un comité de sept experts sur les hypertrucages malveillants, avec un accent sur les violences sexuelles.",
+      "analysis": "Analyse ORBIT : le mandat original inclut aussi la fraude par hypertrucage. Le sujet relève directement des risques de l’IA et de la protection des personnes. Au travail, il soulève des questions de soutien, de signalement et de vérification des communications; l’article n’en mesure pas les réponses.",
+      "limits": "Travaux et recommandations à venir; aucune statistique de prévalence ni nouvelle loi ne peut être déduite de l’annonce.",
+      "access": "Site du Devoir inaccessible directement. Texte de la dépêche lu dans sa reprise indexée sur 1001RSS; communiqué primaire intégral consulté.",
+      "verification": "Date, mandat, présidence et composition confrontés au communiqué original de la CEST diffusé par CNW.",
+      "relatedIds": [
+        "ORBIT-20261209-05"
+      ],
+      "verificationSources": [
+        {
+          "title": "CEST — annonce originale du 8 décembre",
+          "url": "https://www.newswire.ca/fr/news-releases/la-commission-de-l-ethique-en-science-et-en-technologie-annonce-la-formation-d-un-comite-d-experts-et-d-expertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants-858525347.html"
+        }
+      ]
+    },
+    {
+      "id": "SIGNAL-20261209-03",
+      "checked": "2026-12-09",
+      "genre": "Analyse",
+      "drivers": [
+        "technologie",
+        "réglementation"
+      ],
+      "objects": [
+        "organisation augmentée",
+        "RH augmentées"
+      ],
+      "contexts": [
+        "monde",
+        "services financiers",
+        "régulateurs"
+      ],
+      "regions": [
+        "Monde"
+      ],
+      "title": "Afrique du Sud : gouvernance IA en consultation dans la finance",
+      "media": "Financial Afrik",
+      "author": "Dominique Mabika",
+      "published": "2026-12-07",
+      "url": "https://www.financialafrik.com/2026/12/07/afrique-du-sud-les-regulateurs-veulent-encadrer-davantage-lintelligence-artificielle-dans-la-banque-et-lassurance/",
+      "storyKey": "sarb-fsca-ai-consultation-20261201",
+      "summary": "L’article présente la consultation ouverte par les autorités financières sud-africaines sur la gouvernance de l’IA et la protection des consommateurs.",
+      "analysis": "Analyse ORBIT : cette couverture élargit la comparaison internationale. La source primaire précise qu’il s’agit d’une discussion, sans nouvelles exigences à ce stade. Ses observations de contexte sont issues de 2024; un titre récent ne rend pas ces données contemporaines.",
+      "limits": "La couverture médiatique et le document institutionnel portent sur le même événement : ils ne constituent pas deux confirmations indépendantes des résultats d’une enquête.",
+      "access": "Article original accessible en HTML; contenu principal examiné, sans republication intégrale.",
+      "verification": "Confronté au PDF original SARB/FSCA/PA : statut de discussion, date du 1er décembre, données de 2024 et échéance du 26 février 2027.",
+      "relatedIds": [
+        "ORBIT-20261209-04"
+      ],
+      "verificationSources": [
+        {
+          "title": "SARB/FSCA/PA — document original de discussion",
+          "url": "https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/financial-sector-awareness/2026/discussion-paper-ai-sa-finance.pdf"
+        }
+      ]
+    },
+    {
+      "id": "SIGNAL-20261207-03",
+      "checked": "2026-12-07",
+      "drivers": [
+        "économie",
+        "démographie"
+      ],
+      "objects": [
+        "emploi et métiers",
+        "RH augmentées"
+      ],
+      "contexts": [
+        "Canada"
+      ],
+      "relatedIds": [
+        "ORBIT-20261207-01"
+      ],
+      "verificationSources": [
+        {
+          "title": "Statistique Canada — Enquête sur la population active, novembre 2026",
+          "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
+        },
+        {
+          "title": "Extrait public CBC — KioskNews",
+          "url": "https://kiosknews.app/article/639da59fef86a5c0"
+        }
+      ],
+      "title": "Unemployment rate falls to 6.4% as Canadian economy adds 24,000 jobs in November",
+      "media": "CBC News",
+      "author": "CBC News",
+      "genre": "Reportage",
+      "published": "2026-12-04",
+      "url": "https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796",
+      "regions": [
+        "Canada"
+      ],
+      "storyKey": "epa-canada-novembre-2026",
+      "summary": "CBC rapporte une hausse de 24 000 emplois et un taux de chômage de 6,4 % en novembre. Le recul du chômage accompagne aussi une diminution du nombre de personnes cherchant du travail.",
+      "analysis": "Pour suivre l’emploi, regarder ensemble participation, composition sectorielle et taux d’emploi. Le mouvement mensuel ne suffit pas à qualifier une reprise durable.",
+      "limits": "L’enquête ne permet pas d’attribuer ces variations à l’IA. L’article et la fiche institutionnelle reprennent la même enquête, sans confirmation statistique indépendante.",
+      "access": "Extrait CBC relayé publiquement par KioskNews ; original CBC non accessible à la vérification. Publication statistique originale consultée.",
+      "verification": "Les deux chiffres du titre et l’explication par la recherche d’emploi concordent avec Le Quotidien du 4 décembre. La séquence de trois mois de pertes mentionnée dans le relais CBC n’est pas retenue ici."
+    }
+  ],
+  "editorial": {
+    "title": "Garde-fous, confiance et responsabilité : ce que les nouvelles mettent en lumière",
+    "excerpt": "Trois nouveaux articles relient l’actualité mondiale et québécoise à des risques précis de l’IA. Le point canadien sur l’emploi est conservé avec sa date du 4 décembre. Ce panorama éclaire les questions à suivre; il ne remplace pas les preuves des fiches.",
+    "sections": [
+      {
+        "title": "Monde : les limites d’usage font partie du produit",
+        "text": "La couverture de Reuters et la confirmation d’Anthropic portent sur un changement concret de politique d’usage. La restriction cible la recherche de nouvelles méthodes de cryptanalyse; elle n’annonce pas que tous les systèmes de chiffrement sont compromis. Lecture ORBIT : une organisation qui dépend d’un fournisseur doit aussi suivre les limites de service et les possibilités de faux positifs, pas seulement ses nouveaux modèles.",
+        "refs": [
+          "SIGNAL-20261209-01"
+        ]
+      },
+      {
+        "title": "Québec : protéger les personnes et clarifier les responsabilités",
+        "text": "Le comité annoncé par la CEST montre que les risques de contenus synthétiques sont aussi une question de protection des personnes. Le mandat original, plus large que l’angle sexuel de la dépêche, comprend la fraude par hypertrucage. Les recommandations restent à venir. Pour les RH, les questions immédiates concernent le signalement et le soutien; pour la sécurité, l’authenticité des instructions. Ces conséquences sont une lecture ORBIT, pas un dispositif évalué dans l’article.",
+        "refs": [
+          "SIGNAL-20261209-02"
+        ]
+      },
+      {
+        "title": "Finance : une consultation n’est pas encore un nouvel encadrement",
+        "text": "Financial Afrik attire l’attention sur l’Afrique du Sud, utile contrepoids à une veille centrée sur l’Amérique du Nord et l’Europe. Le document original appelle au dialogue sur les contrôles, les tiers et les compétences; il ne crée pas de nouvelles exigences. Le bon suivi sera celui des réponses et des positions formelles ultérieures, en conservant la date des données d’enquête utilisées.",
+        "refs": [
+          "SIGNAL-20261209-03"
+        ]
+      },
+      {
+        "title": "Canada et emploi : garder la date et la bonne question",
+        "text": "Le point CBC du 4 décembre reste comme contexte national; ce n’est pas une nouvelle publication des dernières 48 heures. Les variations d’emploi ne démontrent pas un effet de l’IA. Le nouveau rattrapage Banque du Canada, dans les fiches, invite à regarder les embauches par profession plutôt qu’à déduire une causalité des seuls chiffres agrégés. Cette distinction donne aux RH une question de suivi plus précise : quelles portes d’entrée et quelles possibilités d’apprentissage évoluent?",
+        "refs": [
+          "SIGNAL-20261207-03"
+        ]
+      }
+    ],
+    "limits": "Sélection ciblée, sans représentativité de tous les médias ou de toutes les régions. Trois nouveaux articles et un contexte canadien conservé; une dépêche d’agence reprise ne compte qu’une fois. Accès Reuters et Devoir partiel ou indirect explicitement indiqué; points factuels centraux confrontés à des sources primaires. Aucun résultat de recherche ajouté sur la seule base d’un titre."
+  }
+}

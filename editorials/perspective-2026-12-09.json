@@ -1,0 +1,283 @@
+{
+  "schema": "orbit-perspective-1",
+  "id": "perspective-2026-12-09",
+  "date": "2026-12-09",
+  "title": "L’IA agit davantage : organiser la valeur, la relève et la responsabilité",
+  "subtitle": "Bilan du 9 décembre : cinq nouvelles fiches confrontées aux connaissances sur le travail, l’emploi et la supervision.",
+  "excerpt": "Les nouveaux outils élargissent la délégation; les preuves ne permettent pas d’en déduire un gain collectif automatique. Cette édition relie le passage à l’échelle, les signaux d’embauche canadiens et les responsabilités de supervision. Pour les RH, elle fait ressortir trois questions : quelles tâches changent réellement, comment préserver les parcours d’apprentissage et qui garde la capacité de vérifier ou de reprendre le travail?",
+  "status": "Analyse éditoriale à valider",
+  "corpus": [
+    "ORBIT-20261209-01",
+    "ORBIT-20261209-02",
+    "ORBIT-20261209-03",
+    "ORBIT-20261209-04",
+    "ORBIT-20261209-05",
+    "ORBIT-KE01-F06",
+    "ORBIT-KE01-F08",
+    "ORBIT-KE01-L02",
+    "ORBIT-KE01-R06",
+    "ORBIT-KE01-L06",
+    "ORBIT-REGIA-20261207-03",
+    "ORBIT-KE01-R08",
+    "ORBIT-KE01-F03",
+    "ORBIT-KE01-R11",
+    "ORBIT-KE01-R07",
+    "ORBIT-20261207-04"
+  ],
+  "sections": [
+    {
+      "title": "Ce qui change dans cette édition",
+      "text": "La nouveauté des derniers jours se situe surtout dans les modalités d’usage et de contrôle de l’IA. Gartner publie un signal sur la difficulté à dépasser des déploiements étroits; au Québec, la CEST ouvre des travaux sur les hypertrucages malveillants. Le reste de cette édition est un rattrapage explicite : une analyse canadienne d’août sur les flux d’emploi, une position de la FCA de novembre actualisée le 4 décembre et une consultation sud-africaine du 1er décembre. Ces dates permettent de distinguer ce qui vient de paraître de ce qui vient enrichir ORBIT.\n\nLe bilan qui suit croise ces cinq fiches avec les connaissances antérieures. Sa conclusion est analytique : les possibilités de délégation s’élargissent, mais la valeur collective, la compétence de supervision et la protection des personnes doivent être examinées séparément. La veille ne fournit pas une mesure commune de la vitesse de transformation des pays, des organisations et des métiers.",
+      "refs": [
+        "ORBIT-20261209-01",
+        "ORBIT-20261209-02",
+        "ORBIT-20261209-03",
+        "ORBIT-20261209-04",
+        "ORBIT-20261209-05"
+      ]
+    },
+    {
+      "title": "Organisation : le passage à l’échelle commence par le travail à produire",
+      "text": "Dans le communiqué Gartner, limiter l’IA à quelques domaines de production est qualifié de maintien en phase pilote. Cette formulation mérite une lecture précise : elle ne signifie pas que tous ces projets échouent, ni qu’une généralisation serait toujours souhaitable. L’enquête auprès de dirigeants technologiques renseigne leurs situations déclarées; elle ne démontre pas quelle réorganisation produit le meilleur résultat.\n\nLe corpus expérimental apporte un autre niveau de preuve. L’essai bureautique de F06 observe du temps de courriel économisé sans reconfiguration détectée des tâches; l’expérience d’innovation chez P&G, en F08, montre un apport dans la combinaison d’expertises pour une activité ciblée. Le contrepoint METR reste utile parce qu’un contexte de développement expert a aussi produit un ralentissement avec les outils étudiés. Ces résultats ne se contredisent pas mécaniquement : ils ne portent pas sur les mêmes activités. Pour une organisation, la question pratique devient : quel résultat complet voulons-nous améliorer, avec quel coût de contrôle et quelle qualité finale? Pour les RH, cela ouvre un travail concret sur la coordination, les responsabilités et l’usage réel du temps libéré.",
+      "refs": [
+        "ORBIT-20261209-01",
+        "ORBIT-KE01-F06",
+        "ORBIT-KE01-F08",
+        "ORBIT-KE01-L02"
+      ]
+    },
+    {
+      "title": "Emploi au Canada : regarder les portes d’entrée autant que les sorties",
+      "text": "Le rattrapage Banque du Canada enrichit la lecture des embauches. Ses auteurs relèvent un signal défavorable pour le retour à l’emploi dans les professions davantage exposées, surtout du côté de l’accès aux postes. Ils ne démontrent pas que l’IA en est la cause. L’indice GENOE est adapté à la classification canadienne, et les résultats demeurent sensibles à la période et à la mesure d’exposition. Les autres chocs économiques de la période comptent.\n\nStatistique Canada, déjà dans ORBIT, ne conclut pas à une rupture généralisée des flux d’emploi attribuable à l’IA jusqu’en août 2026. Le rapprochement ne permet pas de choisir arbitrairement un résultat rassurant ou alarmant : les indices et les comparaisons diffèrent. Le signal américain de Stanford sur les jeunes exposés demeure lui aussi circonscrit. Ensemble, ces sources justifient une vigilance sur les entrées dans les métiers, sans autoriser une prévision générale de suppressions de postes. Une organisation peut conserver son effectif tout en modifiant les occasions d’acquérir une première expérience. Les RH gagneraient à suivre recrutements débutants, tâches formatrices, mobilité et départs dans des séries distinctes.",
+      "refs": [
+        "ORBIT-20261209-02",
+        "ORBIT-KE01-R06",
+        "ORBIT-KE01-L06"
+      ]
+    },
+    {
+      "title": "Régulateurs : comprendre l’action déléguée et conserver la capacité de la contester",
+      "text": "La FCA distingue les activités réellement accomplies par les agents et rappelle les responsabilités des entreprises et dirigeants. Ce point est déterminant pour la lecture financière : informer sur un produit, recommander une option et exécuter une instruction ne présentent pas le même enjeu. La position britannique constitue un repère de supervision, sans créer une obligation québécoise. La mise à jour récente ajoute un sprint sur les paiements, et non une nouvelle loi générale.\n\nLa consultation sud-africaine élargit la comparaison aux marchés et aux assurances. Elle relie gouvernance, recours, dépendance aux tiers et compétences des institutions comme des superviseurs. Elle reste expressément un document de discussion. Ses données de contexte remontent à 2024 : on ne peut pas en faire un audit de maturité de décembre 2026. Pour un régulateur, l’enjeu RH proposé par ORBIT est de distinguer la maîtrise d’un assistant et la capacité de questionner un dispositif qui agit : reconstituer une chaîne, identifier un responsable et apprécier les conditions d’interruption. Le courtage hypothécaire reste couvert par la fiche FCA déjà capitalisée; aucune nouvelle règle spécifique à ce domaine n’a été vérifiée dans cette relance.",
+      "refs": [
+        "ORBIT-20261209-03",
+        "ORBIT-20261209-04",
+        "ORBIT-REGIA-20261207-03"
+      ]
+    },
+    {
+      "title": "Québec : la confiance est aussi une question de protection des personnes",
+      "text": "L’annonce de la CEST porte sur un mandat d’examen des hypertrucages, y compris sexuels, abusifs et frauduleux. Elle ne fournit pas encore des recommandations évaluées ni une mesure de prévalence. Elle ajoute néanmoins au corpus un risque humain concret : l’utilisation d’images ou de communications synthétiques pour nuire à une personne ou tromper un destinataire.\n\nLecture ORBIT : une réponse au travail ne peut pas se limiter à expliquer comment mieux générer du contenu. Elle devrait aussi rendre compréhensible la marche à suivre lorsqu’un contenu vise un employé, un dirigeant ou un client. Qui reçoit le signalement? Comment protéger la personne? Comment conserver les éléments utiles et faire vérifier une instruction par un autre canal? Ces pistes sont des questions de préparation, à adapter avec les fonctions compétentes. Elles ne prouvent pas que tous les milieux sont touchés de la même façon. Les travaux antérieurs sur le vécu des travailleurs québécois gardent leur utilité pour lire ensemble adaptation, confidentialité et conditions d’usage.",
+      "refs": [
+        "ORBIT-20261209-05",
+        "ORBIT-KE01-R08"
+      ]
+    },
+    {
+      "title": "Travail et compétences : apprendre à utiliser, mais aussi à vérifier et à reprendre",
+      "text": "Le corpus sur le management algorithmique met en regard des bénéfices rapportés par des gestionnaires et des tensions déclarées par des salariés. Ce sont des dispositifs et populations différents; on ne peut pas calculer un bilan net en soustrayant leurs résultats. Leur confrontation appelle plutôt une évaluation qui examine autonomie, charge et qualité autant que rapidité.\n\nLes nouveaux dossiers de supervision rendent cette exigence plus concrète : lorsqu’une activité est déléguée, quelqu’un doit conserver les connaissances nécessaires pour reconnaître un résultat douteux et reprendre le travail. Pour les RH, former à l’outil et développer le jugement constituent deux objectifs distincts. Il faudrait vérifier dans les situations réelles si les personnes savent expliquer une limite, identifier un cas à escalader et agir sans assistance lorsque c’est nécessaire. Cette proposition prolonge les sources; elle n’est pas une efficacité pédagogique déjà mesurée dans cette édition.",
+      "refs": [
+        "ORBIT-KE01-F03",
+        "ORBIT-KE01-R11",
+        "ORBIT-20261209-03",
+        "ORBIT-20261209-04"
+      ]
+    },
+    {
+      "title": "Fonction RH : transformer ces questions en décisions observables",
+      "text": "Trois choix ressortent. D’abord, définir le problème : une difficulté de recrutement, une lacune de compétence et une organisation du travail mal adaptée ne nécessitent pas la même intervention. La distinction proposée dans le corpus CIRANO reste utile, tout en conservant les limites de ses données anciennes et de son périmètre. Ensuite, protéger des parcours réellement accessibles : les orientations Gartner sur les carrières ne démontrent pas à elles seules qu’une mobilité est possible ou efficace. Enfin, décider comment la valeur sera évaluée : délais, qualité, reprises, charge et capacité humaine devraient accompagner les mesures d’usage.\n\nUn premier essai raisonnable serait de suivre un processus limité, avec une situation de référence, des droits de décision explicites et quelques observations régulières. Il pourrait examiner ce que l’assistance change dans le travail du gestionnaire, du professionnel expérimenté et du débutant. Les résultats négatifs et les écarts entre groupes devraient être conservés. Il s’agit d’une proposition ORBIT pour rendre les discussions vérifiables, sans présumer qu’il faut élargir tous les usages ni réduire les effectifs.",
+      "refs": [
+        "ORBIT-KE01-R07",
+        "ORBIT-20261207-04",
+        "ORBIT-20261209-01",
+        "ORBIT-20261209-02"
+      ]
+    },
+    {
+      "title": "Ce qui reste ouvert pour la prochaine veille",
+      "text": "Cette relance apporte des informations récentes sur les outils dans Modèles IA et sur les débats dans Signal; ces annonces et articles n’ajoutent pas automatiquement des preuves de productivité aux fiches. Les résultats durables de processus réorganisés, les effets sur les débutants et l’efficacité des mécanismes de recours demeurent les principales lacunes du bilan.\n\nAucune nouvelle étude suffisamment vérifiée n’a été ajoutée à chaque horizon pour remplir la grille. Le portrait canadien et québécois s’appuie donc aussi sur des publications déjà présentes, avec leurs dates et populations respectives. Le prochain test sera de rechercher des effets observés comparables, des évaluations de formation et des résultats de supervision, y compris lorsqu’ils sont nuls ou défavorables. Une publication annoncée ou une date de retrait passée doit rester une information à confirmer tant que son contenu ou son exécution ne sont pas vérifiés.",
+      "refs": [
+        "ORBIT-20261209-01",
+        "ORBIT-20261209-02",
+        "ORBIT-20261209-04",
+        "ORBIT-20261209-05"
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "key": "valeur",
+      "title": "Mesurer le processus complet",
+      "state": "Précisée dans le corpus",
+      "text": "Le nouveau communiqué Gartner rejoint le problème de passage des usages à la valeur, sans fournir une preuve causale de la meilleure organisation."
+    },
+    {
+      "key": "responsabilite",
+      "title": "Comprendre l’activité réellement déléguée",
+      "state": "Élargie dans le corpus",
+      "text": "Les repères britanniques et la consultation sud-africaine mettent en regard activités, droits, recours et compétences de supervision; leurs statuts restent distincts."
+    },
+    {
+      "key": "parcours",
+      "title": "Suivre les portes d’entrée dans les métiers",
+      "state": "Approfondie dans le corpus",
+      "text": "Le rattrapage Banque du Canada enrichit la question des embauches, sans permettre d’attribuer leur évolution à l’IA seule."
+    },
+    {
+      "key": "capacites",
+      "title": "Développer l’utilisation et la supervision",
+      "state": "Précisée dans le corpus",
+      "text": "Les compétences de validation, de contestation et de reprise deviennent des objets d’analyse RH, sans résultat pédagogique nouveau démontré."
+    },
+    {
+      "key": "resilience",
+      "title": "Protéger les personnes et la confiance",
+      "state": "Élargie au Québec",
+      "text": "Le mandat de la CEST ajoute un signal sur les hypertrucages malveillants; ses recommandations et leur efficacité restent à venir."
+    }
+  ],
+  "tensions": [
+    "Des outils utilisables ne prouvent pas une valeur collective soutenable.",
+    "Une stabilité de l’effectif peut masquer une modification des recrutements et des occasions d’apprentissage.",
+    "La responsabilité reste humaine, alors que la capacité de comprendre et de reprendre doit être entretenue.",
+    "Une annonce de contrôle ou une consultation n’établit ni une nouvelle règle locale ni une efficacité mesurée."
+  ],
+  "priorities": [
+    "Suivre un processus complet : qualité, reprises, délais, charge et coût de contrôle.",
+    "Observer les entrées dans les métiers et les tâches formatrices séparément des effectifs.",
+    "Définir les droits de décision, les traces et les conditions de reprise avant d’élargir une délégation.",
+    "Préparer un signalement et un soutien pour les contenus synthétiques malveillants visant des personnes."
+  ],
+  "hrQuestions": [
+    {
+      "question": "Où le temps économisé devient-il une capacité utile?",
+      "why": "Comparer les activités, la qualité finale et le coût de supervision évite de confondre usage et résultat.",
+      "refs": [
+        "ORBIT-20261209-01",
+        "ORBIT-KE01-F06"
+      ]
+    },
+    {
+      "question": "Quelles occasions d’apprendre risquent de disparaître pour les débutants?",
+      "why": "Les signaux d’embauche justifient un suivi des parcours, sans prouver un effet causal de l’IA.",
+      "refs": [
+        "ORBIT-20261209-02",
+        "ORBIT-KE01-L06"
+      ]
+    },
+    {
+      "question": "Qui sait contester et reprendre une activité déléguée?",
+      "why": "Les capacités de supervision doivent être explicites et éprouvées dans les situations de travail.",
+      "refs": [
+        "ORBIT-20261209-03",
+        "ORBIT-20261209-04"
+      ]
+    },
+    {
+      "question": "Comment soutient-on une personne visée par un hypertrucage?",
+      "why": "Le mandat québécois invite à clarifier les responsabilités; les protections concrètes restent à concevoir et évaluer.",
+      "refs": [
+        "ORBIT-20261209-05"
+      ]
+    }
+  ],
+  "prospective": "Scénarios ORBIT, sans probabilité attribuée : une délégation sans réinvestissement dans le jugement et la relève pourrait améliorer certains délais tout en fragilisant les capacités futures. Une délégation accompagnée de parcours, de contrôles et de reprises testées pourrait soutenir une capacité plus durable. Suivre qualité, autonomie acquise, mobilités et accès aux postes permettra de les départager; aucune trajectoire n’est démontrée par ces seules sources.",
+  "limits": "Bilan interprétatif : cinq nouvelles fiches vérifiées, dont deux publications du 8 décembre et trois rattrapages antérieurs. Les autres références proviennent du corpus déjà qualifié et n’ont pas toutes fait l’objet d’une nouvelle lecture intégrale. Résultats et statuts d’origine conservés; communiqué Gartner partiel, analyse canadienne descriptive, position FCA, consultation sud-africaine et annonce CEST ne sont pas des preuves de même nature. Aucune série comparable ne mesure la vitesse des horizons. Les annonces commerciales récentes sont traitées séparément dans Modèles IA.",
+  "references": [
+    {
+      "id": "ORBIT-20261209-01",
+      "title": "Passer à l’échelle : le frein organisationnel reste à mesurer au-delà des pilotes",
+      "org": "Gartner",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase"
+    },
+    {
+      "id": "ORBIT-20261209-02",
+      "title": "Canada : un signal d’embauche dans les professions exposées, sans causalité établie",
+      "org": "Banque du Canada — Sparks at Bank",
+      "url": "https://www.bankofcanada.ca/2026/08/sparks-at-bank-article-2026-19/"
+    },
+    {
+      "id": "ORBIT-20261209-03",
+      "title": "Agents financiers : la FCA précise les responsabilités et le périmètre des activités",
+      "org": "Financial Conduct Authority",
+      "url": "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai"
+    },
+    {
+      "id": "ORBIT-20261209-04",
+      "title": "Afrique du Sud : une consultation sur la gouvernance IA, avec des données de 2024",
+      "org": "FSCA / Prudential Authority / South African Reserve Bank",
+      "url": "https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/financial-sector-awareness/2026/discussion-paper-ai-sa-finance.pdf"
+    },
+    {
+      "id": "ORBIT-20261209-05",
+      "title": "Québec : les hypertrucages entrent dans un examen éthique structuré",
+      "org": "Commission de l’éthique en science et en technologie",
+      "url": "https://www.newswire.ca/fr/news-releases/la-commission-de-l-ethique-en-science-et-en-technologie-annonce-la-formation-d-un-comite-d-experts-et-d-expertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants-858525347.html"
+    },
+    {
+      "id": "ORBIT-KE01-F06",
+      "title": "Copilot au travail : du temps économisé sans refonte spontanée des tâches",
+      "org": "NBER / Microsoft Research / Harvard Business School",
+      "url": "https://www.nber.org/papers/w33795"
+    },
+    {
+      "id": "ORBIT-KE01-F08",
+      "title": "Équipes : l’IA peut rapprocher les expertises dans un défi d’innovation",
+      "org": "NBER / Harvard Business School et coauteurs",
+      "url": "https://www.nber.org/papers/w33641"
+    },
+    {
+      "id": "ORBIT-KE01-L02",
+      "title": "Productivité : un ralentissement mesuré en 2025, puis une mise à jour difficile à interpréter",
+      "org": "METR",
+      "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+    },
+    {
+      "id": "ORBIT-KE01-R06",
+      "title": "Canada : les flux d’emploi ne confirment pas une rupture généralisée due à l’IA",
+      "org": "Statistique Canada — Mehdi et Frenette",
+      "url": "https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-fra.htm"
+    },
+    {
+      "id": "ORBIT-KE01-L06",
+      "title": "Débutants aux États-Unis : un signal d’emploi ciblé, sans causalité établie",
+      "org": "Stanford Digital Economy Lab — Brynjolfsson, Chandar et Chen",
+      "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/"
+    },
+    {
+      "id": "ORBIT-REGIA-20261207-03",
+      "title": "Courtage hypothécaire : tester l’IA en gardant les besoins du client au centre",
+      "org": "Financial Conduct Authority (FCA)",
+      "url": "https://www.fca.org.uk/publication/regulatory-priorities/mortgages-report.pdf"
+    },
+    {
+      "id": "ORBIT-KE01-R08",
+      "title": "Québec : l’expérience des travailleurs appelle une transformation discutée",
+      "org": "CRIMT / IVADO — Racine, Registre Ricardeau et Gesualdi-Fecteau",
+      "url": "https://www.crimt.net/2026/10/15/intelligence-artificielle-au-travail-les-travailleurs-quebecois-davantage-preoccupes-par-ladaptation-que-par-leur-remplacement/"
+    },
+    {
+      "id": "ORBIT-KE01-F03",
+      "title": "Management algorithmique : gains perçus et responsabilité incertaine coexistent",
+      "org": "OCDE — Milanez, Lemmens et Ruggiu",
+      "url": "https://www.oecd.org/en/publications/algorithmic-management-in-the-workplace_287c13c4-en.html"
+    },
+    {
+      "id": "ORBIT-KE01-R11",
+      "title": "Management algorithmique : l’expérience des salariés révèle une intensification associée",
+      "org": "Eurofound",
+      "url": "https://www.eurofound.europa.eu/en/publications/all/algorithmic-management-in-european-workplaces"
+    },
+    {
+      "id": "ORBIT-KE01-R07",
+      "title": "Québec : diagnostiquer les compétences et l’attractivité avant de parler de pénurie",
+      "org": "CIRANO — Benoit Dostie et Geneviève Dufour",
+      "url": "https://cirano.qc.ca/index.php/fr/sommaires/2026RP-20"
+    },
+    {
+      "id": "ORBIT-20261207-04",
+      "title": "Gartner : relier les parcours de carrière aux chaînes de valeur et aux compétences",
+      "org": "Gartner",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-30-gartner-hr-research-reveals-organizations-must-build-directional-career-paths-not-step-by-step-career-paths"
+    }
+  ]
+}

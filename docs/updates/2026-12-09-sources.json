@@ -1,0 +1,180 @@
+{
+  "edition": "orbit-2026-12-09",
+  "verifiedOn": "2026-12-09",
+  "baselineCommit": "77f55a3655e4b539487aa9a50f97e6a483a195fb",
+  "scope": "Tous les horizons ORBIT; fenêtre principale depuis le 7 décembre et rattrapages explicitement datés. Interface inchangée.",
+  "counts": {
+    "newKnowledge": 5,
+    "knowledgeTotal": 55,
+    "knowledgeEditions": 8,
+    "newMedia": 3,
+    "currentSignalArticles": 4,
+    "newModelEvents": 7,
+    "currentModelEvents": 19,
+    "perspectiveReferences": 16
+  },
+  "sources": [
+    {
+      "id": "ORBIT-20261209-01",
+      "sourceTitle": "Gartner Says 35% of Organizations Remain Locked in the AI Pilot Phase",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase",
+      "sourceDate": "2026-12-08",
+      "sourceDatePrecision": "jour",
+      "verifiedOn": "2026-12-09",
+      "methodology": "Enquête déclarative auprès de 298 dirigeants technologiques responsables des infrastructures, opérations et stratégie IA, menée de juin à août 2026. Communiqué public original examiné; rapport sous licence, questionnaire complet, pays, recrutement et pondérations non vérifiés. Le texte de la page indique le 8 décembre, son URL le 9 : la date du corps est retenue et la divergence conservée.",
+      "dataPeriod": "Juin–août 2026; communiqué daté du 8 décembre 2026.",
+      "sourceAccess": "Communiqué public original lu en HTML; recherche intégrale sous licence non consultée.",
+      "evidenceQuality": "Intelligence de marché : enquête déclarative, protocole public partiel; recommandations distinctes des observations.",
+      "evidenceLimits": "Échantillon non démontré représentatif des organisations canadiennes, québécoises ou des régulateurs. Les pratiques recommandées ne sont pas évaluées causalement. La projection Gartner à 2029 n’est pas un résultat observé et n’est pas retenue comme taux d’adoption acquis.",
+      "funding": "Recherche et communication de Gartner, société commerciale vendant des services de conseil et d’analyse; financement détaillé de cette enquête non précisé.",
+      "evidenceLocator": "En-tête daté, paragraphes sur les 298 répondants et Shift Focus from ROI Metrics to Value Metrics."
+    },
+    {
+      "id": "ORBIT-20261209-02",
+      "sourceTitle": "Early signs of AI-driven adjustments in Canada’s labour market",
+      "url": "https://www.bankofcanada.ca/2026/08/sparks-at-bank-article-2026-19/",
+      "sourceDate": "",
+      "sourceDatePrecision": "mois : août 2026",
+      "verifiedOn": "2026-12-09",
+      "methodology": "Analyse descriptive des flux d’emploi de l’EPA et régressions sur un indice d’exposition professionnelle GENOE, adapté des professions américaines à la CNP canadienne. Comparaison de 2015–2019 avec 2025. Les différences aux extrêmes théoriques d’exposition du tableau 2 sont des extrapolations; aucun travailleur n’est observé aux deux extrêmes. Rattrapage documentaire, publication d’août 2026, jour non indiqué.",
+      "dataPeriod": "2015–2025, avec comparaison de la moyenne 2015–2019 et de 2025.",
+      "sourceAccess": "Article original en HTML, méthode de construction de l’exposition, tableau 2 et section What these findings do and do not mean examinés.",
+      "evidenceQuality": "Analyse descriptive de statistiques officielles et d’un indice d’exposition; association, sans identification causale de l’adoption IA.",
+      "evidenceLimits": "Exposition théorique et correspondance de classifications ne mesurent pas l’usage réel. Pandémie, immigration et commerce ont aussi affecté l’emploi. L’analyse ne permet pas d’attribuer les différences à l’IA seule. Les opinions sont celles des auteurs et ne représentent pas nécessairement la position officielle de la Banque.",
+      "funding": "Source institutionnelle publique; aucun financement externe précisé dans le document consulté.",
+      "evidenceLocator": "How we measure exposure; tableau 2 et sa note; sections job finding et limites."
+    },
+    {
+      "id": "ORBIT-20261209-03",
+      "sourceTitle": "Our approach to agentic AI — mise à jour du 4 décembre 2026",
+      "url": "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai",
+      "sourceDate": "2026-11-24",
+      "sourceDatePrecision": "jour",
+      "verifiedOn": "2026-12-09",
+      "methodology": "Lecture de la position originale et de son historique : publication le 24 novembre, lien ajouté le 1er décembre, ajout d’un agentic payments policy sprint le 4 décembre. Analyse institutionnelle, pas une enquête de performance. Rattrapage d’une source antérieure à la dernière édition ORBIT.",
+      "dataPeriod": "Position publiée le 24 novembre 2026; historique vérifié jusqu’au 4 décembre.",
+      "sourceAccess": "Page officielle et historique des mises à jour lus en HTML.",
+      "evidenceQuality": "Source réglementaire primaire sur les attentes de supervision; aucun effet opérationnel mesuré.",
+      "evidenceLimits": "Portée britannique et cadre existant; la page n’établit pas une nouvelle obligation générale au Canada. Un sprint annoncé n’est pas une conclusion de consultation. Aucun taux de conformité, d’incident ou de succès n’est fourni.",
+      "funding": "Source institutionnelle publique; aucun financement externe précisé dans le document consulté.",
+      "evidenceLocator": "Information for regulated firms; Information for technology providers; Page updates."
+    },
+    {
+      "id": "ORBIT-20261209-04",
+      "sourceTitle": "Governance and Regulatory Considerations for Artificial Intelligence in the South African Financial Sector",
+      "url": "https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/financial-sector-awareness/2026/discussion-paper-ai-sa-finance.pdf",
+      "sourceDate": "2026-12-01",
+      "sourceDatePrecision": "jour",
+      "verifiedOn": "2026-12-09",
+      "methodology": "Document original de discussion de 58 pages; synthèse, état des lieux, volets agentique/compétences et processus de consultation examinés. Il réutilise une enquête FSCA/PA de 2024 auprès d’environ 2 080 institutions, dont 220 déclarant une adoption active, publiée en 2025. Rattrapage documentaire après une couverture médiatique du 7 décembre.",
+      "dataPeriod": "Enquête de 2024, publiée en 2025; document de discussion diffusé le 1er décembre 2026.",
+      "sourceAccess": "PDF original obtenu directement du site SARB et texte extrait; page de publication officielle consultée.",
+      "evidenceQuality": "Consultation institutionnelle primaire, appuyée sur une enquête déclarative antérieure; ni audit de contrôles ni évaluation causale.",
+      "evidenceLimits": "Questionnaire et microdonnées de l’enquête 2024 non réanalysés; populations et dénominateurs sectoriels différents. Absence de comparaison directe avec le Canada. Une consultation n’est pas une règle adoptée. Le document indique un soutien éditorial par IA avec responsabilité conservée par les auteurs.",
+      "funding": "Source institutionnelle publique; aucun financement externe précisé dans le document consulté.",
+      "evidenceLocator": "PDF pages 5–7, 11–12, 45–50 et avertissement éditorial page 58."
+    },
+    {
+      "id": "ORBIT-20261209-05",
+      "sourceTitle": "Formation d’un comité sur les hypertrucages malveillants",
+      "url": "https://www.newswire.ca/fr/news-releases/la-commission-de-l-ethique-en-science-et-en-technologie-annonce-la-formation-d-un-comite-d-experts-et-d-expertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants-858525347.html",
+      "sourceDate": "2026-12-08",
+      "sourceDatePrecision": "jour",
+      "verifiedOn": "2026-12-09",
+      "methodology": "Communiqué original de la CEST diffusé par CNW le 8 décembre à 7 h, confronté à une dépêche de La Presse canadienne reprise par Le Devoir. Annonce d’un mandat, sans enquête quantitative ni résultats d’intervention.",
+      "dataPeriod": "Annonce du 8 décembre 2026; travaux et recommandations à venir dans les prochains mois.",
+      "sourceAccess": "Communiqué intégral original lu sur CNW. Article du Devoir inaccessible directement; texte de la dépêche consulté dans une reprise indexée, distinguée du communiqué.",
+      "evidenceQuality": "Annonce institutionnelle primaire vérifiée; signal de politique publique, sans résultat de recherche encore publié.",
+      "evidenceLimits": "Aucune prévalence ni croissance mesurée des incidents ne peut être déduite de cette annonce. Les recommandations, obligations et effets ne sont pas encore connus. La présence d’universitaires ne transforme pas ce communiqué en étude empirique.",
+      "funding": "Source institutionnelle publique; aucun financement externe précisé dans le document consulté.",
+      "evidenceLocator": "Communiqué : mandat, composition et calendrier des prochains mois."
+    }
+  ],
+  "coverage": [
+    {
+      "horizon": "Régulateurs — marchés, assurances, courtage hypothécaire",
+      "result": "FCA agentique transversal et consultation SARB/FSCA/PA; assurances et marchés explicitement classés. Aucune nouvelle source spécifique au courtage hypothécaire qualifiée; fiche FCA antérieure conservée."
+    },
+    {
+      "horizon": "Monde / organisation",
+      "result": "Gartner original, OCDE et OIT explorés; les annonces et doublons sont distingués des nouvelles observations."
+    },
+    {
+      "horizon": "Canada / emploi et métiers",
+      "result": "Banque du Canada ajoutée en rattrapage; publications StatCan sur les flux déjà présentes, non recomptées."
+    },
+    {
+      "horizon": "Québec / travail et compétences / RH",
+      "result": "CEST et universitaires québécois, annonce à distinguer d’une étude; ISQ, CIRANO et IVADO recherchés sans nouveau résultat empirique qualifié dans cette relance. Références antérieures conservées dans Perspective."
+    },
+    {
+      "horizon": "Signal",
+      "result": "Reuters, Le Devoir/La Presse canadienne, Financial Afrik; contexte CBC du 4 décembre conservé, pas présenté comme nouveau."
+    },
+    {
+      "horizon": "Modèles IA",
+      "result": "Notes officielles OpenAI, Anthropic, Google, DeepSeek et Microsoft consultées. Aucune nouvelle version DeepSeek repérée dans le journal, dernière entrée visible au 13 novembre."
+    }
+  ],
+  "searches": [
+    "OCDE / OIT : nouveautés décembre IA, agents, travail; enquête mondiale annoncée et table ronde concurrence repérées.",
+    "Gartner : newsroom et rubrique RH, AI pilot phase, communiqué original du 8 décembre.",
+    "MIT / NBER / Stanford : IA, travail, emploi, décembre 2026; pas de nouvelle étude ajoutée sans examen du document original.",
+    "StatCan / ISQ / CIRANO / IVADO / universités québécoises : IA, emploi, travail, décembre 2026; doublons et annonces distingués.",
+    "Régulateurs : FCA agentique, SARB/PA/FSCA, assurance et marchés, consultation originale obtenue.",
+    "Médias : Reuters, CBC, Le Devoir, La Presse canadienne, Financial Afrik; accès et vérification centrale explicités.",
+    "Journaux officiels OpenAI/Claude/DeepSeek, Google Gemini et Microsoft Learn/Copilot, changelog GitHub."
+  ],
+  "excludedOrDeferred": [
+    {
+      "source": "OCDE — Global Economic Survey on AI",
+      "url": "https://www.oecd.org/en/about/news/media-advisories/2026/12/oecd-to-launch-global-economic-survey-on-ai-on-11-december-in-London.html",
+      "reason": "Lancement annoncé pour le 11 décembre : résultats non publics lors de la vérification du 9. Aucune conclusion attribuée à l’enquête."
+    },
+    {
+      "source": "OCDE — Competition and Agentic AI",
+      "url": "https://www.oecd.org/en/events/2026/12/competition-and-agentic-ai.html",
+      "reason": "Page de session du 8 décembre consultée; matériel de fond non obtenu. Aucun résultat ni consensus attribué à la table ronde."
+    },
+    {
+      "source": "OIT — école sur dialogue social et IA",
+      "reason": "Appel à contributions pour une activité future, pas une étude de résultats."
+    },
+    {
+      "source": "StatCan / OCDE emploi / Gartner carrières",
+      "reason": "Sources déjà présentes; un nouveau résultat de moteur de recherche ne crée pas une nouvelle publication."
+    },
+    {
+      "source": "Gartner CHRO et agents RH sous licence",
+      "reason": "Résumés publics repérés; pas d’accès à la méthode et au rapport complet. Aucun nouveau résultat quantitatif inventé."
+    },
+    {
+      "source": "MIT — formation et collaboration humain/IA",
+      "reason": "Offres de formation et annonce de recherche repérées; article de recherche original non examiné. Pas de fiche de preuve ajoutée."
+    },
+    {
+      "source": "Sonnet 4.6 — retrait du sélecteur",
+      "reason": "Date annoncée du 8 décembre passée; exécution non testée. Dernière édition marque À confirmer, archive du 7 décembre inchangée."
+    }
+  ],
+  "deduplication": "Identifiants, initiatives, URLs canoniques et titres/institutions comparés avec les 50 fiches antérieures; aucune source des cinq nouvelles fiches déjà dans le corpus. Reprise de dépêche comptée une fois. Média et source primaire reliés, jamais comptés comme deux études.",
+  "limits": "Veille ciblée et non exhaustive. Pas de veille en temps réel ni de vérification des comptes fournisseurs. Accès Reuters/Devoir partiel ou indirect. Rapports Gartner complets sous licence non consultés. Les taux des sources anciennes ne sont pas redatés de décembre. Aucune nouvelle preuve n’est forcée pour remplir chaque horizon.",
+  "artifacts": [
+    {
+      "path": "editions/orbit-2026-12-09.json",
+      "sha256": "9eaf313c5fcec8add60a87930ce809528575efa88606bc18ee5b1c58b061fa92"
+    },
+    {
+      "path": "editorials/perspective-2026-12-09.json",
+      "sha256": "5a6284b70bac8ceb55f982a9433a20bcc4fdf25ff0763760e7085d4e3200c36e"
+    },
+    {
+      "path": "signals/signal-2026-12-09.json",
+      "sha256": "4e98411f4e9c8a1f33c87d1011487ae2e335d73581ab74795654d1de65e8e644"
+    },
+    {
+      "path": "models/model-watch-2026-12-09.json",
+      "sha256": "2f2dd2ea402b56ea707e3aa9390acce929be5514d1b652d667aedc1c5612f479"
+    }
+  ]
+}

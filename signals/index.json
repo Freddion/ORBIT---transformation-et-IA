@@ -10,6 +10,11 @@
       "id": "signal-2026-12-07-ia",
       "date": "2026-12-07",
       "path": "signal-2026-12-07-ia.json"
+    },
+    {
+      "id": "signal-2026-12-09",
+      "path": "signal-2026-12-09.json",
+      "date": "2026-12-09"
     }
   ]
 }
