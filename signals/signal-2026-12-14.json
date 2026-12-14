@@ -1,0 +1,156 @@
+{
+  "schema": "orbit-signal-1",
+  "id": "signal-2026-12-14",
+  "date": "2026-12-14",
+  "articles": [
+    {
+      "id": "SIGNAL-20261214-01",
+      "checked": "2026-12-14",
+      "genre": "Dépêche",
+      "drivers": [
+        "technologie"
+      ],
+      "objects": [
+        "organisation augmentée",
+        "travail augmenté",
+        "RH augmentées"
+      ],
+      "contexts": [
+        "monde"
+      ],
+      "regions": [
+        "Monde"
+      ],
+      "title": "OCDE : une adoption large, des gains de productivité encore à interpréter",
+      "media": "Reuters",
+      "author": "Suban Abdulla; édition William Schomberg",
+      "published": "2026-12-11",
+      "url": "https://www.reuters.com/business/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says-2026-12-11/",
+      "storyKey": "oecd-global-economic-survey-ai-20261211",
+      "summary": "Reuters couvre l’enquête mondiale OCDE et les différences de diffusion entre économies.",
+      "analysis": "Analyse ORBIT : confronter le titre au document original. Le potentiel macroéconomique calculé ne constitue pas une mesure causale des gains réalisés.",
+      "limits": "Même enquête que la fiche OCDE : aucune confirmation empirique indépendante. Les dénominateurs diffèrent selon les indicateurs.",
+      "access": "Article original accessible en HTML et contenu principal lu.",
+      "verification": "Population, période et nature illustrative des calculs confrontées au document original OCDE.",
+      "relatedIds": [
+        "ORBIT-20261214-01"
+      ],
+      "verificationSources": [
+        {
+          "title": "OCDE — enquête et document de travail originaux",
+          "url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html"
+        }
+      ]
+    },
+    {
+      "id": "SIGNAL-20261214-02",
+      "checked": "2026-12-14",
+      "genre": "Dépêche",
+      "drivers": [
+        "technologie"
+      ],
+      "objects": [
+        "organisation augmentée",
+        "travail augmenté",
+        "RH augmentées"
+      ],
+      "contexts": [
+        "Canada",
+        "organisations intensives en connaissances"
+      ],
+      "regions": [
+        "Canada"
+      ],
+      "title": "Canada : l’IA s’étend aux services publics et au travail de dossier",
+      "media": "CityNews / La Presse canadienne",
+      "author": "Catherine Morrison, La Presse canadienne",
+      "published": "2026-12-14",
+      "url": "https://toronto.citynews.ca/2026/12/14/federal-departments-now-using-ai-to-find-contraband-review-disability-applications/",
+      "storyKey": "canada-public-service-ai-departmental-results-20261214",
+      "summary": "La dépêche décrit des usages fédéraux de l’IA à partir de rapports ministériels et rapporte des interrogations sur le contrôle humain et les droits.",
+      "analysis": "Analyse ORBIT : les passages ARC et ACC confirment des usages de chatbot et de synthèse de dossiers. Leur proximité avec le travail de connaissance rend le sujet utile pour un régulateur. Le suivi doit porter sur la vérification réelle et les recours, en distinguant déclarations de gestion et évaluation indépendante.",
+      "limits": "Seuls les cas ARC et ACC ont été confrontés ici aux rapports primaires; les autres exemples de la dépêche ne sont pas capitalisés comme faits indépendamment vérifiés. Ne pas comparer des taux d’anciens et nouveaux chatbots comme une série homogène.",
+      "access": "Dépêche originale reprise par CityNews lue; rapports ARC et ACC originaux consultés.",
+      "verification": "Usages centraux confrontés aux sections ARC A1 et ACC Highlights. La critique de parties prenantes est attribuée, pas transformée en résultat mesuré.",
+      "relatedIds": [
+        "ORBIT-20261214-07",
+        "ORBIT-20261214-02"
+      ],
+      "verificationSources": [
+        {
+          "title": "ARC — rapport de résultats 2025–2026",
+          "url": "https://www.canada.ca/en/revenue-agency/corporate/about-canada-revenue-agency-cra/departmental-performance-reports/2025-26-departmental-results-report.html"
+        },
+        {
+          "title": "ACC — rapport de résultats 2025–2026",
+          "url": "https://www.veterans.gc.ca/en/about-vac/reports-policies-and-legislation/departmental-reports/departmental-results-reports/departmental-results-report-2025-2026"
+        }
+      ]
+    },
+    {
+      "id": "SIGNAL-20261214-03",
+      "checked": "2026-12-14",
+      "genre": "Dépêche",
+      "drivers": [
+        "technologie"
+      ],
+      "objects": [
+        "organisation augmentée"
+      ],
+      "contexts": [
+        "monde",
+        "Canada",
+        "Québec"
+      ],
+      "regions": [
+        "Monde",
+        "Canada",
+        "Québec"
+      ],
+      "title": "Comprendre les modèles : les limites évoquées par le dirigeant d’Anthropic",
+      "media": "TVA Nouvelles / AFP",
+      "author": "Agence France-Presse",
+      "published": "2026-12-14",
+      "url": "https://www.tvanouvelles.ca/2026/12/14/nous-ne-savons-pas-ce-qui-se-passe-a-linterieur-des-ia-previent-le-patron-danthropic",
+      "storyKey": "amodei-cbs-model-opacity-20261213",
+      "summary": "L’AFP rapporte les déclarations de Dario Amodei à CBS sur les limites de compréhension du fonctionnement interne des modèles et l’incertitude associée.",
+      "analysis": "Analyse ORBIT : cette prise de parole d’un fournisseur éclaire le débat sur la confiance; elle ne mesure pas les risques. Pour le travail, la question est de définir ce qui doit être vérifié et expliqué avant de déléguer une action. Le modèle BRI ajoute une réflexion distincte sur les objectifs, sans valider les affirmations de l’entretien.",
+      "limits": "Déclarations rapportées, avec intérêt commercial du dirigeant; entretien CBS non visionné intégralement. Ni probabilité de risque existentiel ni comparaison de sûreté des fournisseurs déduite. La reprise québécoise n’est pas une étude du Québec.",
+      "access": "Article original TVA/AFP lu en HTML; entretien télévisé primaire non vérifié intégralement.",
+      "verification": "Attribution à l’entretien CBS, date et contexte vérifiés dans la dépêche; aucune affirmation générale du dirigeant promue en résultat scientifique.",
+      "relatedIds": [
+        "ORBIT-20261214-04",
+        "ORBIT-20261214-02"
+      ],
+      "verificationSources": []
+    }
+  ],
+  "editorial": {
+    "title": "De l’adoption aux décisions : lire les preuves derrière les nouvelles",
+    "excerpt": "L’enquête mondiale OCDE, les usages dans les services publics canadiens et les interrogations sur la compréhension des modèles posent une même question : que savons-nous réellement des effets et du contrôle? Trois nouvelles couvertures, avec leurs statuts et leurs limites.",
+    "sections": [
+      {
+        "title": "Monde : replacer le titre dans la méthode",
+        "text": "La couverture Reuters remet l’adoption et la productivité au premier plan. Le rapport original distingue usages déclarés et calculs illustratifs. Lecture ORBIT : un potentiel de gain est une information utile, mais la décision organisationnelle exige une mesure sur le processus concerné.",
+        "refs": [
+          "SIGNAL-20261214-01"
+        ]
+      },
+      {
+        "title": "Canada : observer ce que fait l’humain dans le dispositif",
+        "text": "La Presse canadienne rapporte des usages variés dans les administrations. Deux cas ont été confrontés aux rapports originaux : le chatbot de l’ARC et l’outil de synthèse d’ACC. Ils documentent une mise en pratique; les résultats restent essentiellement déclarés. Pour les RH, le point à examiner est la capacité de vérifier un dossier, avec quel temps, quelles traces et quelle possibilité de recours.",
+        "refs": [
+          "SIGNAL-20261214-02"
+        ]
+      },
+      {
+        "title": "Québec et débat mondial : distinguer une parole et une preuve",
+        "text": "La dépêche AFP reprise par TVA donne accès au discours du dirigeant d’Anthropic sur la compréhension des modèles. L’attribution et l’intérêt commercial comptent : ce n’est pas une évaluation indépendante. La question utile pour une organisation reste opérationnelle : quelles limites peut-on accepter dans une tâche donnée, et comment les vérifie-t-on? La diffusion au Québec n’établit aucun constat propre à l’emploi québécois.",
+        "refs": [
+          "SIGNAL-20261214-03"
+        ]
+      }
+    ],
+    "limits": "Trois articles de trois agences, comptés par événement, sélection ciblée et non exhaustive. Reprises distinctes des enquêtes originales. Les cas publics non confrontés aux rapports ne sont pas capitalisés; l’entretien télévisé d’Amodei n’a pas été visionné intégralement. Aucun incident, gain ou effet d’emploi extrapolé d’un titre."
+  }
+}

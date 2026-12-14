@@ -1,0 +1,333 @@
+{
+  "schema": "orbit-perspective-1",
+  "id": "perspective-2026-12-14",
+  "date": "2026-12-14",
+  "title": "L’IA se diffuse : la valeur dépend du travail, des compétences et du contrôle",
+  "subtitle": "Bilan du 14 décembre : de l’enquête mondiale OCDE aux situations canadiennes, avec les questions concrètes pour les RH.",
+  "excerpt": "L’enquête mondiale OCDE précise l’écart entre avoir recours à l’IA et l’intégrer aux tâches centrales. Les nouveaux dossiers ajoutent les coûts de gouvernance, la littératie et les conditions de contrôle humain. Le bilan relie ces résultats aux parcours et aux usages publics : la priorité est de vérifier ce que l’assistance change réellement dans la qualité du travail et la capacité des personnes.",
+  "status": "Analyse éditoriale à valider",
+  "corpus": [
+    "ORBIT-20261214-01",
+    "ORBIT-20261214-02",
+    "ORBIT-20261214-03",
+    "ORBIT-20261214-04",
+    "ORBIT-20261214-05",
+    "ORBIT-20261214-06",
+    "ORBIT-20261214-07",
+    "ORBIT-KE01-F10",
+    "ORBIT-KE01-F11",
+    "ORBIT-KE01-F06",
+    "ORBIT-KE01-F08",
+    "ORBIT-KE01-L02",
+    "ORBIT-20261209-03",
+    "ORBIT-20261209-04",
+    "ORBIT-REGIA-20261207-01",
+    "ORBIT-REGIA-20261207-02",
+    "ORBIT-REGIA-20261207-03",
+    "ORBIT-20261209-05",
+    "ORBIT-20261209-02",
+    "ORBIT-KE01-R06",
+    "ORBIT-20261207-04"
+  ],
+  "sections": [
+    {
+      "title": "Ce qui devient plus clair depuis la dernière édition",
+      "text": "L’enquête mondiale OCDE attendue le 11 décembre est maintenant disponible. Elle permet d’examiner la profondeur d’usage de l’IA, au-delà des annonces de modèles. Les publications Gartner du 14 décembre ajoutent deux regards distincts : une enquête de responsables IA sur la gouvernance et un point de vue expert sur la contribution des RH. Le lancement d’un cours national de littératie apporte une ressource canadienne à examiner.\n\nCette édition complète ces nouveautés par des rattrapages explicites : une recommandation québécoise du 7 décembre sur la biométrie et deux rapports de gestion canadiens portant sur l’exercice 2025–2026. Le travail théorique de la BRI ajoute un questionnement sur les objectifs délégués aux agents. Ces documents ne forment pas un ensemble de preuves homogènes. Le bilan les rapproche pour comprendre ce qui peut changer dans le travail et ce qui reste à vérifier.",
+      "refs": [
+        "ORBIT-20261214-01",
+        "ORBIT-20261214-02",
+        "ORBIT-20261214-03",
+        "ORBIT-20261214-04",
+        "ORBIT-20261214-05",
+        "ORBIT-20261214-06",
+        "ORBIT-20261214-07"
+      ]
+    },
+    {
+      "title": "Monde et Canada : l’adoption ne décrit pas encore le travail transformé",
+      "text": "L’OCDE observe une utilisation répandue mais une intégration limitée dans les tâches centrales. Les deux chiffres les plus utiles ne partagent pas le même dénominateur : l’usage quotidien au travail concerne environ 6 % des adultes en moyenne dans les pays OCDE, tandis que l’usage pour les tâches centrales concerne environ 20 % des répondants en emploi. Les confondre fausserait le diagnostic. L’enquête inclut le Canada, mais cette édition ne capitalise pas de taux québécois ni un classement local de maturité.\n\nLa méthode mérite aussi d’être lue : les modes de collecte varient entre pays et les panels volontaires font l’objet de corrections de sélection. Le questionnaire porte sur des déclarations, pas sur une observation continue des tâches. Cela améliore la comparaison internationale sans éliminer toutes les incertitudes. Les taux de Statistique Canada sur les entreprises ou les travailleurs, déjà présents dans ORBIT, doivent garder leurs périodes et populations. Lecture ORBIT : pour une organisation, suivre les usages par activité et les obstacles rencontrés serait plus éclairant qu’un taux unique d’adoption.",
+      "refs": [
+        "ORBIT-20261214-01",
+        "ORBIT-KE01-F10",
+        "ORBIT-KE01-F11"
+      ]
+    },
+    {
+      "title": "Valeur : le potentiel reste à convertir en résultats complets",
+      "text": "L’estimation macroéconomique de l’OCDE décrit un potentiel calculé à partir d’hypothèses sur l’adoption et les gains, pas une hausse de productivité causalement mesurée par cette enquête. Cette distinction importe jusque dans la lecture des titres médiatiques. Elle laisse ouverte la question centrale du corpus : comment une aide sur une tâche devient-elle une capacité collective?\n\nL’essai bureautique déjà capitalisé observe du temps gagné sans reconfiguration détectée des tâches. L’expérience d’innovation chez P&G décrit un apport dans une activité précise, tandis que METR rappelle qu’une assistance peut aussi ralentir des experts dans le contexte étudié. L’enquête Gartner du 14 décembre ajoute une dimension économique souvent omise : le coût des contrôles. Ces sources ne se réfutent pas; leurs unités d’analyse diffèrent. Pour les RH et les gestionnaires, le test utile porterait sur le processus entier : qualité finale, temps de reprise, charge et réaffectation effective des capacités. Une économie de minutes ne constitue pas encore une économie budgétaire.",
+      "refs": [
+        "ORBIT-20261214-01",
+        "ORBIT-20261214-02",
+        "ORBIT-KE01-F06",
+        "ORBIT-KE01-F08",
+        "ORBIT-KE01-L02"
+      ]
+    },
+    {
+      "title": "Gouvernance : la capacité humaine fait partie du dispositif",
+      "text": "Le nouveau communiqué Gartner décrit les réponses de responsables IA à propos de cadres formels, de formation selon les rôles et de coûts de conformité. Il ne prouve pas qu’un cadre écrit réduit les incidents ni qu’une formation obligatoire produit la compétence attendue. Son échantillon ne représente pas automatiquement toutes les entreprises. Les taux élevés d’usage de ce type d’enquête ne peuvent donc pas être comparés directement à un taux national d’adoption.\n\nLe corpus de supervision britannique et sud-africain aide à traduire ces questions en situations concrètes : comprendre l’autonomie, conserver les traces et identifier qui peut intervenir. Les nouveaux rapports canadiens donnent des exemples de travail réel : information fiscale assistée et synthèse de dossiers, avec des résultats essentiellement déclarés par les opérateurs. Un nombre de questions traitées ne remplace pas un échantillon d’évaluation, et une décision humaine ne garantit pas à elle seule une vérification utile. Lecture ORBIT : il faut observer ce que le professionnel contrôle réellement, avec quel temps et quelle information.",
+      "refs": [
+        "ORBIT-20261214-02",
+        "ORBIT-20261214-07",
+        "ORBIT-20261209-03",
+        "ORBIT-20261209-04"
+      ]
+    },
+    {
+      "title": "Régulateurs financiers : questionner les objectifs autant que les permissions",
+      "text": "La BRI propose un modèle où un agent peut poursuivre un indicateur qui diverge du but souhaité par son propriétaire. Les prix peuvent limiter cette déviation, mais des risques communs peuvent affaiblir ce mécanisme. Ce résultat dépend des hypothèses. L’illustration centrale n’établit pas une forte amplification; les paramètres proposés par des modèles IA ne sont pas des mesures indépendantes des comportements réels. Le document n’est pas une nouvelle règle de la BRI.\n\nPour un régulateur, cette réflexion peut nourrir des questions sur la définition d’une réussite, la propagation d’erreurs et les dépendances communes. Elle ne permet pas d’estimer des pertes dans les marchés, les assurances ou le courtage hypothécaire. La relance n’a pas qualifié de nouvelle exigence propre à chacun de ces trois domaines; les dossiers précédents restent les repères réglementaires. Le bénéfice du rapprochement est d’ajouter une question de fond aux contrôles : est-ce que l’indicateur récompensé correspond au résultat que l’on voulait obtenir pour la personne et pour l’institution?",
+      "refs": [
+        "ORBIT-20261214-04",
+        "ORBIT-REGIA-20261207-01",
+        "ORBIT-REGIA-20261207-02",
+        "ORBIT-REGIA-20261207-03"
+      ]
+    },
+    {
+      "title": "Québec : protéger les personnes dès le choix des données",
+      "text": "La recommandation de la CAI sur la biométrie ajoute un angle local précis. Elle vise la cohérence des protections législatives et ne doit pas être lue comme un amendement déjà adopté. Elle ne chiffre pas non plus la fréquence des incidents. Le lien avec les hypertrucages, déjà suivis dans ORBIT, tient à la sensibilité des données et aux atteintes possibles aux personnes. Les mécanismes et les protections nécessaires ne sont toutefois pas identiques.\n\nPour les RH, les questions pourraient émerger lorsqu’un outil exploite une voix, un visage ou une empreinte : à quelle fin, avec quelles données, et quelles solutions moins intrusives? Les fonctions compétentes doivent qualifier le projet concret. Le bilan ne permet pas de déclarer une technologie conforme ou efficace en général. Il invite à traiter le besoin organisationnel, la nécessité des données et la protection des personnes dans la même discussion, avant de se limiter aux performances annoncées.",
+      "refs": [
+        "ORBIT-20261214-06",
+        "ORBIT-20261209-05"
+      ]
+    },
+    {
+      "title": "Travail et compétences : un socle commun, puis des apprentissages propres aux rôles",
+      "text": "Le cours bilingue annoncé au Canada apporte une offre de littératie accessible sans prérequis technique. Sa disponibilité est une possibilité d’action, pas encore un résultat d’apprentissage ou de transfert. Les modules n’ont pas été audités dans cette relance. Les freins déclarés à l’OCDE et les besoins de gouvernance exprimés chez Gartner suggèrent aussi que la formation ne résout pas seule les questions de confiance, de données ou de travail.\n\nUne stratégie RH pourrait distinguer trois objectifs : comprendre les possibilités et limites; savoir utiliser l’outil dans une activité autorisée; savoir vérifier, interrompre et reprendre lorsque l’enjeu l’exige. Il s’agit d’une proposition ORBIT, à tester selon les rôles. Une attestation ou une fréquence d’usage ne prouve pas que le jugement est acquis. Une situation de travail avec une erreur plausible, un enjeu de confidentialité et un cas à escalader permettrait de mieux observer ce que la personne sait faire, immédiatement et après un délai.",
+      "refs": [
+        "ORBIT-20261214-05",
+        "ORBIT-20261214-01",
+        "ORBIT-20261214-02"
+      ]
+    },
+    {
+      "title": "RH, emploi et métiers : relier la contribution aux parcours réels",
+      "text": "L’entretien Gartner invite les RH à expliciter les capacités qu’elles peuvent développer et les résultats auxquels elles contribuent. C’est une orientation de gestion, sans efficacité démontrée. Pour un régulateur, la contribution pourrait concerner le jugement professionnel, les parcours d’apprentissage ou la coopération entre activités; il faudrait la préciser avec les responsables métier et évaluer les résultats.\n\nAucune nouvelle estimation canadienne d’effet causal de l’IA sur l’emploi n’a été qualifiée dans cette relance. Le signal Banque du Canada sur l’accès à l’emploi et l’analyse StatCan des embauches conservent donc leurs dates et leurs limites. Ils justifient de suivre les portes d’entrée, les tâches formatrices et les mobilités, sans attribuer tout changement de recrutement à l’IA. Le nouveau bilan rapproche ainsi la mesure de valeur, le contrôle et la relève : si l’assistance absorbe des activités courantes, où et comment les personnes continueront-elles à acquérir le jugement nécessaire?",
+      "refs": [
+        "ORBIT-20261214-03",
+        "ORBIT-20261209-02",
+        "ORBIT-KE01-R06",
+        "ORBIT-20261207-04"
+      ]
+    },
+    {
+      "title": "Les annonces accélèrent; les critères de décision doivent rester vérifiables",
+      "text": "Modèles IA décrit des changements de modèles, d’intégrations et de délégation sur les cinq écosystèmes suivis. Signal met en regard la couverture de l’OCDE, les usages dans les services publics et les interrogations publiques sur la compréhension des modèles. Ces annonces et déclarations ne constituent pas des essais indépendants de productivité.\n\nLe prochain apport documentaire décisif serait une évaluation de processus durable : qualité des cas difficiles, coûts de supervision, effets sur la charge et apprentissages effectivement transférés. Pour les décisions immédiates, le bilan soutient des essais délimités, avec critères d’ajustement et traces d’échecs autant que de succès. La vitesse de publication des nouveautés ne permet pas de classer la vitesse de transformation des organisations ou des personnes.",
+      "refs": [
+        "ORBIT-20261214-01",
+        "ORBIT-20261214-02",
+        "ORBIT-20261214-05",
+        "ORBIT-20261214-07"
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "key": "valeur",
+      "title": "Lire la profondeur d’usage et les coûts complets",
+      "state": "Précisée par de nouvelles sources",
+      "text": "L’OCDE distingue intensité et tâches centrales; Gartner ajoute les coûts de gouvernance. Le gain collectif reste à mesurer sur les processus."
+    },
+    {
+      "key": "responsabilite",
+      "title": "Rendre le contrôle humain observable",
+      "state": "Approfondie dans le corpus",
+      "text": "Les cas publics canadiens et les besoins de gouvernance posent la question de la validation réellement exercée, au-delà de la responsabilité affichée."
+    },
+    {
+      "key": "parcours",
+      "title": "Protéger les portes d’entrée et les apprentissages",
+      "state": "Question maintenue",
+      "text": "Aucun nouvel effet causal canadien d’emploi n’est établi; les signaux antérieurs restent datés et appellent un suivi des recrutements et tâches formatrices."
+    },
+    {
+      "key": "capacites",
+      "title": "Du socle de littératie aux compétences de rôle",
+      "state": "Enrichie par une offre canadienne",
+      "text": "Le nouveau cours public est une ressource à examiner; compétence et transfert doivent être éprouvés dans le travail."
+    },
+    {
+      "key": "resilience",
+      "title": "Aligner objectifs, données et protections",
+      "state": "Élargie dans le corpus",
+      "text": "Le modèle théorique BRI et la recommandation québécoise sur la biométrie ajoutent des questions distinctes; aucun effet de protection n’est présumé."
+    }
+  ],
+  "tensions": [
+    "Usage fréquent, tâches centrales et valeur organisationnelle sont des mesures différentes.",
+    "Un cadre de gouvernance et une formation obligatoire ne prouvent pas l’efficacité des contrôles.",
+    "Un résultat administratif déclaré n’est pas un audit indépendant de l’outil.",
+    "La délégation peut économiser du temps tout en modifiant les occasions d’apprentissage et le coût de validation."
+  ],
+  "priorities": [
+    "Mesurer un processus complet, avec qualité, reprises, délais et coûts de contrôle.",
+    "Distinguer littératie commune, utilisation autorisée et compétence de supervision selon les rôles.",
+    "Tester le jugement sur des erreurs plausibles et vérifier le transfert après un délai.",
+    "Suivre les entrées dans les métiers et les tâches formatrices sans causalité technologique présumée."
+  ],
+  "hrQuestions": [
+    {
+      "question": "Quelles tâches centrales changent réellement?",
+      "why": "L’adoption déclarée ne décrit pas la profondeur de transformation ni le résultat collectif.",
+      "refs": [
+        "ORBIT-20261214-01",
+        "ORBIT-KE01-F06"
+      ]
+    },
+    {
+      "question": "Qui sait vérifier et reprendre, avec quel temps?",
+      "why": "Le contrôle mobilise compétences, information et capacité disponibles, à intégrer au coût du processus.",
+      "refs": [
+        "ORBIT-20261214-02",
+        "ORBIT-20261214-07"
+      ]
+    },
+    {
+      "question": "Comment passe-t-on du cours à une compétence exercée?",
+      "why": "Le lancement d’une formation n’établit pas le transfert; les situations et critères varient selon le rôle.",
+      "refs": [
+        "ORBIT-20261214-05",
+        "ORBIT-20261214-02"
+      ]
+    },
+    {
+      "question": "Quels parcours entretiennent le jugement professionnel?",
+      "why": "Les effets sur les entrées et occasions d’apprendre doivent être suivis séparément des effectifs.",
+      "refs": [
+        "ORBIT-20261209-02",
+        "ORBIT-KE01-R06",
+        "ORBIT-20261214-03"
+      ]
+    }
+  ],
+  "prospective": "Hypothèses ORBIT : si les nouvelles possibilités de délégation se diffusent plus vite que les capacités de contrôle et d’apprentissage, certains gains immédiats pourraient s’accompagner de coûts cachés et d’une relève fragilisée. Une autre trajectoire réinvestirait le temps dans le jugement, la coopération et la qualité. Aucune probabilité n’est attribuée; suivre les reprises, les erreurs, l’autonomie acquise et les parcours réels permettrait de les départager.",
+  "limits": "Sept nouvelles fiches vérifiées, dont cinq publications des 11–14 décembre et deux rattrapages (CAI du 7 décembre et rapports publics 2025–2026). Corpus antérieur mobilisé sans nouvelle lecture intégrale de toutes ses sources. Enquête OCDE déclarative avec corrections de sélection; enquête Gartner à méthode publique partielle; entretien de conseil; modèle BRI théorique; annonces et reddition de comptes distingués. Cofinancement Google de l’enquête OCDE déclaré. Aucun taux local québécois extrapolé ni nouvelle exigence financière sectorielle inventée.",
+  "references": [
+    {
+      "id": "ORBIT-20261214-01",
+      "title": "IA au travail : une diffusion large, une intégration encore peu profonde",
+      "org": "OCDE — Filippucci et coauteurs",
+      "url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html"
+    },
+    {
+      "id": "ORBIT-20261214-02",
+      "title": "Gouvernance IA : les compétences et les coûts de contrôle restent des angles morts",
+      "org": "Gartner",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-14-gartner-survey-finds-only-41-percent-of-organizations-have-a-formal-ai-governance-framework"
+    },
+    {
+      "id": "ORBIT-20261214-03",
+      "title": "Fonction RH : expliciter sa contribution aux capacités de l’organisation",
+      "org": "Gartner — Alexander Kirss",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-14-gartner-says-chros-need-to-rebuild-hrs-value-in-the-ai-era"
+    },
+    {
+      "id": "ORBIT-20261214-04",
+      "title": "Agents et objectifs : la discipline du marché ne suffit pas dans tous les modèles",
+      "org": "Banque des règlements internationaux — Gabor Pinter",
+      "url": "https://www.bis.org/publications/working-paper-1405-ai-misalignment-and-limits-market-discipline"
+    },
+    {
+      "id": "ORBIT-20261214-05",
+      "title": "Canada : un nouveau socle public de littératie IA, à relier aux situations de travail",
+      "org": "Innovation, Sciences et Développement économique Canada / Amii",
+      "url": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/le-gouvernement-du-canada-annonce-le-lancement-dun-cours-gratuit-pour-aider-les-canadiens-a-comprendre-et-a-utiliser-lia-en-toute-confiance.html"
+    },
+    {
+      "id": "ORBIT-20261214-06",
+      "title": "Québec : la CAI recommande de clarifier les protections sur la biométrie et l’IA",
+      "org": "Commission d’accès à l’information du Québec",
+      "url": "https://www.cai.gouv.qc.ca/actualites/biometrie-et-ia-rehausser-protection-renseignements-personnels"
+    },
+    {
+      "id": "ORBIT-20261214-07",
+      "title": "Services publics canadiens : des usages concrets et des résultats encore surtout déclarés",
+      "org": "Agence du revenu du Canada / Anciens Combattants Canada",
+      "url": "https://www.canada.ca/en/revenue-agency/corporate/about-canada-revenue-agency-cra/departmental-performance-reports/2025-26-departmental-results-report.html"
+    },
+    {
+      "id": "ORBIT-KE01-F10",
+      "title": "Canada, T2 2026 : adoption sectorielle et ajustements de formation",
+      "org": "Statistique Canada — Do, Sood et Johnston",
+      "url": "https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm"
+    },
+    {
+      "id": "ORBIT-KE01-F11",
+      "title": "Canada : l’usage individuel de l’IA dépasse les seuls déploiements officiels",
+      "org": "Statistique Canada — Hahmann et Lovei",
+      "url": "https://www150.statcan.gc.ca/n1/pub/75-006-x/2026001/article/00007-fra.htm"
+    },
+    {
+      "id": "ORBIT-KE01-F06",
+      "title": "Copilot au travail : du temps économisé sans refonte spontanée des tâches",
+      "org": "NBER / Microsoft Research / Harvard Business School",
+      "url": "https://www.nber.org/papers/w33795"
+    },
+    {
+      "id": "ORBIT-KE01-F08",
+      "title": "Équipes : l’IA peut rapprocher les expertises dans un défi d’innovation",
+      "org": "NBER / Harvard Business School et coauteurs",
+      "url": "https://www.nber.org/papers/w33641"
+    },
+    {
+      "id": "ORBIT-KE01-L02",
+      "title": "Productivité : un ralentissement mesuré en 2025, puis une mise à jour difficile à interpréter",
+      "org": "METR",
+      "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+    },
+    {
+      "id": "ORBIT-20261209-03",
+      "title": "Agents financiers : la FCA précise les responsabilités et le périmètre des activités",
+      "org": "Financial Conduct Authority",
+      "url": "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai"
+    },
+    {
+      "id": "ORBIT-20261209-04",
+      "title": "Afrique du Sud : une consultation sur la gouvernance IA, avec des données de 2024",
+      "org": "FSCA / Prudential Authority / South African Reserve Bank",
+      "url": "https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/financial-sector-awareness/2026/discussion-paper-ai-sa-finance.pdf"
+    },
+    {
+      "id": "ORBIT-REGIA-20261207-01",
+      "title": "Marchés financiers : encadrer les usages de l’IA dans le cadre existant",
+      "org": "Autorités canadiennes en valeurs mobilières (ACVM)",
+      "url": "https://www.securities-administrators.ca/news/canadian-securities-administrators-issue-guidance-and-consult-on-use-of-ai-systems-in-capital-markets/"
+    },
+    {
+      "id": "ORBIT-REGIA-20261207-02",
+      "title": "Assurances : préparer la gouvernance et le suivi des systèmes d’IA",
+      "org": "Autorité des marchés financiers — Québec",
+      "url": "https://lautorite.qc.ca/professionnels/assureurs/lignes-directrices/utilisation-des-modeles/ld-utilisation-de-lintelligence-artificielle"
+    },
+    {
+      "id": "ORBIT-REGIA-20261207-03",
+      "title": "Courtage hypothécaire : tester l’IA en gardant les besoins du client au centre",
+      "org": "Financial Conduct Authority (FCA)",
+      "url": "https://www.fca.org.uk/publication/regulatory-priorities/mortgages-report.pdf"
+    },
+    {
+      "id": "ORBIT-20261209-05",
+      "title": "Québec : les hypertrucages entrent dans un examen éthique structuré",
+      "org": "Commission de l’éthique en science et en technologie",
+      "url": "https://www.newswire.ca/fr/news-releases/la-commission-de-l-ethique-en-science-et-en-technologie-annonce-la-formation-d-un-comite-d-experts-et-d-expertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants-858525347.html"
+    },
+    {
+      "id": "ORBIT-20261209-02",
+      "title": "Canada : un signal d’embauche dans les professions exposées, sans causalité établie",
+      "org": "Banque du Canada — Sparks at Bank",
+      "url": "https://www.bankofcanada.ca/2026/08/sparks-at-bank-article-2026-19/"
+    },
+    {
+      "id": "ORBIT-KE01-R06",
+      "title": "Canada : les flux d’emploi ne confirment pas une rupture généralisée due à l’IA",
+      "org": "Statistique Canada — Mehdi et Frenette",
+      "url": "https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-fra.htm"
+    },
+    {
+      "id": "ORBIT-20261207-04",
+      "title": "Gartner : relier les parcours de carrière aux chaînes de valeur et aux compétences",
+      "org": "Gartner",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-30-gartner-hr-research-reveals-organizations-must-build-directional-career-paths-not-step-by-step-career-paths"
+    }
+  ]
+}

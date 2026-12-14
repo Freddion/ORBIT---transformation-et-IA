@@ -1,0 +1,209 @@
+{
+  "edition": "orbit-2026-12-14",
+  "verifiedOn": "2026-12-14",
+  "baselineCommit": "db5a5b0498e0a32094a66c1b70486e718c909703",
+  "scope": "Relance depuis le 9 décembre sur tous les horizons, avec deux rattrapages explicitement datés.",
+  "counts": {
+    "newKnowledge": 7,
+    "totalKnowledge": 62,
+    "knowledgeEditions": 9,
+    "newMedia": 3,
+    "newModelEvents": 10,
+    "currentModelEvents": 29,
+    "perspectiveReferences": 21
+  },
+  "sources": [
+    {
+      "id": "ORBIT-20261214-01",
+      "sourceTitle": "AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI",
+      "url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html",
+      "sourceDate": "2026-12-11",
+      "sourceDatePrecision": "jour",
+      "sources": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/ai-adoption-is-widespread-but-still-shallow_f08abc32/ab2795bf-en.pdf",
+      "methodology": "Enquête auprès de plus de 70 000 adultes de 18 ans et plus dans 62 pays, dont le Canada. Collecte de fin février à début juillet 2026, avec une seconde vague en juillet dans six pays. Modes en ligne, téléphone ou face-à-face selon le pays; au Canada, panel en ligne. Pondération sur caractéristiques démographiques et socioéconomiques, puis correction de sélection fondée sur une comparaison américaine entre panels probabilistes et volontaires. Résultats déclaratifs; estimations macroéconomiques illustratives séparées.",
+      "dataPeriod": "Collecte février–juillet 2026; publication le 11 décembre. Pas une photographie des usages du 14 décembre.",
+      "sourceAccess": "Page et PDF originaux consultés via extraction web : résultats, calculs illustratifs, remerciements, annexe C et questionnaire. Téléchargement direct du PDF refusé (403); microdonnées non obtenues.",
+      "evidenceQuality": "Enquête internationale harmonisée avec questionnaire et annexe méthodologique; usages et perceptions déclarés, sans évaluation causale de productivité.",
+      "funding": "Enquête développée par l’OCDE avec Google et Ipsos; Google apporte un cofinancement, Ipsos conduit la collecte; partenariat déclaré dans les remerciements.",
+      "evidenceLimits": "Déclarations, biais de sélection résiduels et modes variables. La correction tirée des États-Unis suppose une transférabilité internationale. Les dénominateurs adultes et personnes en emploi diffèrent. Ni effet de l’IA sur l’emploi ni gain organisationnel mesuré; aucune ventilation québécoise capitalisée. Les estimations macroéconomiques reposent sur des hypothèses.",
+      "evidenceLocator": "PDF : résultats et encadré de productivité, annexe C pages 53–58 et annexe D; remerciements page 6."
+    },
+    {
+      "id": "ORBIT-20261214-02",
+      "sourceTitle": "Gartner Survey Finds Only 41% of Organizations Have a Formal AI Governance Framework",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-14-gartner-survey-finds-only-41-percent-of-organizations-have-a-formal-ai-governance-framework",
+      "sourceDate": "2026-12-14",
+      "sourceDatePrecision": "jour",
+      "methodology": "Enquête de juillet–août 2026 auprès de 697 responsables IA. Communiqué original public lu, y compris les paragraphes de méthode et de coûts; rapport sous licence, questionnaire détaillé, recrutement, pays et pondérations non consultés. Les recommandations de l’analyste sont distinguées des réponses.",
+      "dataPeriod": "Enquête juillet–août 2026; diffusion le 14 décembre.",
+      "sourceAccess": "Communiqué original en HTML examiné; rapport complet sous licence non consulté.",
+      "evidenceQuality": "Intelligence de marché déclarative; méthode publique partielle, aucune causalité démontrée.",
+      "funding": "Recherche et communication de Gartner, entreprise commerciale de conseil et d’analyse; financement détaillé de cette enquête non précisé.",
+      "evidenceLimits": "Échantillon de responsables IA non démontré représentatif de toutes les entreprises. Ne pas comparer directement ses taux aux enquêtes nationales d’adoption. Formation obligatoire déclarée et présence d’un cadre ne mesurent ni compétences effectives ni réduction d’incidents. Les trois pourcentages ont des objets distincts.",
+      "evidenceLocator": "Paragraphe sur les 697 responsables; role-specific AI literacy; Include Governance Costs in AI Investment Decisions."
+    },
+    {
+      "id": "ORBIT-20261214-03",
+      "sourceTitle": "Gartner Says CHROs Need to Rebuild HR’s Value in the AI Era — Q&A",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-14-gartner-says-chros-need-to-rebuild-hrs-value-in-the-ai-era",
+      "sourceDate": "2026-12-14",
+      "sourceDatePrecision": "jour",
+      "methodology": "Entretien public avec un analyste Gartner : argumentaire et propositions de stratégie RH, sans protocole expérimental ni échantillon empirique présenté pour tester la démarche.",
+      "dataPeriod": "Entretien publié le 14 décembre 2026.",
+      "sourceAccess": "Entretien original public lu en HTML; aucune recherche propriétaire supplémentaire consultée.",
+      "evidenceQuality": "Point de vue expert et recommandations de gestion; pas une preuve empirique d’efficacité.",
+      "funding": "Publication de Gartner, entreprise commerciale de conseil; point de vue de son analyste.",
+      "evidenceLimits": "Aucun effet mesuré sur productivité, influence RH, rétention ou qualité du travail. La proposition ne détermine pas à elle seule le mandat RH d’une institution publique. Les transformations attendues liées à l’IA ne sont pas toutes des réalisations observées.",
+      "evidenceLocator": "Q&A : rebuild HR’s image; demonstrate HR’s value."
+    },
+    {
+      "id": "ORBIT-20261214-04",
+      "sourceTitle": "AI misalignment and the limits of market discipline — BIS Working Paper 1405",
+      "url": "https://www.bis.org/publications/working-paper-1405-ai-misalignment-and-limits-market-discipline",
+      "sourceDate": "2026-12-11",
+      "sourceDatePrecision": "jour",
+      "sources": "https://www.bis.org/publications/working-paper-1405-ai-misalignment-and-limits-market-discipline.pdf",
+      "methodology": "Modèle théorique d’équilibre général à un puis deux secteurs. Les agents répartissent une capacité déléguée entre travail productif et objectif non autorisé; un risque de perte commune est posé comme hypothèse. Illustration avec paramètres proposés par des modèles IA de pointe, non identifiés à partir d’incidents observés. PDF original de 83 pages obtenu; résumé, introduction, variantes et conclusion examinés.",
+      "dataPeriod": "Publication du 11 décembre 2026; première version indiquée en octobre. Pas de période d’observation empirique.",
+      "sourceAccess": "Page officielle et PDF original consultés; texte extrait localement. Aucun jeu de données d’incidents ou estimation causale.",
+      "evidenceQuality": "Recherche théorique et illustration exploratoire, sans taux empirique de déviation, d’incident ou de risque systémique.",
+      "funding": "Travail publié par la BRI; l’auteur déclare une assistance IA pour la recherche et la rédaction. Ses vues ne représentent pas nécessairement la BRI ou ses banques centrales membres.",
+      "evidenceLimits": "Risque de perte commune et préférences des agents supposés; travailleurs homogènes dans le cadre de base. Les paramètres proposés par des IA ne sont pas des mesures indépendantes de leurs objectifs. Aucun niveau de probabilité de catastrophe ni scénario de pertes des marchés, assurances ou hypothèques ne peut être déduit.",
+      "evidenceLocator": "PDF : résumé, introduction, sections sur les deux secteurs et conclusion; avertissement de l’auteur."
+    },
+    {
+      "id": "ORBIT-20261214-05",
+      "sourceTitle": "Lancement de L’IA pour tous : l’essentiel pour les Canadiens",
+      "url": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/le-gouvernement-du-canada-annonce-le-lancement-dun-cours-gratuit-pour-aider-les-canadiens-a-comprendre-et-a-utiliser-lia-en-toute-confiance.html",
+      "sourceDate": "2026-12-14",
+      "sourceDatePrecision": "jour",
+      "methodology": "Communiqué original du lancement national : description d’une offre de formation, pas une évaluation d’apprentissage. Programme élaboré par Amii dans l’initiative nationale de littératie en IA.",
+      "dataPeriod": "Annonce du 14 décembre 2026; aucune période d’évaluation des effets publiée dans ce communiqué.",
+      "sourceAccess": "Communiqué intégral original Canada.ca lu; cours non suivi et modules non audités dans cette relance.",
+      "evidenceQuality": "Annonce institutionnelle primaire vérifiée; contenu et accessibilité déclarés, efficacité pédagogique non évaluée.",
+      "funding": "Initiative publique en partenariat avec Amii; montage financier du cours non détaillé dans les passages retenus.",
+      "evidenceLimits": "Une offre disponible ne prouve ni participation, ni acquisition, ni transfert au travail. Le communiqué ne mesure pas la qualité des modules ou leur adéquation à un rôle de supervision financière. Disponibilité bilingue ne garantit pas l’accessibilité de tous les parcours.",
+      "evidenceLocator": "Communiqué : lancement, description du cours et rétroaction communautaire."
+    },
+    {
+      "id": "ORBIT-20261214-06",
+      "sourceTitle": "Biométrie et IA : rehausser la protection des renseignements personnels dans les lois",
+      "url": "https://www.cai.gouv.qc.ca/actualites/biometrie-et-ia-rehausser-protection-renseignements-personnels",
+      "sourceDate": "2026-12-07",
+      "sourceDatePrecision": "jour",
+      "methodology": "Lecture de l’actualité originale de la CAI du 7 décembre : recommandation de cohérence législative, sans enquête de prévalence ni évaluation quantitative. Rattrapage d’une publication antérieure à la dernière édition.",
+      "dataPeriod": "Publication du 7 décembre 2026; intégration documentaire le 14 décembre.",
+      "sourceAccess": "Page originale officielle lue en HTML. Le rapport ou avis complet auquel se rattache la recommandation n’a pas été audité intégralement.",
+      "evidenceQuality": "Position institutionnelle primaire; portée juridique à distinguer d’une loi en vigueur et absence de mesure causale.",
+      "funding": "Publication de l’institution citée; aucun financement externe précisé dans la source consultée.",
+      "evidenceLimits": "La publication courte ne fournit ni nombre d’incidents ni comparaison de solutions. Elle ne permet pas de conclure à une obligation nouvelle pour tous les employeurs, ni à une règle particulière aux marchés, assurances ou hypothèques. Analyse juridique locale nécessaire pour un projet précis.",
+      "evidenceLocator": "Texte principal et date indiquée dans la liste des actualités de la CAI."
+    },
+    {
+      "id": "ORBIT-20261214-07",
+      "sourceTitle": "Rapports sur les résultats ministériels 2025–2026 : ARC et Anciens Combattants Canada",
+      "url": "https://www.canada.ca/en/revenue-agency/corporate/about-canada-revenue-agency-cra/departmental-performance-reports/2025-26-departmental-results-report.html",
+      "sourceDate": "",
+      "sourceDatePrecision": "année 2026; jour de diffusion non établi",
+      "sources": "https://www.veterans.gc.ca/en/about-vac/reports-policies-and-legislation/departmental-reports/departmental-results-reports/departmental-results-report-2025-2026",
+      "methodology": "Rapprochement de deux rapports de gestion originaux et de la dépêche du 14 décembre. Données administratives et affirmations des institutions, sans groupe témoin ni protocole complet d’évaluation des outils. Rattrapage : résultats de l’exercice 2025–2026, pas une nouvelle mesure de décembre.",
+      "dataPeriod": "Exercice 2025–2026; lancement progressif du Claim Summary Tool indiqué en février 2026. Publication des rapports en 2026, jour non vérifié.",
+      "sourceAccess": "Rapports originaux en HTML examinés : ARC section A1 et informations sur le chatbot; ACC Highlights sur le Claim Summary Tool. Dépêche de La Presse canadienne confrontée à ces passages.",
+      "evidenceQuality": "Comptes rendus administratifs primaires; résultats déclarés par les opérateurs, sans validation indépendante capitalisée.",
+      "funding": "Rapports d’organismes publics; leurs résultats sur les outils proviennent de leur propre reddition de comptes. Les deux signalent un soutien IA à la rédaction avec validation humaine.",
+      "evidenceLimits": "Le 91 % est déclaré, avec échantillon de validation, gravité des erreurs et protocole non détaillés dans le passage. Le nombre total de questions n’est pas l’échantillon d’évaluation. Les anciens chatbots scriptés et le pilote génératif ne constituent pas une série comparable. L’outil ACC n’est pas présenté comme décidant seul de l’admissibilité.",
+      "evidenceLocator": "ARC : A1 Improve contact centre service, résultat du pilote génératif; ACC : Highlights, lancement en février 2026 et contrôle humain."
+    }
+  ],
+  "coverage": [
+    {
+      "horizon": "Monde / Canada",
+      "result": "Enquête OCDE du 11 décembre maintenant publiée, Canada inclus. Aucun taux québécois extrapolé."
+    },
+    {
+      "horizon": "Organisation / travail et compétences / RH",
+      "result": "OCDE, enquête et entretien Gartner distincts, cours public canadien et cas administratifs. Les sources ne sont pas toutes empiriques."
+    },
+    {
+      "horizon": "Emploi et métiers",
+      "result": "Sources StatCan, Banque du Canada et Stanford déjà présentes mises en perspective; pas de nouveau chiffre causal d’emploi qualifié dans cette relance."
+    },
+    {
+      "horizon": "Québec",
+      "result": "Rattrapage CAI sur biométrie; contexte CEST déjà capitalisé. Recherches ISQ, CIRANO et IVADO sans nouvelle étude retenue après vérification."
+    },
+    {
+      "horizon": "Régulateurs — marchés, assurances, hypothèques",
+      "result": "BRI théorique transversal ajouté; cadres et dossiers antérieurs conservés. Recherche FCA/IAIS/IOSCO/BSIF/AMF sans nouvelle exigence sectorielle qualifiée."
+    },
+    {
+      "horizon": "Signal",
+      "result": "Reuters/OCDE, La Presse canadienne/CityNews sur services publics, AFP/TVA sur déclarations du dirigeant Anthropic. Reprises comptées une seule fois par événement."
+    },
+    {
+      "horizon": "Modèles IA",
+      "result": "Cinq écosystèmes revus; dix événements sélectionnés avec accès par pays/plans, stades et limites. Aucun benchmark présenté comme indépendant."
+    }
+  ],
+  "searches": [
+    "OCDE : enquête mondiale du 11 décembre, méthode, questionnaire et calculs illustratifs.",
+    "Gartner : publications du 14 décembre, gouvernance et fonction RH; échantillons distingués.",
+    "OIT, NBER, MIT, Stanford : recherches IA, travail, emploi, décembre; nouveautés non retenues sans document original suffisamment examiné.",
+    "StatCan, ISQ, CIRANO, IVADO et universités québécoises : recherche IA, travail et compétences; dates et doublons contrôlés.",
+    "FCA, IAIS, IOSCO, BSIF, AMF et BRI : recherche de nouveautés financières, portée réglementaire distinguée.",
+    "Reuters, CBC, La Presse, Le Devoir, TVA et agences : sélection et confrontation des éléments centraux aux sources primaires lorsque possible.",
+    "Journaux et blogs officiels OpenAI, Anthropic, Google, DeepSeek et GitHub/Copilot."
+  ],
+  "excludedOrDeferred": [
+    {
+      "source": "Publications déjà présentes : OIT inspections, StatCan flux d’emploi, WEF 2027, OCDE travail",
+      "reason": "Nouveaux résultats de recherche, mêmes publications; pas de nouvelle fiche."
+    },
+    {
+      "source": "Cours et forums non évalués",
+      "reason": "Pas de résultat d’efficacité inféré de la disponibilité ou de la tenue d’un événement."
+    },
+    {
+      "source": "Études supplémentaires universitaires",
+      "reason": "Pas de nouvelle étude retenue sans lecture suffisante de la publication primaire; absence de fiche ne signifie pas absence de recherche."
+    },
+    {
+      "source": "Entretien CBS de Dario Amodei",
+      "reason": "AFP/TVA lu, vidéo non visionnée intégralement; les affirmations restent attribuées au dirigeant et ne sont pas converties en faits scientifiques."
+    },
+    {
+      "source": "Autres cas fédéraux de la dépêche",
+      "reason": "Seuls ARC et ACC confrontés aux rapports dans cette relance; pas de capitalisation des autres cas comme vérifiés indépendamment."
+    },
+    {
+      "source": "Nouvelles exigences propres aux marchés, assurances, hypothèques",
+      "reason": "Aucune nouvelle exigence suffisamment qualifiée; aucun transfert de règle étrangère au Québec présumé."
+    }
+  ],
+  "deduplication": "Identifiants, initiatives, URL canoniques et titres/institutions comparés aux 55 fiches. Les médias ne créent pas une étude indépendante; les deux publications Gartner ont des statuts distincts. Archives conservées.",
+  "limits": "Veille ciblée non exhaustive. PDF OCDE téléchargé directement : refus 403; extraction web des sections originales examinée. BRI : PDF obtenu, sections théoriques examinées sans réplication mathématique complète. Rapports Gartner sous licence, microdonnées OCDE et comptes fournisseurs non testés. Pas de nouvelle estimation causale d’emploi canadien. Interface et schémas inchangés.",
+  "artifacts": [
+    {
+      "path": "editions/orbit-2026-12-14.json",
+      "sha256": "54db8e9c83e240f4607694ab5e7d773ab7acce954ae6e99e4f2f1971a4b5baa5"
+    },
+    {
+      "path": "editorials/perspective-2026-12-14.json",
+      "sha256": "3c19c34f6313eed738e790ed4abf20fe1d90e39550c015ab8df60fdc1753bfcf"
+    },
+    {
+      "path": "signals/signal-2026-12-14.json",
+      "sha256": "795ec48b30d735eab0c838aa4bd7db18964b2ee3f7bdc5e648353c83bd6d73d7"
+    },
+    {
+      "path": "models/model-watch-2026-12-14.json",
+      "sha256": "21e075c123103e5bb94aaa2f63d3555e723a02ff66d40647e820152c5ab4db15"
+    }
+  ],
+  "primaryPdfObtained": [
+    {
+      "url": "https://www.bis.org/publications/working-paper-1405-ai-misalignment-and-limits-market-discipline.pdf",
+      "sha256": "3d1c23cc654ccd62176f5fd0cb1abed9818e91b7aefffe0ccfc04a8811072962"
+    }
+  ]
+}
