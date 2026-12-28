@@ -1,0 +1,68 @@
+{
+  "schema": "orbit-perspective-1",
+  "id": "perspective-2026-12-28",
+  "date": "2026-12-28",
+  "title": "Transformer les capacités avant de réduire les ressources",
+  "subtitle": "Bilan complémentaire : compétences, financement et gouvernance",
+  "excerpt": "Les études des cabinets éclairent les arbitrages de transformation, sans démontrer de causalité. Le passage à l’échelle exige de mesurer la qualité, les coûts complets et les capacités humaines.",
+  "status": "Analyse éditoriale à valider",
+  "corpus": [
+    "ORBIT-20261228-01",
+    "ORBIT-20261228-02"
+  ],
+  "sections": [
+    {
+      "title": "Compétences et parcours",
+      "text": "Le baromètre PwC constitue un rattrapage documentaire de juin. Les associations entre exposition à l’IA, productivité et évolution des compétences invitent à examiner les activités et les parcours juniors. Elles ne justifient pas une réduction des effectifs ni une extrapolation au Québec.",
+      "refs": [
+        "ORBIT-20261228-01"
+      ]
+    },
+    {
+      "title": "Financement et séquencement",
+      "text": "Les intentions de financement rapportées par Gartner posent la question du calendrier des économies. Avant de réduire des capacités humaines, il convient de mesurer la qualité finale, les reprises, les coûts de contrôle et la continuité opérationnelle. Les intentions déclarées ne sont pas des résultats réalisés.",
+      "refs": [
+        "ORBIT-20261228-02"
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "key": "capacites",
+      "title": "Capacités humaines et agentiques",
+      "state": "À approfondir",
+      "text": "Mesurer les capacités réelles plutôt que les seuls effectifs."
+    }
+  ],
+  "tensions": [
+    "Financer la transformation sans fragiliser les capacités existantes."
+  ],
+  "priorities": [
+    "Évaluer les processus complets et préserver les savoirs critiques."
+  ],
+  "prospective": "Hypothèse 2030–2035 : une gestion des capacités par chaîne de valeur, sous réserve de résultats locaux.",
+  "limits": "Édition partielle; sources privées observationnelles et déclaratives. Les autres dossiers de la veille nécessitent une vérification documentaire avant intégration.",
+  "references": [
+    {
+      "id": "ORBIT-20261228-01",
+      "title": "2026 AI Jobs Barometer",
+      "org": "PwC",
+      "url": "https://www.pwc.com/gx/en/1/services/ai/ai-jobs-barometer.html"
+    },
+    {
+      "id": "ORBIT-20261228-02",
+      "title": "Gartner Says Enterprises Risk Undermining AI Returns Through Early SG&A Cuts",
+      "org": "Gartner",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-30-gartner-says-enterprises-risk-undermining"
+    }
+  ],
+  "hrQuestions": [
+    {
+      "question": "Quand revoir les emplois et les parcours juniors?",
+      "why": "Les associations observées invitent à tester les besoins de jugement et de relève.",
+      "refs": [
+        "ORBIT-20261228-01"
+      ]
+    }
+  ]
+}
